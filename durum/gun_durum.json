@@ -5,12 +5,6 @@
 {
 "t": "27.11 18:05",
 "s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: SEI (z +1.9), FIL (z +1.6), COMP (z +1.0), CHZ (z +1.0), ENA (z +1.0), BLUR (z +0.8), MAGIC (z +0.8), AGLD (z +0.7), APE (z +0.7), SUPER (z +0.5)",
-"k": "gönderildi"
-},
-{
-"t": "27.11 18:05",
-"s": "🔸 yedek",
 "e": "🤝 4 saat · BTC ile ortak: BONK (z +0.5), ENS (z +0.4), LDO (z +0.4), POWR (z +0.3), MASK (z +0.3), QNT (z +0.3), STX (z +0.3), T (z +0.3), MINA (z +0.2), ETHFI (z +0.2)",
 "k": "gönderildi"
 },
@@ -240,6 +234,12 @@
 "t": "28.11 17:04",
 "s": "panel",
 "e": "₿ BTC ⭐ en güçlü (8 s) · isabet %63 · prim ✅ z +0.9",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "28.11 19:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: BTC (z +2.0, 24 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
