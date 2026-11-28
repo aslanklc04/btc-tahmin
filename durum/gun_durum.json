@@ -1,25 +1,7 @@
 {
 "gun": "2026-11-28",
-"giden": 9,
+"giden": 11,
 "log": [
-{
-"t": "27.11 14:04",
-"s": "panel",
-"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "27.11 18:05",
-"s": "✅ ana",
-"e": "🤝 4 saat · BTC ile ortak: EGLD (z +2.4), GMT (z +2.0), BNB (z +0.8), DOT (z +0.0)",
-"k": "gönderildi"
-},
-{
-"t": "27.11 18:05",
-"s": "✅ ana",
-"e": "🧪 24 saat: GMT (z +2.0)",
-"k": "gönderildi"
-},
 {
 "t": "27.11 18:05",
 "s": "🔸 yedek",
@@ -241,6 +223,24 @@
 "s": "panel",
 "e": "🤝 4 saat · BTC ile ortak: ETH (z +1.1)",
 "k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
+},
+{
+"t": "28.11 17:04",
+"s": "✅ ana",
+"e": "🤝 4 saat · BTC ile ortak: BLUR (z +2.6)",
+"k": "gönderildi"
+},
+{
+"t": "28.11 17:04",
+"s": "🔸 yedek",
+"e": "🤝 4 saat · BTC ile ortak: AI (z +1.2), COTI (z +1.1), CTSI (z +0.9), RPL (z +0.9), IMX (z +0.6), AMP (z +0.6), MINA (z +0.2), PYTH (z +0.0)",
+"k": "gönderildi"
+},
+{
+"t": "28.11 17:04",
+"s": "panel",
+"e": "₿ BTC ⭐ en güçlü (8 s) · isabet %63 · prim ✅ z +0.9",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
