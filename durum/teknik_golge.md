@@ -1,7 +1,12 @@
-# 📐 Teknik gösterge gölge izleme — 28.11.2026 09:08
+# 📐 Teknik gösterge gölge izleme — 29.11.2026 09:08
 
 _Mesaj göndermez. Kural: alt Bollinger'den dönüş + BTC > EMA200 + hacim z ≥ 2 → sonraki saat açılışında AL, 🎯 +0,75σ·√4, en fazla 24 s (kayma %0,1, vadeli ücret, fonlama ≈ %0,01/8 s). Coin başına aynı anda tek işlem. Veri arşivden, bir gün gecikmeli._
 
-- Başlangıç 28.10.2026 · sinyal 0 (sayılan 0, biten 0) · günde ≈ 0.0
-- **Canlı gölge:** henüz biten işlem yok
+- Başlangıç 28.10.2026 · sinyal 2 (sayılan 2, biten 2) · günde ≈ 0.1
+- **Canlı gölge:** isabet %50 · 🎯 oranı %50 · işlem başı -14.26%
 - **Araştırma (karşılaştırma):** isabet %78 · %87 · %79 / yeni coin'ler %78 · %84 · %83 · işlem başı +0,14…+0,55 · haftada ≈ 10–15 sinyal
+
+| sinyal (UTC) | coin | hacim z | giriş | 🎯 | sonuç | net % |
+|---|---|---|---|---|---|---|
+| 27.11 06:00 | BLUR | +2.3 | 0.010153 | 0.0104047 | 🎯 | +2.31 |
+| 27.11 10:00 | BLUR | +3.0 | 0.009802 | 0.0100553 | süre | -30.83 |
