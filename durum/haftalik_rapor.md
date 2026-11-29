@@ -1,3 +1,70 @@
+### 29.11.2026 20:04
+📊 HAFTALIK SONUÇ (BTC modeli, iç ölçüm) — son 7 gün
+ℹ️ BTC ⭐ / A / saatlik sinyaller ve 🔻 kısa artık Telegram'a gönderilmiyor (kazandırmadılar); bu rapor yalnız iç ölçüm.
+• 8 saat Güçlü ↓: 3/7 tuttu (%43) · ort. %-0.21
+• 🔻 Coinbase kısa (24s): 1/2 tuttu (%50) · ort. %+2.50
+• 1 saat Güçlü ↑: 1/7 tuttu (%14) · ort. %-0.30
+• 🟢 A sınıfı (4s): 6/10 tuttu (%60) · ort. %+0.33
+• 8 saat Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-0.20
+• 1 saat Çok güçlü ↑: 2/4 tuttu (%50) · ort. %+0.25
+• 4 saat Güçlü ↑ ⏰: 3/6 tuttu (%50) · ort. %-0.17
+• ⭐ en güçlü (8s): 2/3 tuttu (%67) · ort. %+0.05
+• 8 saat Güçlü ↑: 0/3 tuttu (%0) · ort. %-0.58
+• 4 saat Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-0.82
+💵 ABD onaylı (prim z > 0): 11/31 tuttu (%35) · onaysız: 3/4 tuttu (%75)
+Toplam: 18/44 tuttu (%41)
+(Yön sinyalin ufku sonundaki fiyata göre; ort. = sinyal yönünde getiri)
+
+---
+
+### 29.11.2026 20:04
+🪙📊 ALTCOİN HAFTALIK SONUÇ (iç ölçüm) — son 7 gün
+ℹ️ Gönderilmeyen / yedek sinyaller dahil modelin tüm coin sinyalleri.
+• BNB 🟢 A sınıfı: 2/3 tuttu (%67) · ort. %+0.19
+• 🤝 BNB 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+1.14
+• 🤝 BNB 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+1.14
+• 🤝 DOT 4s Çok güçlü ↑: 2/3 tuttu (%67) · ort. %+0.77
+• ETH 🟢 A sınıfı: 3/8 tuttu (%38) · ort. %-0.06
+• 🤝 ETH 🟢 A sınıfı: 1/2 tuttu (%50) · ort. %+0.02
+• ETH 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+0.05
+• 🤝 BLUR 4s Çok güçlü ↑: 0/2 tuttu (%0) · ort. %-6.57
+• 🤝 BLUR 🟢 A sınıfı: 0/2 tuttu (%0) · ort. %-6.57
+• 🤝 EGLD 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+1.28
+• 🤝 GMT ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+2.54
+• 🤝 GMT 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+2.54
+• 🤝 GMT 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+2.54
+Toplam: 15/27 tuttu (%56)
+🤝 ortak: 9/15 · tek başına: 6/12
+💵 ABD onaylı (prim z > 0): 15/26 tuttu (%58) · onaysız: 0/1 tuttu (%0)
+
+---
+
+### 29.11.2026 20:04
+🧪📊 24 SAAT DENEME — HAFTALIK
+Son 7 gün: 6/12 tuttu (%50) · ort. net %-0.27 · toplam %-3.3
+Başlangıçtan (07.10) beri: 137/238 tuttu (%58) · ort. net %+0.18 · toplam %+43.1
+💵 ABD onaylı: 101/174 tuttu (%58) · ort. net %+0.02 · toplam %+3.6 | onaysız: 35/63 tuttu (%56) · ort. net %+0.62 · toplam %+39.3
+(Giriş: mesaj anındaki fiyat · çıkış: 24 saat sonra · limit komisyon dahil)
+
+---
+
+### 29.11.2026 20:04
+⛓️📊 ARZ/TALEP (ETH) — HAFTALIK
+Bu hafta kapanan: sonuçlanan işlem yok
+Başlangıçtan (08.10) beri: 1/1 tuttu (%100) · ort. net %+2.62 · toplam %+2.6
+Açık işlem: 1
+
+---
+
+### 29.11.2026 20:04
+💵📊 ABD ALIYOR (kendi primi) — HAFTALIK
+Son 7 gün: 2/8 tuttu (%25) · ort. net %-2.05 · toplam %-16.4
+Başlangıçtan (08.10) beri: 36/100 tuttu (%36) · ort. net %-0.61 · toplam %-61.4
+AAVE 0/2 (-3.85) · BTC 1/3 (-1.62) · CRV 1/1 (+1.53) · FIL 0/2 (-2.70)
+(giriş: mesaj anındaki fiyat · çıkış: süre sonu · limit komisyon dahil)
+
+---
+
 ### 22.11.2026 20:04
 📊 HAFTALIK SONUÇ (BTC modeli, iç ölçüm) — son 7 gün
 ℹ️ BTC ⭐ / A / saatlik sinyaller ve 🔻 kısa artık Telegram'a gönderilmiyor (kazandırmadılar); bu rapor yalnız iç ölçüm.
@@ -436,106 +503,4 @@ Açık işlem: 0
 Son 7 gün: 4/7 tuttu (%57) · ort. net %-0.10 · toplam %-0.7
 Başlangıçtan (08.10) beri: 6/14 tuttu (%43) · ort. net %+1.77 · toplam %+24.7
 AAVE 0/1 (-1.30) · CRV 1/1 (+0.11) · FIL 2/3 (-0.32) · INJ 0/1 (-1.23) · UNI 1/1 (+2.71)
-(giriş: mesaj anındaki fiyat · çıkış: süre sonu · limit komisyon dahil)
-
----
-
-### 18.10.2026 20:05
-📊 HAFTALIK SONUÇ (BTC modeli, iç ölçüm) — son 7 gün
-ℹ️ BTC ⭐ / A / saatlik sinyaller ve 🔻 kısa artık Telegram'a gönderilmiyor (kazandırmadılar); bu rapor yalnız iç ölçüm.
-• 8 saat Güçlü ↓: 7/9 tuttu (%78) · ort. %+0.52
-• 1 saat Güçlü ↑: 10/18 tuttu (%56) · ort. %+0.13
-• 🔻 Coinbase kısa (24s): 4/5 tuttu (%80) · ort. %+0.12
-• 🟢 A sınıfı (4s): 4/12 tuttu (%33) · ort. %+0.12
-• 1 saat Çok güçlü ↑: 3/7 tuttu (%43) · ort. %-0.07
-• 4 saat Güçlü ↑ ⏰: 2/2 tuttu (%100) · ort. %+0.59
-• 8 saat Güçlü ↑: 1/2 tuttu (%50) · ort. %-0.39
-• 4 saat Güçlü ↑: 2/2 tuttu (%100) · ort. %+1.34
-• ⭐ en güçlü (8s): 4/4 tuttu (%100) · ort. %+0.32
-• 4 saat Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+0.30
-💵 ABD onaylı (prim z > 0): 0/2 tuttu (%0) · onaysız: 27/46 tuttu (%59)
-Toplam: 38/62 tuttu (%61)
-(Yön sinyalin ufku sonundaki fiyata göre; ort. = sinyal yönünde getiri)
-
----
-
-### 18.10.2026 20:05
-🪙📊 ALTCOİN HAFTALIK SONUÇ (iç ölçüm) — son 7 gün
-ℹ️ Gönderilmeyen / yedek sinyaller dahil modelin tüm coin sinyalleri.
-• ADA ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+0.46
-• ADA ⭐ en güçlü 🔇: 0/1 tuttu (%0) · ort. %-0.54
-• 🤝 ADA 🟢 A sınıfı: 1/3 tuttu (%33) · ort. %+0.16
-• 🤝 APT 4s Çok güçlü ↑: 1/2 tuttu (%50) · ort. %-0.16
-• 🤝 ARB 🟢 A sınıfı: 2/5 tuttu (%40) · ort. %-0.02
-• 🤝 ARB 4s Çok güçlü ↑: 1/2 tuttu (%50) · ort. %+0.57
-• BNB 🟢 A sınıfı: 6/10 tuttu (%60) · ort. %+0.22
-• BNB 4s Çok güçlü ↑: 4/6 tuttu (%67) · ort. %+0.65
-• BNB ⭐ en güçlü 🔇: 0/1 tuttu (%0) · ort. %-0.13
-• 🤝 BNB 4s Çok güçlü ↑: 2/3 tuttu (%67) · ort. %+0.31
-• 🤝 BNB 🟢 A sınıfı: 2/3 tuttu (%67) · ort. %+0.31
-• 🤝 BNB ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+0.81
-• DOGE ⭐ en güçlü: 2/4 tuttu (%50) · ort. %+1.51
-• 🤝 DOGE 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-0.27
-• DOT ⭐ en güçlü: 2/2 tuttu (%100) · ort. %+5.22
-• DOT ⭐ en güçlü 🔇: 0/1 tuttu (%0) · ort. %-1.35
-• 🤝 DOT 4s Çok güçlü ↑: 2/4 tuttu (%50) · ort. %-0.12
-• ETH 🟢 A sınıfı: 9/16 tuttu (%56) · ort. %-0.21
-• ETH 4s Çok güçlü ↑: 1/4 tuttu (%25) · ort. %-0.94
-• ETH 4s Çok güçlü ↑ 🔇: 1/3 tuttu (%33) · ort. %-0.22
-• 🤝 ETH ⭐ en güçlü: 1/3 tuttu (%33) · ort. %-0.19
-• 🤝 ETH 4s Çok güçlü ↑: 2/4 tuttu (%50) · ort. %+0.04
-• 🤝 ETH 🟢 A sınıfı: 2/4 tuttu (%50) · ort. %-0.06
-• 🤝 FLOKI 4s Çok güçlü ↑: 2/3 tuttu (%67) · ort. %+0.93
-• 🤝 LINK 🟢 A sınıfı: 2/4 tuttu (%50) · ort. %+0.17
-• 🤝 NEAR 🟢 A sınıfı: 2/3 tuttu (%67) · ort. %+1.05
-• 🤝 OP 🟢 A sınıfı: 1/3 tuttu (%33) · ort. %-0.38
-• SHIB ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+1.74
-• SHIB ⭐ en güçlü 🔇: 1/1 tuttu (%100) · ort. %+0.20
-• 🤝 SUI ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+1.28
-• 🤝 SUI 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+1.28
-• 🤝 KSM 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+0.23
-• 🤝 KSM 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+0.23
-• 🤝 LDO ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+1.91
-• 🤝 LDO 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+1.91
-• 🤝 LDO 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+1.91
-• 🤝 MANA 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+1.27
-• 🤝 MANA 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+1.27
-• 🤝 RARE 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+1.76
-• 🤝 TRB 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+0.73
-• 🤝 VET ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+1.26
-• 🤝 VET 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+1.26
-• 🤝 VET 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+1.26
-• 🤝 XTZ 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+0.84
-• 🤝 XTZ 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+0.84
-• 🤝 YFI ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+1.33
-• 🤝 YFI 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+1.33
-• 🤝 YFI 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+1.33
-Toplam: 71/118 tuttu (%60)
-🤝 ortak: 43/67 · tek başına: 28/51
-💵 ABD onaylı (prim z > 0): 26/30 tuttu (%87) · onaysız: 45/88 tuttu (%51)
-
----
-
-### 18.10.2026 20:05
-🧪📊 24 SAAT DENEME — HAFTALIK
-Son 7 gün: 11/19 tuttu (%58) · ort. net %+0.31 · toplam %+5.8
-Başlangıçtan (07.10) beri: 19/28 tuttu (%68) · ort. net %+1.34 · toplam %+37.7
-💵 ABD onaylı: 6/10 tuttu (%60) · ort. net %-1.13 · toplam %-11.3 | onaysız: 12/17 tuttu (%71) · ort. net %+2.87 · toplam %+48.8
-(Giriş: mesaj anındaki fiyat · çıkış: 24 saat sonra · limit komisyon dahil)
-
----
-
-### 18.10.2026 20:05
-⛓️📊 ARZ/TALEP (ETH) — HAFTALIK
-Bu hafta kapanan: 1/1 tuttu (%100) · ort. net %+2.62 · toplam %+2.6
-Başlangıçtan (08.10) beri: 1/1 tuttu (%100) · ort. net %+2.62 · toplam %+2.6
-Açık işlem: 0
-
----
-
-### 18.10.2026 20:05
-💵📊 ABD ALIYOR (kendi primi) — HAFTALIK
-Son 7 gün: 2/7 tuttu (%29) · ort. net %+3.63 · toplam %+25.4
-Başlangıçtan (08.10) beri: 2/7 tuttu (%29) · ort. net %+3.63 · toplam %+25.4
-AAVE 0/1 (-1.45) · CRV 0/1 (-2.31) · FIL 1/3 (+3.02) · INJ 1/1 (+25.58) · NEAR 0/1 (-5.49)
 (giriş: mesaj anındaki fiyat · çıkış: süre sonu · limit komisyon dahil)

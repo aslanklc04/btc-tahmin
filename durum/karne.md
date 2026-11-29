@@ -1,9 +1,9 @@
-# 📒 Canlı karne — 29.11.2026 19:04
+# 📒 Canlı karne — 29.11.2026 20:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
 |---|---|---|---|---|---|---|---|
-| ✅ ana (gönderildi) | 217 | %65 | 0.53% | 116.0% | 2 | 217 · %68 · 0.54% | %62 · %67 |
+| ✅ ana (gönderildi) | 217 | %65 | 0.53% | 116.0% | 2 | 218 · %68 · 0.56% | %62 · %67 |
 | 🔸 yedek (gönderildi) | 526 | %64 | 0.72% | 378.0% | 0 | 526 · %74 · 0.40% | %60 · %65 |
 | panel (gönderilmedi) | 840 | %53 | 0.02% | 13.2% | 3 | 842 · %57 · -0.04% | — |
 | ↳ 🔸 yedek · 📋 panelden (22.10'dan beri) | 33 | %36 | -0.68% | -22.5% | 0 | 33 · %55 · -0.28% | %69 · %65 · %66 (gerçekçi, 🎯 +0,45σ; 2022–24 · 2025+ · 2026) |
