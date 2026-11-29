@@ -1,37 +1,7 @@
 {
 "gun": "2026-11-30",
-"giden": 0,
+"giden": 1,
 "log": [
-{
-"t": "28.11 10:03",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: BLUR (z +1.2)",
-"k": "gönderildi"
-},
-{
-"t": "28.11 10:03",
-"s": "panel",
-"e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +0.7",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "28.11 11:03",
-"s": "panel",
-"e": "₿ BTC 4 saat Güçlü ↑ ⏰ · prim ✅ z +0.9",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "28.11 12:03",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: AI (z +1.4)",
-"k": "gönderildi"
-},
-{
-"t": "28.11 12:03",
-"s": "panel",
-"e": "₿ BTC 1 saat Çok güçlü ↑ · prim ✅ z +0.7",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "28.11 12:03",
 "s": "panel",
@@ -240,6 +210,36 @@
 "t": "29.11 14:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: NEAR (z +2.3, 24 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "30.11 01:04",
+"s": "✅ ana",
+"e": "🧪 24 saat: IMX (z +2.0)",
+"k": "gönderildi"
+},
+{
+"t": "30.11 01:04",
+"s": "panel",
+"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.2",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "30.11 01:04",
+"s": "panel",
+"e": "🪙 BNB 🟢 A sınıfı · 4 saat · isabet %58 · prim ✅ z +1.5",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "30.11 01:04",
+"s": "panel",
+"e": "🪙 ETH 🟢 A sınıfı · 4 saat · isabet %58 · prim ✅ z +0.7",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "30.11 01:04",
+"s": "panel",
+"e": "🧪 24 saat: ETH (z +0.7)",
 "k": "gitmedi — yalnız panel"
 }
 ],
