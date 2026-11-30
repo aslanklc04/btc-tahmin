@@ -1,19 +1,7 @@
 {
-"gun": "2026-11-30",
-"giden": 10,
+"gun": "2026-12-01",
+"giden": 0,
 "log": [
-{
-"t": "29.11 11:04",
-"s": "panel",
-"e": "₿ BTC 1 saat Güçlü ↑ · 4 saat Güçlü ↑ ⏰ · prim ✅ z +0.1",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "29.11 12:04",
-"s": "✅ ana",
-"e": "🧪 24 saat: STRK (z +1.6)",
-"k": "gönderildi"
-},
 {
 "t": "29.11 12:04",
 "s": "🔸 yedek",
@@ -241,6 +229,18 @@
 "s": "panel",
 "e": "🤝 4 saat · BTC ile ortak: BNB (z +1.5)",
 "k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
+},
+{
+"t": "01.12 00:03",
+"s": "panel",
+"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +1.2",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "01.12 00:03",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: AAVE (z +2.2, 24 saat)",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
