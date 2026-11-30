@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "28.11 15:04",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: CVC (z +0.9)",
-"k": "gönderildi"
-},
-{
-"t": "28.11 15:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +0.9",
 "k": "gitmedi — yalnız panel"
@@ -240,6 +234,12 @@
 "t": "30.11 14:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: XRP (z +2.9, 24 saat), NEAR (z +2.4, 24 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "30.11 15:04",
+"s": "panel",
+"e": "₿ BTC 1 saat Çok güçlü ↑ · prim ⚠️ z -0.5",
 "k": "gitmedi — yalnız panel"
 }
 ],
