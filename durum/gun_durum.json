@@ -1,19 +1,7 @@
 {
 "gun": "2026-11-30",
-"giden": 4,
+"giden": 5,
 "log": [
-{
-"t": "28.11 17:04",
-"s": "panel",
-"e": "₿ BTC ⭐ en güçlü (8 s) · isabet %63 · prim ✅ z +0.9",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "28.11 19:04",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: BTC (z +2.0, 24 saat)",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "28.11 21:04",
 "s": "panel",
@@ -240,6 +228,18 @@
 "t": "30.11 20:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: UNI (z +2.4, 4 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "30.11 21:04",
+"s": "🔸 yedek",
+"e": "🤝 4 saat · BTC ile ortak: BLUR (z +1.2), RAD (z +1.1), JTO (z +0.6)",
+"k": "gönderildi"
+},
+{
+"t": "30.11 21:04",
+"s": "panel",
+"e": "₿ BTC 1 saat Güçlü ↑ · 4 saat Çok güçlü ↑ · prim ✅ z +1.2",
 "k": "gitmedi — yalnız panel"
 }
 ],
