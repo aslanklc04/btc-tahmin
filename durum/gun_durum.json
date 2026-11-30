@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "29.11 12:04",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: STRK (z +1.6), JTO (z +0.8), CVC (z +0.7), BLUR (z +0.5), ATOM (z +0.3), TAO (z +0.1)",
-"k": "gönderildi"
-},
-{
-"t": "29.11 12:04",
 "s": "panel",
 "e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.7",
 "k": "gitmedi — yalnız panel"
@@ -240,6 +234,12 @@
 "t": "01.12 00:03",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: AAVE (z +2.2, 24 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "01.12 01:04",
+"s": "panel",
+"e": "₿ BTC 8 saat Güçlü ↑ · prim ⚠️ z -0.8",
 "k": "gitmedi — yalnız panel"
 }
 ],
