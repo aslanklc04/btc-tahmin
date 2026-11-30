@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "28.11 13:04",
-"s": "✅ ana",
-"e": "🤝 4 saat · BTC ile ortak: BLUR (z +2.6)",
-"k": "gönderildi"
-},
-{
-"t": "28.11 13:04",
 "s": "🔸 yedek",
 "e": "🤝 4 saat · BTC ile ortak: QNT (z +1.1), FIDA (z +0.6), RPL (z +0.4), MINA (z +0.2)",
 "k": "gönderildi"
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: UNI (z +2.6, 4 saat)",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "30.11 09:04",
+"s": "ℹ️ bilgi",
+"e": "☀️ Günlük özet — 🧭 BTC 30.11 09:00 · $60,107",
+"k": "gönderildi"
 }
 ],
 "panelden": 0
