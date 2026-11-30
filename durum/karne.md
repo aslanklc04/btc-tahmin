@@ -1,11 +1,11 @@
-# 📒 Canlı karne — 30.11.2026 10:03
+# 📒 Canlı karne — 30.11.2026 11:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
 |---|---|---|---|---|---|---|---|
 | ✅ ana (gönderildi) | 218 | %65 | 0.56% | 122.5% | 2 | 218 · %68 · 0.56% | %62 · %67 |
 | 🔸 yedek (gönderildi) | 526 | %64 | 0.72% | 378.0% | 0 | 526 · %74 · 0.40% | %60 · %65 |
-| panel (gönderilmedi) | 844 | %53 | 0.02% | 15.9% | 4 | 847 · %57 · -0.03% | — |
+| panel (gönderilmedi) | 844 | %53 | 0.02% | 15.9% | 5 | 847 · %57 · -0.03% | — |
 | ↳ 🔸 yedek · 📋 panelden (22.10'dan beri) | 33 | %36 | -0.68% | -22.5% | 0 | 33 · %55 · -0.28% | %69 · %65 · %66 (gerçekçi, 🎯 +0,45σ; 2022–24 · 2025+ · 2026) |
 | ↳ panel · prim ⛔ (filtre) | 302 | %59 | 0.36% | 108.7% | 0 | — | — |
 _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde fiyat hedefe değdiyse oradan çıkılmış sayılır (testte ✅ ana %69–74), değmediyse süre sonu. Geçmiş sinyallere de aynı kuralla uygulanır. Hedef: ✅ ana +0,75σ · 🔸 yedek +0,50σ · 📋 panelden +0,45σ (22.10'dan beri; geçmiş sinyaller de aynı kuralla ölçülür) · ⛓️ ETH ve 🧑 küçük yatırımcıda hedef yok (süre sonunda sat)._
@@ -24,7 +24,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 | 🔸 yedek | 💵 ABD alıyor | 0 | 20 | %40 | 0.98% | 19.5% | — | ⚠️ orta |
 | 🔸 yedek | 🔇/🪙 coin tek | 0 | 10 | %50 | 0.50% | 5.0% | — | ⚠️ orta |
 | 🔸 yedek | 🧪 24 s ana coin | 0 | 9 | %33 | -1.01% | -9.1% | — | ❌ kötü |
-| panel | ₿ BTC saatlik / ⭐ / A | 43 · %37 | 335 | %51 | 0.07% | 21.8% | — | ⚠️ orta |
+| panel | ₿ BTC saatlik / ⭐ / A | 42 · %38 | 335 | %51 | 0.07% | 21.8% | — | ⚠️ orta |
 | panel | 🌐🤝 ortak geniş liste | 0 | 29 | %48 | -0.22% | -6.5% | %60 · %65 | ⚠️ testin altında, belirgin değil (p 0.15) |
 | panel | 💵 ABD alıyor | 8 · %25 | 76 | %42 | -0.71% | -54.2% | — | ❌ kötü |
 | panel | 🔇/🪙 coin tek | 14 · %57 | 178 | %56 | -0.07% | -12.2% | %55 · %53 | ⚠️ isabet testle uyumlu ama zararda |

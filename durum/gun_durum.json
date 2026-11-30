@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "28.11 13:04",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: QNT (z +1.1), FIDA (z +0.6), RPL (z +0.4), MINA (z +0.2)",
-"k": "gönderildi"
-},
-{
-"t": "28.11 13:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · 4 saat Çok güçlü ↑ · prim ✅ z +0.9",
 "k": "gitmedi — yalnız panel"
@@ -241,6 +235,12 @@
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 30.11 09:00 · $60,107",
 "k": "gönderildi"
+},
+{
+"t": "30.11 11:04",
+"s": "panel",
+"e": "🔻 BTC KISA (24 s) · ABD satıyor z -2.8",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
