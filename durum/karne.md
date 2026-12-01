@@ -1,4 +1,4 @@
-# 📒 Canlı karne — 01.12.2026 09:04
+# 📒 Canlı karne — 01.12.2026 10:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
@@ -24,10 +24,10 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 | 🔸 yedek | 💵 ABD alıyor | 0 | 20 | %40 | 0.98% | 19.5% | — | ⚠️ orta |
 | 🔸 yedek | 🔇/🪙 coin tek | 0 | 10 | %50 | 0.50% | 5.0% | — | ⚠️ orta |
 | 🔸 yedek | 🧪 24 s ana coin | 0 | 9 | %33 | -1.01% | -9.1% | — | ❌ kötü |
-| panel | ₿ BTC saatlik / ⭐ / A | 52 · %42 | 347 | %51 | 0.07% | 23.6% | — | ⚠️ orta |
+| panel | ₿ BTC saatlik / ⭐ / A | 51 · %41 | 347 | %51 | 0.07% | 23.6% | — | ⚠️ orta |
 | panel | 🌐🤝 ortak geniş liste | 0 | 29 | %48 | -0.22% | -6.5% | %60 · %65 | ⚠️ testin altında, belirgin değil (p 0.15) |
 | panel | 💵 ABD alıyor | 12 · %50 | 81 | %44 | -0.53% | -43.2% | — | ❌ kötü |
-| panel | 🔇/🪙 coin tek | 13 · %54 | 178 | %56 | -0.07% | -12.2% | %55 · %53 | ⚠️ isabet testle uyumlu ama zararda |
+| panel | 🔇/🪙 coin tek | 12 · %50 | 178 | %56 | -0.07% | -12.2% | %55 · %53 | ⚠️ isabet testle uyumlu ama zararda |
 | panel | 🔻 BTC kısa | 2 · %50 | 21 | %52 | 0.52% | 10.9% | — | ⚠️ orta |
 | panel | 🤝 BTC ile ortak | 7 · %71 | 119 | %66 | 0.73% | 87.4% | %55 · %53 | ✅ iyi · testle uyumlu |
 | panel | 🧪 24 s ana coin | 7 · %57 | 90 | %49 | -0.29% | -26.5% | %55 · %53 | ⚠️ testin altında, belirgin değil (p 0.13) |
