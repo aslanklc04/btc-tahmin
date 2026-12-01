@@ -1,4 +1,4 @@
-# 📏 Gerçekçi karne — 01.12.2026 11:04
+# 📏 Gerçekçi karne — 01.12.2026 12:04
 _Giriş: mesajın geldiği dakikadan, kapanış fiyatına limit 60 dk (B; mesajdaki talimat) · vadeli ücret + fonlama · Binance 1 dk mum · 🎯 bugünkü sınıf kuralı. Eski karne (karne.md) saat kapanışından giriş ve %0,04 maliyet sayar → bundan iyimser._
 
 ## Gönderilen sinyaller (B: limit giriş)
@@ -15,7 +15,7 @@ _Giriş: mesajın geldiği dakikadan, kapanış fiyatına limit 60 dk (B; mesajd
 ## 👻 Gölge izleme (mesaj gitmez; birkaç ay sonra karar için)
 - **🎯 yakın hedef (0,5σ) — yalnız 💎 ELİT + 🌪️, limit giriş:** 58 işlem / 32 saat · işlem isabeti %74 · **saat isabeti %81** · işlem başı +0.45% — aynı işlemler bugünkü hedefle (0,75σ): 58 işlem / 32 saat · işlem isabeti %67 · **saat isabeti %69** · işlem başı +0.36% · karar ≥ 40 işlemde (isabet ≥ %80, net > 0 ve bugünkü netin ≥ %70'i) · **önceden yazılı karar: ❌ gölge kapatılmalı**
 - **T1 takip eden kâr-al (τ 0,25):** 644 işlem / 144 saat · işlem isabeti %70 · **saat isabeti %58** · işlem başı +0.48% — aynı işlemler şimdiki kuralla: 644 işlem / 144 saat · işlem isabeti %70 · **saat isabeti %58** · işlem başı +0.41%
-- **T3 zarardakini 2 katı süreye uzat:** 643 işlem / 144 saat · işlem isabeti %74 · **saat isabeti %63** · işlem başı +0.42% — aynı işlemler şimdiki kuralla: 643 işlem / 144 saat · işlem isabeti %70 · **saat isabeti %58** · işlem başı +0.41%
+- **T3 zarardakini 2 katı süreye uzat:** 644 işlem / 144 saat · işlem isabeti %74 · **saat isabeti %63** · işlem başı +0.42% — aynı işlemler şimdiki kuralla: 644 işlem / 144 saat · işlem isabeti %70 · **saat isabeti %58** · işlem başı +0.41%
 - **🎯 ≥ %1,5 filtresi (ana + panelden):** 148 işlem / 100 saat · işlem isabeti %57 · **saat isabeti %55** · işlem başı +0.09% — filtresiz: 186 işlem / 111 saat · işlem isabeti %58 · **saat isabeti %51** · işlem başı +0.12% · elenenler (🎯 < %1,5): 38 işlem / 24 saat · işlem isabeti %63 · **saat isabeti %46** · işlem başı +0.24%
 - **📐 risk payı (pay = 1,5 / 🎯 %, en fazla ×1):** saat sepeti eşit pay → saat isabeti %58 · ort +0.04% · en kötü saat -13.50% · oynaklık 3.58 | risk paylı → %60 · ort +0.04% · en kötü -13.50% · oynaklık 3.58
 - **R2 🎯 = modelin beklenen fiyatı (🤝, 25.10'dan beri):** 225 işlem / 32 saat · işlem isabeti %78 · **saat isabeti %72** · işlem başı +0.20% — aynı sinyaller şimdiki 🎯 ile: 325 işlem / 36 saat · işlem isabeti %69 · **saat isabeti %64** · işlem başı +0.36% · beklenen girişin %0,2 üstünde değilse R2 işlem yapmaz
