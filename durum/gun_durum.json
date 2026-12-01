@@ -3,18 +3,6 @@
 "giden": 0,
 "log": [
 {
-"t": "29.11 12:04",
-"s": "panel",
-"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.7",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "29.11 12:04",
-"s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: DOT (z +1.1)",
-"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
-},
-{
 "t": "29.11 13:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +0.8",
@@ -241,6 +229,18 @@
 "s": "panel",
 "e": "₿ BTC 8 saat Güçlü ↑ · prim ⚠️ z -0.8",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "01.12 09:04",
+"s": "ℹ️ bilgi",
+"e": "☀️ Günlük özet — 🧭 BTC 01.12 09:00 · $60,451",
+"k": "gönderildi"
+},
+{
+"t": "01.12 09:04",
+"s": "ℹ️ bilgi",
+"e": "⛓️ ETH SAT-1 işlemi kapandı — ✅ tuttu",
+"k": "gönderildi"
 }
 ],
 "panelden": 0
