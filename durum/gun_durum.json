@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "30.11 01:04",
-"s": "✅ ana",
-"e": "🧪 24 saat: IMX (z +2.0)",
-"k": "gönderildi"
-},
-{
-"t": "30.11 01:04",
 "s": "panel",
 "e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.2",
 "k": "gitmedi — yalnız panel"
@@ -240,6 +234,12 @@
 "t": "02.12 00:03",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · 8 saat Güçlü ↓ · prim ⚠️ z -0.3",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "02.12 04:04",
+"s": "panel",
+"e": "🔻 BTC KISA (24 s) · ABD satıyor z -2.5",
 "k": "gitmedi — yalnız panel"
 }
 ],
