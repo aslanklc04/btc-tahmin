@@ -1,9 +1,9 @@
-# 📒 Canlı karne — 02.12.2026 08:04
+# 📒 Canlı karne — 02.12.2026 09:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
 |---|---|---|---|---|---|---|---|
-| ✅ ana (gönderildi) | 221 | %64 | 0.55% | 122.6% | 0 | 221 · %68 · 0.55% | %62 · %67 |
+| ✅ ana (gönderildi) | 221 | %64 | 0.55% | 122.6% | 1 | 221 · %68 · 0.55% | %62 · %67 |
 | 🔸 yedek (gönderildi) | 570 | %67 | 0.85% | 484.3% | 0 | 570 · %75 · 0.44% | %60 · %65 |
 | panel (gönderilmedi) | 874 | %53 | 0.06% | 54.4% | 2 | 874 · %58 · -0.01% | — |
 | ↳ 🔸 yedek · 📋 panelden (22.10'dan beri) | 33 | %36 | -0.68% | -22.5% | 0 | 33 · %55 · -0.28% | %69 · %65 · %66 (gerçekçi, 🎯 +0,45σ; 2022–24 · 2025+ · 2026) |
@@ -24,10 +24,10 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 | 🔸 yedek | 💵 ABD alıyor | 0 | 20 | %40 | 0.98% | 19.5% | — | ⚠️ orta |
 | 🔸 yedek | 🔇/🪙 coin tek | 0 | 10 | %50 | 0.50% | 5.0% | — | ⚠️ orta |
 | 🔸 yedek | 🧪 24 s ana coin | 0 | 9 | %33 | -1.01% | -9.1% | — | ❌ kötü |
-| panel | ₿ BTC saatlik / ⭐ / A | 49 · %43 | 351 | %51 | 0.07% | 24.5% | — | ⚠️ orta |
+| panel | ₿ BTC saatlik / ⭐ / A | 48 · %44 | 351 | %51 | 0.07% | 24.5% | — | ⚠️ orta |
 | panel | 🌐🤝 ortak geniş liste | 0 | 29 | %48 | -0.22% | -6.5% | %60 · %65 | ⚠️ testin altında, belirgin değil (p 0.15) |
 | panel | 💵 ABD alıyor | 14 · %64 | 84 | %46 | -0.31% | -25.7% | — | ❌ kötü |
-| panel | 🔇/🪙 coin tek | 11 · %45 | 178 | %56 | -0.07% | -12.2% | %55 · %53 | ⚠️ isabet testle uyumlu ama zararda |
+| panel | 🔇/🪙 coin tek | 9 · %56 | 178 | %56 | -0.07% | -12.2% | %55 · %53 | ⚠️ isabet testle uyumlu ama zararda |
 | panel | 🔻 BTC kısa | 2 · %0 | 22 | %50 | 0.42% | 9.2% | — | ⚠️ orta |
 | panel | 🤝 BTC ile ortak | 7 · %71 | 119 | %66 | 0.73% | 87.4% | %55 · %53 | ✅ iyi · testle uyumlu |
 | panel | 🧪 24 s ana coin | 7 · %71 | 91 | %49 | -0.24% | -22.3% | %55 · %53 | ⚠️ testin altında, belirgin değil (p 0.15) |
