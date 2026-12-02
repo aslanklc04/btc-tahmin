@@ -3,18 +3,6 @@
 "giden": 1,
 "log": [
 {
-"t": "30.11 01:04",
-"s": "panel",
-"e": "🧪 24 saat: ETH (z +0.7)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "30.11 08:04",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: UNI (z +2.6, 4 saat)",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "30.11 09:04",
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 30.11 09:00 · $60,107",
@@ -241,6 +229,18 @@
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 02.12 09:00 · $59,921",
 "k": "gönderildi"
+},
+{
+"t": "02.12 13:04",
+"s": "panel",
+"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.1",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "02.12 13:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: FIL (z +2.1, 8 saat)",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
