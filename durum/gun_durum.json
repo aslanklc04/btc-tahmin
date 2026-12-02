@@ -1,19 +1,7 @@
 {
 "gun": "2026-12-03",
-"giden": 0,
+"giden": 1,
 "log": [
-{
-"t": "30.11 17:03",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: RAD (z +1.8), TNSR (z +1.5), BLUR (z +0.7), PYTH (z +0.2), STX (z +0.1)",
-"k": "gönderildi"
-},
-{
-"t": "30.11 17:03",
-"s": "panel",
-"e": "₿ BTC ⭐ en güçlü (8 s) · isabet %63 · prim ⚠️ z -0.0",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "30.11 18:04",
 "s": "panel",
@@ -240,6 +228,18 @@
 "t": "03.12 00:04",
 "s": "panel",
 "e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.1",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "03.12 01:04",
+"s": "🔸 yedek",
+"e": "🤝 4 saat · BTC ile ortak: RAD (z +0.3)",
+"k": "gönderildi"
+},
+{
+"t": "03.12 01:04",
+"s": "panel",
+"e": "₿ BTC 1 saat Güçlü ↑ · prim ⚠️ z -0.3",
 "k": "gitmedi — yalnız panel"
 }
 ],
