@@ -1,4 +1,4 @@
-# 📒 Canlı karne — 02.12.2026 11:03
+# 📒 Canlı karne — 02.12.2026 12:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
@@ -30,7 +30,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 | panel | 🔇/🪙 coin tek | 9 · %56 | 178 | %56 | -0.07% | -12.2% | %55 · %53 | ⚠️ isabet testle uyumlu ama zararda |
 | panel | 🔻 BTC kısa | 2 · %0 | 22 | %50 | 0.42% | 9.2% | — | ⚠️ orta |
 | panel | 🤝 BTC ile ortak | 7 · %71 | 119 | %66 | 0.73% | 87.4% | %55 · %53 | ✅ iyi · testle uyumlu |
-| panel | 🧪 24 s ana coin | 7 · %71 | 91 | %49 | -0.24% | -22.3% | %55 · %53 | ⚠️ testin altında, belirgin değil (p 0.15) |
+| panel | 🧪 24 s ana coin | 6 · %83 | 91 | %49 | -0.24% | -22.3% | %55 · %53 | ⚠️ testin altında, belirgin değil (p 0.15) |
 
 **Önceden yazılı karar (15.10.2026):** 12.11.2026 tarihinden itibaren ✅ ana türünde ≥ 20 kapanan sinyal varken canlı isabet testin belirgin altında (binom p < 0,05) VE işlem başı net < 0 ise → ana'dan çıkarma önerisi (kullanıcıya sorulur).
 _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet < %50 ve zararda · ≥ 20 sinyal + test varsa testle karşılaştırılır · ⏳ = 5'ten az kapanan_
