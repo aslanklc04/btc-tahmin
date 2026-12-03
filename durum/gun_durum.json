@@ -3,18 +3,6 @@
 "giden": 14,
 "log": [
 {
-"t": "03.12 02:04",
-"s": "panel",
-"e": "₿ BTC 1 saat Çok güçlü ↑ · 4 saat Çok güçlü ↑ · prim ✅ z +1.1",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "03.12 03:04",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: JASMY (z +1.6), RSR (z +1.1), ETHFI (z +0.5), IO (z +0.5), COTI (z +0.5), TAO (z +0.4), SUPER (z +0.4), SOL (z +0.2), POL (z +0.2), ROSE (z +0.1)",
-"k": "gönderildi"
-},
-{
 "t": "03.12 03:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · prim ⚠️ z -0.8",
@@ -240,6 +228,18 @@
 "t": "03.12 15:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Çok güçlü ↑ · prim ⛔ z -3.1",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "03.12 16:04",
+"s": "panel",
+"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ⛔ z -5.1",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "03.12 16:04",
+"s": "panel",
+"e": "🪙 DOT ⭐ en güçlü · 8 saat · isabet %61 · prim ⛔ z -1.8",
 "k": "gitmedi — yalnız panel"
 }
 ],
