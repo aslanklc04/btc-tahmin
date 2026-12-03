@@ -1,10 +1,10 @@
-# 📒 Canlı karne — 03.12.2026 18:04
+# 📒 Canlı karne — 03.12.2026 19:03
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
 |---|---|---|---|---|---|---|---|
-| ✅ ana (gönderildi) | 231 | %64 | 0.50% | 115.0% | 4 | 233 · %69 · 0.56% | %62 · %67 |
-| 🔸 yedek (gönderildi) | 625 | %64 | 0.71% | 444.6% | 4 | 629 · %77 · 0.45% | %60 · %65 |
+| ✅ ana (gönderildi) | 232 | %64 | 0.51% | 117.8% | 3 | 234 · %69 · 0.57% | %62 · %67 |
+| 🔸 yedek (gönderildi) | 627 | %65 | 0.73% | 455.4% | 2 | 629 · %77 · 0.45% | %60 · %65 |
 | panel (gönderilmedi) | 907 | %53 | 0.01% | 11.3% | 11 | 915 · %58 · -0.02% | — |
 | ↳ 🔸 yedek · 📋 panelden (22.10'dan beri) | 33 | %36 | -0.68% | -22.5% | 0 | 33 · %55 · -0.28% | %69 · %65 · %66 (gerçekçi, 🎯 +0,45σ; 2022–24 · 2025+ · 2026) |
 | ↳ panel · prim ⛔ (filtre) | 316 | %58 | 0.31% | 99.1% | 6 | — | — |
@@ -14,13 +14,13 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 | Sınıf | Tür | Bu hafta kapanan | Başlangıçtan beri kapanan | İsabet | İşlem başı net | Toplam | Testte isabet (tüm · 2026) | Not |
 |---|---|---|---|---|---|---|---|---|
 | ✅ ana | ⛓️ arz/talep | 1 · %100 | 1 | %100 | 3.12% | 3.1% | %58 · %58 | ⏳ veri az |
-| ✅ ana | 🌐🤝 ortak geniş liste | 11 · %45 | 49 | %69 | 0.46% | 22.6% | %69 · %76 | ✅ iyi · testle uyumlu |
+| ✅ ana | 🌐🤝 ortak geniş liste | 12 · %50 | 50 | %70 | 0.51% | 25.5% | %69 · %76 | ✅ iyi · testle uyumlu |
 | ✅ ana | 🌐🧪 24 s geniş liste | 5 · %40 | 125 | %62 | 0.61% | 76.3% | %60 · %60 | ✅ iyi · testle uyumlu |
 | ✅ ana | 💵 ABD alıyor | 0 | 4 | %0 | -2.52% | -10.1% | %54 · %54 | ⏳ veri az |
 | ✅ ana | 🔀 zıt yön | 0 | 2 | %100 | 0.90% | 1.8% | %64 · %81 | ⏳ veri az |
 | ✅ ana | 🤝 BTC ile ortak | 5 · %80 | 39 | %62 | 0.31% | 12.1% | %63 · %68 | ✅ iyi · testle uyumlu |
 | ✅ ana | 🧪 24 s ana coin | 0 | 11 | %73 | 0.82% | 9.1% | %59 · %51 | ✅ iyi |
-| 🔸 yedek | 🌐🤝 ortak geniş liste | 162 · %59 | 586 | %66 | 0.73% | 429.2% | %60 · %65 | ✅ iyi · testle uyumlu |
+| 🔸 yedek | 🌐🤝 ortak geniş liste | 164 · %59 | 588 | %66 | 0.75% | 440.0% | %60 · %65 | ✅ iyi · testle uyumlu |
 | 🔸 yedek | 💵 ABD alıyor | 0 | 20 | %40 | 0.98% | 19.5% | — | ⚠️ orta |
 | 🔸 yedek | 🔇/🪙 coin tek | 0 | 10 | %50 | 0.50% | 5.0% | — | ⚠️ orta |
 | 🔸 yedek | 🧪 24 s ana coin | 0 | 9 | %33 | -1.01% | -9.1% | — | ❌ kötü |
@@ -39,25 +39,22 @@ _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet <
 | İşaret | Kapanan | İsabet | İşlem başı net | Açık | Testte (2024+ · 2026) |
 |---|---|---|---|---|---|
 | 📉🔥 | 15 | %87 | 1.42% | 0 | %67 · %71 |
-| 💧 | 14 | %57 | 0.05% | 2 | %68 · %69 |
+| 💧 | 15 | %60 | 0.24% | 1 | %68 · %69 |
 | 🚀 | 1 | %0 | -2.84% | 0 | %65 · %69 |
 
 ## Son 25 kapanan (gönderilen)
 | Saat | Sınıf | Tür | Coin | Süre | Net | |
 |---|---|---|---|---|---|---|
-| 03.12 09:00 | ana | 🌐🤝 | RAD | 4 s | -7.14% | ❌ |
-| 03.12 09:00 | yedek | 🌐🤝 | IMX | 4 s | -4.58% | ❌ |
 | 03.12 09:00 | ana | 🌐🤝 💧 | SUSHI | 4 s | -1.75% | ❌ |
 | 03.12 09:00 | ana | 🌐🤝 💧 | ACH | 4 s | -3.83% | ❌ |
-| 03.12 09:00 | yedek | 🌐🤝 | COMP | 4 s | -2.25% | ❌ |
+| 03.12 09:00 | ana | 🌐🤝 | RAD | 4 s | -7.14% | ❌ |
 | 03.12 09:00 | yedek | 🌐🤝 | ARPA | 4 s | -3.18% | ❌ |
-| 03.12 09:00 | yedek | 🌐🤝 | FLOW | 4 s | -1.89% | ❌ |
 | 03.12 09:00 | ana | 🤝 | BNB | 4 s | -4.69% | ❌ |
 | 03.12 09:00 | yedek | 🌐🤝 | AI | 4 s | +0.83% | ✅ |
 | 03.12 09:00 | yedek | 🌐🤝 | GLM | 4 s | -1.40% | ❌ |
 | 03.12 09:00 | yedek | 🌐🤝 | REQ | 4 s | -3.71% | ❌ |
 | 03.12 09:00 | yedek | 🌐🤝 | AUCTION | 4 s | -3.77% | ❌ |
-| 03.12 09:00 | yedek | 🌐🤝 | BNT | 4 s | -3.67% | ❌ |
+| 03.12 09:00 | yedek | 🌐🤝 | FLOW | 4 s | -1.89% | ❌ |
 | 03.12 14:00 | yedek | 🌐🤝 | MASK | 4 s | +4.01% | ✅ |
 | 03.12 14:00 | yedek | 🌐🤝 | FLOW | 4 s | +4.74% | ✅ |
 | 03.12 14:00 | yedek | 🌐🤝 | BONK | 4 s | +4.46% | ✅ |
@@ -70,3 +67,6 @@ _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet <
 | 03.12 14:00 | ana | 🌐🤝 💧 | CVC | 4 s | +1.89% | ✅ |
 | 03.12 14:00 | yedek | 🌐🤝 | TURBO | 4 s | +3.71% | ✅ |
 | 03.12 14:00 | yedek | 🌐🤝 | RLC | 4 s | +5.49% | ✅ |
+| 03.12 15:00 | yedek | 🌐🤝 | SPELL | 4 s | +3.99% | ✅ |
+| 03.12 15:00 | ana | 🌐🤝 💧 | CVC | 4 s | +2.86% | ✅ |
+| 03.12 15:00 | yedek | 🌐🤝 | GRT | 4 s | +6.77% | ✅ |
