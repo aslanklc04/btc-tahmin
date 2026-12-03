@@ -1,49 +1,7 @@
 {
 "gun": "2026-12-03",
-"giden": 9,
+"giden": 10,
 "log": [
-{
-"t": "02.12 04:04",
-"s": "panel",
-"e": "🔻 BTC KISA (24 s) · ABD satıyor z -2.5",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "02.12 08:04",
-"s": "panel",
-"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "02.12 09:04",
-"s": "✅ ana",
-"e": "⛓️ ETH arz/talep SAT (kısa) (SAT-1, 3–7 gün)",
-"k": "gönderildi"
-},
-{
-"t": "02.12 09:04",
-"s": "ℹ️ bilgi",
-"e": "☀️ Günlük özet — 🧭 BTC 02.12 09:00 · $59,921",
-"k": "gönderildi"
-},
-{
-"t": "02.12 13:04",
-"s": "panel",
-"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.1",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "02.12 13:04",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: FIL (z +2.1, 8 saat)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "02.12 18:04",
-"s": "panel",
-"e": "₿ BTC 8 saat Güçlü ↑ · prim ✅ z +0.3",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "02.12 21:04",
 "s": "panel",
@@ -241,6 +199,48 @@
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · prim ⛔ z -2.6",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "03.12 13:05",
+"s": "✅ ana",
+"e": "🧪 24 saat: TNSR (z +1.8)",
+"k": "gönderildi"
+},
+{
+"t": "03.12 13:05",
+"s": "panel",
+"e": "₿ BTC 1 saat Güçlü ↑ · prim ⛔ z -3.5",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "03.12 13:05",
+"s": "panel",
+"e": "🪙 BNB 4s Çok güçlü ↑ · 4 saat · isabet %59 · prim ⛔ z -1.6",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "03.12 13:05",
+"s": "panel",
+"e": "🧪 24 saat: SHIB (z -0.9)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "03.12 13:05",
+"s": "panel",
+"e": "🧪 24 saat: BNB (z -1.6 ⛔)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "03.12 13:05",
+"s": "panel",
+"e": "🧪 24 saat: ADA (z -2.1 ⛔)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "03.12 13:05",
+"s": "panel",
+"e": "💧 💵 ABD güçlü alıyor: ALGO (z +5.1, 24 saat)",
+"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
 }
 ],
 "panelden": 0
