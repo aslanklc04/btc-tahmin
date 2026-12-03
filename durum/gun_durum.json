@@ -4,18 +4,6 @@
 "log": [
 {
 "t": "03.12 13:05",
-"s": "✅ ana",
-"e": "🧪 24 saat: TNSR (z +1.8)",
-"k": "gönderildi"
-},
-{
-"t": "03.12 13:05",
-"s": "panel",
-"e": "₿ BTC 1 saat Güçlü ↑ · prim ⛔ z -3.5",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "03.12 13:05",
 "s": "panel",
 "e": "🪙 BNB 4s Çok güçlü ↑ · 4 saat · isabet %59 · prim ⛔ z -1.6",
 "k": "gitmedi — yalnız panel"
@@ -240,6 +228,18 @@
 "t": "04.12 00:04",
 "s": "panel",
 "e": "₿ BTC 8 saat Çok güçlü ↑ · prim ⛔ z -2.7",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "04.12 01:04",
+"s": "panel",
+"e": "₿ BTC 4 saat Güçlü ↑ ⏰ · prim ⛔ z -1.1",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "04.12 01:04",
+"s": "panel",
+"e": "🔇 BNB ⭐ en güçlü · 4 saat · isabet %60 · prim ⛔ z -1.1",
 "k": "gitmedi — yalnız panel"
 }
 ],
