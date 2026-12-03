@@ -1,12 +1,12 @@
-# 📏 Gerçekçi karne — 03.12.2026 20:05
+# 📏 Gerçekçi karne — 03.12.2026 21:04
 _Giriş: mesajın geldiği dakikadan, kapanış fiyatına limit 60 dk (B; mesajdaki talimat) · vadeli ücret + fonlama · Binance 1 dk mum · 🎯 bugünkü sınıf kuralı. Eski karne (karne.md) saat kapanışından giriş ve %0,04 maliyet sayar → bundan iyimser._
 
 ## Gönderilen sinyaller (B: limit giriş)
 - **✅ ana:** 174 işlem / 99 saat · işlem isabeti %61 · **saat isabeti %55** · işlem başı +0.20% · limit doldu %75
 - **🔸 yedek:** 512 işlem / 63 saat · işlem isabeti %76 · **saat isabeti %70** · işlem başı +0.53% · limit doldu %86
 - **📋 panelden:** 22 işlem / 21 saat · işlem isabeti %41 · **saat isabeti %38** · işlem başı -0.48% · limit doldu %67
-- **Tümü:** 708 işlem / 152 saat · işlem isabeti %71 · **saat isabeti %59** · işlem başı +0.42% · limit doldu %83
-- Piyasadan giriş (D) karşılaştırma, tümü: 858 işlem / 164 saat · işlem isabeti %71 · **saat isabeti %60** · işlem başı +0.34%
+- **Tümü:** 708 işlem / 152 saat · işlem isabeti %71 · **saat isabeti %59** · işlem başı +0.42% · limit doldu %82
+- Piyasadan giriş (D) karşılaştırma, tümü: 860 işlem / 165 saat · işlem isabeti %71 · **saat isabeti %60** · işlem başı +0.34%
 - **💎 ELİT (ana):** limit 13 işlem / 10 saat · işlem isabeti %92 · **saat isabeti %90** · işlem başı +1.20% · piyasadan 17 işlem / 12 saat · işlem isabeti %94 · **saat isabeti %92** · işlem başı +1.28%
 - **ELİT değil (ana):** limit 161 işlem / 97 saat · işlem isabeti %59 · **saat isabeti %54** · işlem başı +0.12% · piyasadan 214 işlem / 104 saat · işlem isabeti %61 · **saat isabeti %53** · işlem başı +0.20%
 - **🌪️ BTC oynak (ana):** limit 47 işlem / 27 saat · işlem isabeti %62 · **saat isabeti %63** · işlem başı +0.16% · piyasadan 65 işlem / 29 saat · işlem isabeti %69 · **saat isabeti %59** · işlem başı +0.38%
@@ -22,4 +22,4 @@ _Giriş: mesajın geldiği dakikadan, kapanış fiyatına limit 60 dk (B; mesajd
 - **🏛️ FOMC/CPI olaylı sinyaller:** 5 işlem / 5 saat · işlem isabeti %20 · **saat isabeti %20** · işlem başı -2.58% — olaysız: 703 işlem / 147 saat · işlem isabeti %71 · **saat isabeti %61** · işlem başı +0.44%
 - **A2 (fonlama yüksek + saatte en iyi 5, PROTOKOL_saat70):** 140 işlem / 70 saat · işlem isabeti %71 · **saat isabeti %70** · işlem başı +0.42% · testte (2025+) saat isabeti %70,5 (sınırda)
 
-_Kayıt: durum/karne_gercek.csv (858 satır) · 22.10 öncesi mesajlarda 🎯 farklıydı/yoktu; burada hepsi bugünkü kuralla ölçülür._
+_Kayıt: durum/karne_gercek.csv (860 satır) · 22.10 öncesi mesajlarda 🎯 farklıydı/yoktu; burada hepsi bugünkü kuralla ölçülür._
