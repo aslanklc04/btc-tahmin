@@ -5,12 +5,6 @@
 {
 "t": "30.11 22:04",
 "s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: FIDA (z +1.7), TNSR (z +1.5), RAY (z +1.1), GLM (z +1.0), SPELL (z +0.9), WIF (z +0.9), LPT (z +0.7), BLUR (z +0.4), JASMY (z +0.4), ARKM (z +0.1)",
-"k": "gönderildi"
-},
-{
-"t": "30.11 22:04",
-"s": "🔸 yedek",
 "e": "🤝 4 saat · BTC ile ortak: OGN (z +0.1), STRK (z +0.1)",
 "k": "gönderildi"
 },
@@ -240,6 +234,12 @@
 "t": "03.12 04:03",
 "s": "panel",
 "e": "₿ BTC 8 saat Güçlü ↑ · prim ✅ z +0.2",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "03.12 07:04",
+"s": "panel",
+"e": "🔻 BTC KISA (24 s) · ABD satıyor z -4.6",
 "k": "gitmedi — yalnız panel"
 }
 ],
