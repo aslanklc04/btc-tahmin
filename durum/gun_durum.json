@@ -5,12 +5,6 @@
 {
 "t": "03.12 09:05",
 "s": "✅ ana",
-"e": "🤝 4 saat · BTC ile ortak: SUSHI (z +4.2), ACH (z +2.4), BNB (z +0.3), RAD (z +3.4)",
-"k": "gönderildi"
-},
-{
-"t": "03.12 09:05",
-"s": "✅ ana",
 "e": "🧪 24 saat: ACH (z +2.4)",
 "k": "gönderildi"
 },
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "📉🔥 💵 ABD güçlü alıyor: BTC (z +3.5, 24 saat)",
 "k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
+},
+{
+"t": "03.12 22:04",
+"s": "panel",
+"e": "🪙 DOGE ⭐ en güçlü · 8 saat · isabet %61 · prim ⚠️ z -0.2",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
