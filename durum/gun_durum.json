@@ -1,43 +1,7 @@
 {
 "gun": "2026-12-03",
-"giden": 10,
+"giden": 12,
 "log": [
-{
-"t": "02.12 21:04",
-"s": "panel",
-"e": "₿ BTC 4 saat Güçlü ↑ ⏰ · prim ✅ z +0.1",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "02.12 22:04",
-"s": "✅ ana",
-"e": "🤝 4 saat · BTC ile ortak: TAO (z +3.8), AVAX (z +3.0)",
-"k": "gönderildi"
-},
-{
-"t": "02.12 22:04",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: LPT (z +1.7), JASMY (z +1.6), STRK (z +1.4), METIS (z +1.0), PENDLE (z +0.7), COTI (z +0.5), STX (z +0.4), GLM (z +0.1)",
-"k": "gönderildi"
-},
-{
-"t": "02.12 22:04",
-"s": "panel",
-"e": "₿ BTC ⭐ en güçlü (8 s) · isabet %63 · prim ✅ z +0.3",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "02.12 22:04",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: AVAX (z +3.0, 4 saat)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "03.12 00:04",
-"s": "panel",
-"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.1",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "03.12 01:04",
 "s": "🔸 yedek",
@@ -241,6 +205,42 @@
 "s": "panel",
 "e": "💧 💵 ABD güçlü alıyor: ALGO (z +5.1, 24 saat)",
 "k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
+},
+{
+"t": "03.12 14:05",
+"s": "✅ ana",
+"e": "🤝 4 saat · BTC ile ortak: CVC (z +4.3), GLM (z +2.1), DOGE (z +1.0), FLOKI (z +0.8)",
+"k": "gönderildi"
+},
+{
+"t": "03.12 14:05",
+"s": "🔸 yedek",
+"e": "🤝 4 saat · BTC ile ortak: TURBO (z +1.0), SOL (z +0.8), MASK (z +0.6), ENS (z +0.6), BONK (z +0.5), FLOW (z +0.4), ARPA (z +0.2), RLC (z +0.2)",
+"k": "gönderildi"
+},
+{
+"t": "03.12 14:05",
+"s": "panel",
+"e": "₿ BTC 1 saat Çok güçlü ↑ · 4 saat Çok güçlü ↑ · prim ⛔ z -1.0",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "03.12 14:05",
+"s": "panel",
+"e": "🤝 4 saat · BTC ile ortak: SUI (z -1.2 ⛔)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "03.12 14:05",
+"s": "panel",
+"e": "🤝 4 saat · BTC ile ortak: ADA (z -2.1 ⛔)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "03.12 14:05",
+"s": "panel",
+"e": "🤝 4 saat · BTC ile ortak: DOT (z -2.3 ⛔)",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
