@@ -1,13 +1,7 @@
 {
-"gun": "2026-12-03",
-"giden": 21,
+"gun": "2026-12-04",
+"giden": 0,
 "log": [
-{
-"t": "03.12 12:03",
-"s": "panel",
-"e": "₿ BTC 1 saat Güçlü ↑ · prim ⛔ z -2.6",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "03.12 13:05",
 "s": "✅ ana",
@@ -240,6 +234,12 @@
 "t": "03.12 23:06",
 "s": "panel",
 "e": "🤝 4 saat · BTC ile ortak: LINK (z -1.2 ⛔)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "04.12 00:04",
+"s": "panel",
+"e": "₿ BTC 8 saat Çok güçlü ↑ · prim ⛔ z -2.7",
 "k": "gitmedi — yalnız panel"
 }
 ],
