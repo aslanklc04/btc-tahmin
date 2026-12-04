@@ -1,25 +1,7 @@
 {
 "gun": "2026-12-05",
-"giden": 0,
+"giden": 2,
 "log": [
-{
-"t": "04.12 19:06",
-"s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: DOGE (z -0.2)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "04.12 19:06",
-"s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: LINK (z -0.3)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "04.12 19:06",
-"s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: OP (z -0.4)",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "04.12 19:06",
 "s": "panel",
@@ -240,6 +222,24 @@
 "t": "05.12 01:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: ALGO (z +3.0, 24 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "05.12 02:06",
+"s": "✅ ana",
+"e": "🧪 24 saat: DOGE (z +0.8), ADA (z +0.5), BNB (z +0.0), GRT (z +13.2), NMR (z +7.7), FET (z +6.6), LTC (z +5.8), EGLD (z +2.5), UMA (z +2.2), TAO (z +2.5)",
+"k": "gönderildi"
+},
+{
+"t": "05.12 02:06",
+"s": "✅ ana",
+"e": "🧪 24 saat: QI (z +5.7), AXS (z +3.9), GMT (z +3.3)",
+"k": "gönderildi"
+},
+{
+"t": "05.12 02:06",
+"s": "panel",
+"e": "₿ BTC 1 saat Güçlü ↑ · prim ⚠️ z -0.9",
 "k": "gitmedi — yalnız panel"
 }
 ],
