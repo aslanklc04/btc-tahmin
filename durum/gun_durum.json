@@ -1,19 +1,7 @@
 {
 "gun": "2026-12-04",
-"giden": 18,
+"giden": 19,
 "log": [
-{
-"t": "04.12 03:06",
-"s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: DOT (z -1.6 ⛔)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "04.12 03:06",
-"s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: ETH (z -1.7 ⛔)",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "04.12 03:06",
 "s": "panel",
@@ -241,6 +229,18 @@
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 04.12 09:00 · $51,530",
 "k": "gönderildi"
+},
+{
+"t": "04.12 10:04",
+"s": "✅ ana",
+"e": "🧪 24 saat: MANA (z +2.0)",
+"k": "gönderildi"
+},
+{
+"t": "04.12 10:04",
+"s": "panel",
+"e": "₿ BTC 1 saat Çok güçlü ↑ · prim ⛔ z -3.7",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
