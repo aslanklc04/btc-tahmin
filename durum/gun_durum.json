@@ -3,18 +3,6 @@
 "giden": 24,
 "log": [
 {
-"t": "04.12 06:04",
-"s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: DOGE (z -2.2 ⛔)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "04.12 07:04",
-"s": "✅ ana",
-"e": "🤝 4 saat · BTC ile ortak: DASH (z +2.2)",
-"k": "gönderildi"
-},
-{
 "t": "04.12 07:04",
 "s": "🔸 yedek",
 "e": "🤝 4 saat · BTC ile ortak: AXL (z +1.5), MANA (z +1.2), COTI (z +1.1), YFI (z +1.1), FLOW (z +1.0), GLM (z +1.0), ROSE (z +1.0), VET (z +0.8), ETC (z +0.7), ALICE (z +0.6)",
@@ -241,6 +229,18 @@
 "s": "panel",
 "e": "₿ BTC 8 saat Çok güçlü ↑ · prim ⚠️ z -1.0",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "04.12 18:04",
+"s": "panel",
+"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +6.1",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "04.12 18:04",
+"s": "panel",
+"e": "💧 💵 ABD güçlü alıyor: FIL (z +3.9, 8 saat)",
+"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
 }
 ],
 "panelden": 0
