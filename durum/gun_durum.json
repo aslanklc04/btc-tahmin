@@ -4,42 +4,6 @@
 "log": [
 {
 "t": "04.12 19:06",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: MANA (z +1.2), SUPER (z +1.1), TIA (z +1.0), LPT (z +0.9), FIL (z +0.8), MINA (z +0.8), SAND (z +0.8), COTI (z +0.7), ALICE (z +0.7), POWR (z +0.7)",
-"k": "gönderildi"
-},
-{
-"t": "04.12 19:06",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: ROSE (z +0.7), BCH (z +0.6), AUCTION (z +0.6), SEI (z +0.6), APE (z +0.5), HBAR (z +0.5), T (z +0.5), BONK (z +0.5), WLD (z +0.5), REZ (z +0.4)",
-"k": "gönderildi"
-},
-{
-"t": "04.12 19:06",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: FIDA (z +0.3), AXL (z +0.3), CTSI (z +0.3), COMP (z +0.2), ANKR (z +0.2), TURBO (z +0.2), ATOM (z +0.2), W (z +0.2), IO (z +0.1), MASK (z +0.1)",
-"k": "gönderildi"
-},
-{
-"t": "04.12 19:06",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: ETC (z +0.1), XRP (z +0.0), JTO (z +0.0), OGN (z +0.0)",
-"k": "gönderildi"
-},
-{
-"t": "04.12 19:06",
-"s": "panel",
-"e": "₿ BTC ⭐ en güçlü (8 s) · isabet %63 · prim ⛔ z -1.3",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "04.12 19:06",
-"s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: SUI (z -0.0)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "04.12 19:06",
 "s": "panel",
 "e": "🤝 4 saat · BTC ile ortak: DOGE (z -0.2)",
 "k": "gitmedi — yalnız panel"
@@ -240,6 +204,42 @@
 "t": "05.12 00:03",
 "s": "panel",
 "e": "₿ BTC 4 saat Güçlü ↑ ⏰ · prim ⛔ z -1.3",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "05.12 01:04",
+"s": "panel",
+"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ⛔ z -2.5",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "05.12 01:04",
+"s": "panel",
+"e": "🪙 ADA ⭐ en güçlü · 8 saat · isabet %59 · prim ⛔ z -2.2",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "05.12 01:04",
+"s": "panel",
+"e": "🪙 BNB 4s Çok güçlü ↑ · 4 saat · isabet %59 · prim ⛔ z -1.6",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "05.12 01:04",
+"s": "panel",
+"e": "🪙 DOGE ⭐ en güçlü · 8 saat · isabet %61 · prim ⚠️ z -0.7",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "05.12 01:04",
+"s": "panel",
+"e": "🧪 24 saat: LINK (z -1.5 ⛔)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "05.12 01:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: ALGO (z +3.0, 24 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
