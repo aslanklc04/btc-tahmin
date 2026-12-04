@@ -1,61 +1,7 @@
 {
 "gun": "2026-12-04",
-"giden": 32,
+"giden": 36,
 "log": [
-{
-"t": "04.12 09:04",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: SAND (z +1.4), ARPA (z +1.4), EGLD (z +1.0), AI (z +0.9), UMA (z +0.5), BNT (z +0.5), REZ (z +0.1), OGN (z +0.0)",
-"k": "gönderildi"
-},
-{
-"t": "04.12 09:04",
-"s": "panel",
-"e": "₿ BTC 1 saat Güçlü ↑ · prim ⛔ z -8.3",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "04.12 09:04",
-"s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: APT (z -0.6)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "04.12 09:04",
-"s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: BNB (z -2.0 ⛔)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "04.12 09:04",
-"s": "ℹ️ bilgi",
-"e": "☀️ Günlük özet — 🧭 BTC 04.12 09:00 · $51,530",
-"k": "gönderildi"
-},
-{
-"t": "04.12 10:04",
-"s": "✅ ana",
-"e": "🧪 24 saat: MANA (z +2.0)",
-"k": "gönderildi"
-},
-{
-"t": "04.12 10:04",
-"s": "panel",
-"e": "₿ BTC 1 saat Çok güçlü ↑ · prim ⛔ z -3.7",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "04.12 11:04",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: YFI (z +1.8), AUDIO (z +1.0), AI (z +1.0), PENDLE (z +0.7), GMT (z +0.5), CVX (z +0.4), RAD (z +0.3), AGLD (z +0.3), VET (z +0.1), FLOW (z +0.1)",
-"k": "gönderildi"
-},
-{
-"t": "04.12 11:04",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: VTHO (z +0.1)",
-"k": "gönderildi"
-},
 {
 "t": "04.12 11:04",
 "s": "panel",
@@ -240,6 +186,60 @@
 "t": "04.12 21:04",
 "s": "panel",
 "e": "🤝 4 saat · BTC ile ortak: BNB (z -0.9)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "04.12 22:05",
+"s": "✅ ana",
+"e": "🧪 24 saat: DOT (z +1.7), SKL (z +3.1)",
+"k": "gönderildi"
+},
+{
+"t": "04.12 22:05",
+"s": "✅ ana",
+"e": "🤝 4 saat · BTC ile ortak: BAND (z +2.5), KSM (z +2.2), ALT (z +2.1), SHIB (z +0.7), ARKM (z +3.0), SUPER (z +2.5), SKL (z +3.1)",
+"k": "gönderildi"
+},
+{
+"t": "04.12 22:05",
+"s": "🔸 yedek",
+"e": "🤝 4 saat · BTC ile ortak: TNSR (z +1.9), ZEN (z +1.8), ETHFI (z +1.3), OGN (z +1.3), ARPA (z +1.2), LPT (z +1.1), MASK (z +1.1), ACH (z +0.9), NMR (z +0.6), UMA (z +0.5)",
+"k": "gönderildi"
+},
+{
+"t": "04.12 22:05",
+"s": "🔸 yedek",
+"e": "🤝 4 saat · BTC ile ortak: BONK (z +0.5), GTC (z +0.3), ENS (z +0.3), AUDIO (z +0.3), ZK (z +0.3), SNX (z +0.1), JTO (z +0.0)",
+"k": "gönderildi"
+},
+{
+"t": "04.12 22:05",
+"s": "panel",
+"e": "₿ BTC 1 saat Çok güçlü ↑ · prim ✅ z +5.4",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "04.12 22:05",
+"s": "panel",
+"e": "🤝 4 saat · BTC ile ortak: BNB (z -1.0 ⛔)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "04.12 22:05",
+"s": "panel",
+"e": "🤝 4 saat · BTC ile ortak: LINK (z -1.5 ⛔)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "04.12 22:05",
+"s": "panel",
+"e": "🧪 24 saat: SHIB (z +0.7)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "04.12 22:05",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: BTC (z +5.4, 24 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
