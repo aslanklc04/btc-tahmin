@@ -1,25 +1,7 @@
 {
 "gun": "2026-12-04",
-"giden": 31,
+"giden": 32,
 "log": [
-{
-"t": "04.12 08:04",
-"s": "panel",
-"e": "🧪 24 saat: BTC (z -2.6 ⛔)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "04.12 09:04",
-"s": "✅ ana",
-"e": "🤝 4 saat · BTC ile ortak: MAGIC (z +2.6), ACH (z +2.1), BONK (z +2.2), CVC (z +3.9)",
-"k": "gönderildi"
-},
-{
-"t": "04.12 09:04",
-"s": "✅ ana",
-"e": "🧪 24 saat: CVC (z +3.9)",
-"k": "gönderildi"
-},
 {
 "t": "04.12 09:04",
 "s": "🔸 yedek",
@@ -240,6 +222,24 @@
 "t": "04.12 20:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Çok güçlü ↑ · prim ⛔ z -1.3",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "04.12 21:04",
+"s": "🔸 yedek",
+"e": "🤝 4 saat · BTC ile ortak: ARKM (z +1.2), BICO (z +0.7), AI (z +0.5), SUSHI (z +0.1)",
+"k": "gönderildi"
+},
+{
+"t": "04.12 21:04",
+"s": "panel",
+"e": "₿ BTC 1 saat Çok güçlü ↑ · prim ⛔ z -2.4",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "04.12 21:04",
+"s": "panel",
+"e": "🤝 4 saat · BTC ile ortak: BNB (z -0.9)",
 "k": "gitmedi — yalnız panel"
 }
 ],
