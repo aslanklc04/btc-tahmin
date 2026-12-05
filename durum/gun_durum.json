@@ -1,19 +1,7 @@
 {
 "gun": "2026-12-06",
-"giden": 1,
+"giden": 2,
 "log": [
-{
-"t": "05.12 09:04",
-"s": "panel",
-"e": "🔇 ADA ⭐ en güçlü · 8 saat · isabet %61 · prim ⛔ z -1.4",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "05.12 09:04",
-"s": "ℹ️ bilgi",
-"e": "☀️ Günlük özet — 🧭 BTC 05.12 09:00 · $44,308",
-"k": "gönderildi"
-},
 {
 "t": "05.12 10:04",
 "s": "panel",
@@ -241,6 +229,18 @@
 "s": "✅ ana",
 "e": "🧪 24 saat: ALICE (z +1.5)",
 "k": "gönderildi"
+},
+{
+"t": "06.12 01:04",
+"s": "✅ ana",
+"e": "🧪 24 saat: LINK (z +0.3), G (z +1.9)",
+"k": "gönderildi"
+},
+{
+"t": "06.12 01:04",
+"s": "panel",
+"e": "₿ BTC 8 saat Çok güçlü ↑ · prim ⚠️ z -0.5",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
