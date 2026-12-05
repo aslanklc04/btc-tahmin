@@ -4,18 +4,6 @@
 "log": [
 {
 "t": "05.12 06:05",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: G (z +2.0), GNO (z +1.7), BNT (z +1.5), ATOM (z +1.4), INJ (z +1.3), GRT (z +1.0), W (z +0.7), ILV (z +0.6), IO (z +0.6), BICO (z +0.5)",
-"k": "gönderildi"
-},
-{
-"t": "05.12 06:05",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: AI (z +0.4), SNX (z +0.4), AXL (z +0.3), ETC (z +0.3), VTHO (z +0.3), PYTH (z +0.2), PUNDIX (z +0.2), APE (z +0.1), AUDIO (z +0.0)",
-"k": "gönderildi"
-},
-{
-"t": "05.12 06:05",
 "s": "panel",
 "e": "₿ BTC ⭐ en güçlü (8 s) · isabet %63 · prim ⛔ z -1.9",
 "k": "gitmedi — yalnız panel"
@@ -241,6 +229,18 @@
 "s": "panel",
 "e": "📉🔥 💧 💵 ABD güçlü alıyor: INJ (z +16.2, 24 saat), LINK (z +6.8, 8 saat)",
 "k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
+},
+{
+"t": "05.12 17:04",
+"s": "panel",
+"e": "₿ BTC 4 saat Güçlü ↑ · 8 saat Çok güçlü ↑ · prim ✅ z +11.4",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "05.12 17:04",
+"s": "panel",
+"e": "🔇 ADA ⭐ en güçlü · 8 saat · isabet %61 · prim ✅ z +0.7",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
