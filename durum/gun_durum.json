@@ -1,13 +1,7 @@
 {
 "gun": "2026-12-05",
-"giden": 20,
+"giden": 21,
 "log": [
-{
-"t": "05.12 09:04",
-"s": "✅ ana",
-"e": "🧪 24 saat: CVC (z +2.7), ILV (z +2.0), ZEN (z +2.9), AMP (z +2.4)",
-"k": "gönderildi"
-},
 {
 "t": "05.12 09:04",
 "s": "panel",
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "🧪 24 saat: DOT (z -0.2)",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "05.12 23:04",
+"s": "✅ ana",
+"e": "🧪 24 saat: TNSR (z +2.9)",
+"k": "gönderildi"
 }
 ],
 "panelden": 0

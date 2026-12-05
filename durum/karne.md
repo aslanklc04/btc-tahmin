@@ -1,9 +1,9 @@
-# 📒 Canlı karne — 05.12.2026 22:04
+# 📒 Canlı karne — 05.12.2026 23:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
 |---|---|---|---|---|---|---|---|
-| ✅ ana (gönderildi) | 320 | %61 | 0.05% | 14.7% | 26 | 327 · %69 · 0.22% | %62 · %67 |
+| ✅ ana (gönderildi) | 321 | %61 | -0.01% | -2.8% | 26 | 328 · %69 · 0.17% | %62 · %67 |
 | 🔸 yedek (gönderildi) | 942 | %56 | -0.01% | -12.0% | 0 | 942 · %75 · 0.06% | %60 · %65 |
 | panel (gönderilmedi) | 1035 | %51 | -0.18% | -184.8% | 15 | 1045 · %58 · -0.15% | — |
 | ↳ 🔸 yedek · 📋 panelden (22.10'dan beri) | 33 | %36 | -0.68% | -22.5% | 0 | 33 · %55 · -0.28% | %69 · %65 · %66 (gerçekçi, 🎯 +0,45σ; 2022–24 · 2025+ · 2026) |
@@ -15,7 +15,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 |---|---|---|---|---|---|---|---|---|
 | ✅ ana | ⛓️ arz/talep | 1 · %100 | 1 | %100 | 3.12% | 3.1% | %58 · %58 | ⏳ veri az |
 | ✅ ana | 🌐🤝 ortak geniş liste | 66 · %53 | 108 | %61 | -0.22% | -24.2% | %69 · %76 | ❌ testin belirgin altında (p 0.050) |
-| ✅ ana | 🌐🧪 24 s geniş liste | 12 · %25 | 133 | %59 | 0.08% | 10.9% | %60 · %60 | ✅ iyi · testle uyumlu |
+| ✅ ana | 🌐🧪 24 s geniş liste | 13 · %23 | 134 | %59 | -0.05% | -6.6% | %60 · %60 | ⚠️ isabet testle uyumlu ama zararda |
 | ✅ ana | 💵 ABD alıyor | 0 | 4 | %0 | -2.52% | -10.1% | %54 · %54 | ⏳ veri az |
 | ✅ ana | 🔀 zıt yön | 0 | 2 | %100 | 0.90% | 1.8% | %64 · %81 | ⏳ veri az |
 | ✅ ana | 🤝 BTC ile ortak | 24 · %71 | 60 | %65 | 0.61% | 36.5% | %63 · %68 | ✅ iyi · testle uyumlu |
@@ -39,7 +39,7 @@ _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet <
 | İşaret | Kapanan | İsabet | İşlem başı net | Açık | Testte (2024+ · 2026) |
 |---|---|---|---|---|---|
 | 📉🔥 | 28 | %86 | 1.64% | 6 | %67 · %71 |
-| 💧 | 57 | %63 | 0.12% | 17 | %68 · %69 |
+| 💧 | 58 | %62 | -0.18% | 17 | %68 · %69 |
 | 🚀 | 1 | %0 | -2.84% | 0 | %65 · %69 |
 - ❌ **ÖNERİ:** 🌐🤝 (108 sinyal, %61 vs test %69, net -0.22%)
 
