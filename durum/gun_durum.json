@@ -5,12 +5,6 @@
 {
 "t": "05.12 06:05",
 "s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: OP (z -0.6)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "05.12 06:05",
-"s": "panel",
 "e": "🤝 4 saat · BTC ile ortak: DOGE (z -0.8)",
 "k": "gitmedi — yalnız panel"
 },
@@ -240,6 +234,12 @@
 "t": "05.12 19:04",
 "s": "panel",
 "e": "🧪 24 saat: OP (z -0.6)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "05.12 20:04",
+"s": "panel",
+"e": "🧪 24 saat: ETH (z -1.0 ⛔)",
 "k": "gitmedi — yalnız panel"
 }
 ],
