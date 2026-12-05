@@ -1,13 +1,7 @@
 {
-"gun": "2026-12-05",
-"giden": 21,
+"gun": "2026-12-06",
+"giden": 1,
 "log": [
-{
-"t": "05.12 09:04",
-"s": "panel",
-"e": "₿ BTC 8 saat Çok güçlü ↑ · prim ⛔ z -1.3",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "05.12 09:04",
 "s": "panel",
@@ -240,6 +234,12 @@
 "t": "05.12 23:04",
 "s": "✅ ana",
 "e": "🧪 24 saat: TNSR (z +2.9)",
+"k": "gönderildi"
+},
+{
+"t": "06.12 00:04",
+"s": "✅ ana",
+"e": "🧪 24 saat: ALICE (z +1.5)",
 "k": "gönderildi"
 }
 ],
