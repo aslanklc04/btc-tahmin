@@ -1,13 +1,7 @@
 {
 "gun": "2026-12-05",
-"giden": 7,
+"giden": 8,
 "log": [
-{
-"t": "04.12 23:06",
-"s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: DOGE (z -2.3 ⛔)",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "04.12 23:06",
 "s": "panel",
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "🪙 DOT ⭐ en güçlü · 8 saat · isabet %61 · prim ✅ z +2.5",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "05.12 13:04",
+"s": "✅ ana",
+"e": "🧪 24 saat: COTI (z +2.7), ETC (z +3.6)",
+"k": "gönderildi"
 }
 ],
 "panelden": 0
