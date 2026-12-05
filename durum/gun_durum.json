@@ -5,12 +5,6 @@
 {
 "t": "04.12 23:06",
 "s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: APT (z -1.1 ⛔)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "04.12 23:06",
-"s": "panel",
 "e": "🤝 4 saat · BTC ile ortak: SUI (z -1.5 ⛔)",
 "k": "gitmedi — yalnız panel"
 },
@@ -241,6 +235,12 @@
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 05.12 09:00 · $44,308",
 "k": "gönderildi"
+},
+{
+"t": "05.12 10:04",
+"s": "panel",
+"e": "📉🔥 💵 ABD güçlü alıyor: CRV (z +3.2, 8 saat)",
+"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
 }
 ],
 "panelden": 0
