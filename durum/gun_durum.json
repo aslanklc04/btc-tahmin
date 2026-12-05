@@ -5,12 +5,6 @@
 {
 "t": "04.12 23:06",
 "s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: CVX (z +1.9), AUCTION (z +1.9), TNSR (z +1.9), POWR (z +1.9), ROSE (z +1.8), CELR (z +1.8), OGN (z +1.5), SUSHI (z +1.3), LPT (z +1.2), FIDA (z +1.1)",
-"k": "gönderildi"
-},
-{
-"t": "04.12 23:06",
-"s": "🔸 yedek",
 "e": "🤝 4 saat · BTC ile ortak: ILV (z +1.0), TURBO (z +0.9), RENDER (z +0.9), AGLD (z +0.8), PYTH (z +0.7), G (z +0.6), W (z +0.6), RSR (z +0.6), COMP (z +0.6), OSMO (z +0.6)",
 "k": "gönderildi"
 },
@@ -240,6 +234,12 @@
 "t": "05.12 06:05",
 "s": "panel",
 "e": "🤝 4 saat · BTC ile ortak: ARB (z -0.8)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "05.12 07:04",
+"s": "panel",
+"e": "🪙 BNB 🟢 A sınıfı · 4 saat · isabet %58 · prim ⛔ z -1.1",
 "k": "gitmedi — yalnız panel"
 }
 ],
