@@ -1,5 +1,5 @@
 # 🏦 Borsadan güçlü çıkış (BTC/ETH) — gölge izleme (mesaj gönderilmez)
-_güncellendi 2026-12-05 12:05 UTC · başlangıç 28.10.2026 · araştırma: isabet %72 · %85 · %90, işlem başı +%0,4 · +%1,5 · +%2,2 · son z: BTC -3.23 · ETH -2.67 (eşik 1,5)_
+_güncellendi 2026-12-05 13:08 UTC · başlangıç 28.10.2026 · araştırma: isabet %72 · %85 · %90, işlem başı +%0,4 · +%1,5 · +%2,2 · son z: BTC -3.23 · ETH -2.67 (eşik 1,5)_
 
 - toplam sinyal: 6 (her biri 2 sürüm) · kapanan satır: 12 · açık: 0
 - stopsuz: 6 kapanan · isabet %67 · işlem başı ort. -3.26% · en kötü -22.2%
