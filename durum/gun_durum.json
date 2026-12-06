@@ -5,18 +5,6 @@
 {
 "t": "05.12 16:06",
 "s": "✅ ana",
-"e": "🤝 4 saat · BTC ile ortak: LINK (z +6.8), SUI (z +3.2), ARB (z +1.0), DOT (z +0.4), INJ (z +16.2), BCH (z +6.0), SEI (z +5.9), FET (z +5.2), TNSR (z +3.2), C98 (z +3.0)",
-"k": "gönderildi"
-},
-{
-"t": "05.12 16:06",
-"s": "✅ ana",
-"e": "🤝 4 saat · BTC ile ortak: WLD (z +3.0), BAND (z +2.8), XTZ (z +2.3), CTSI (z +2.1), PYTH (z +2.1), W (z +2.1), APT (z +1.8), GMT (z +2.5), RPL (z +2.1), PUNDIX (z +3.8)",
-"k": "gönderildi"
-},
-{
-"t": "05.12 16:06",
-"s": "✅ ana",
 "e": "🧪 24 saat: GLM (z +1.5)",
 "k": "gönderildi"
 },
@@ -241,6 +229,18 @@
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 06.12 09:00 · $43,977",
 "k": "gönderildi"
+},
+{
+"t": "06.12 10:04",
+"s": "panel",
+"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.2",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "06.12 10:04",
+"s": "panel",
+"e": "💧 💵 ABD güçlü alıyor: FIL (z +2.2, 8 saat)",
+"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
 }
 ],
 "panelden": 0
