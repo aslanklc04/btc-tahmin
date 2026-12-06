@@ -3,12 +3,6 @@
 "giden": 3,
 "log": [
 {
-"t": "05.12 15:04",
-"s": "panel",
-"e": "📉🔥 💧 💵 ABD güçlü alıyor: NEAR (z +2.8, 24 saat)",
-"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
-},
-{
 "t": "05.12 16:06",
 "s": "✅ ana",
 "e": "🤝 4 saat · BTC ile ortak: LINK (z +6.8), SUI (z +3.2), ARB (z +1.0), DOT (z +0.4), INJ (z +16.2), BCH (z +6.0), SEI (z +5.9), FET (z +5.2), TNSR (z +3.2), C98 (z +3.0)",
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: BTC (z +4.5, 24 saat)",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "06.12 09:03",
+"s": "ℹ️ bilgi",
+"e": "☀️ Günlük özet — 🧭 BTC 06.12 09:00 · $43,977",
+"k": "gönderildi"
 }
 ],
 "panelden": 0
