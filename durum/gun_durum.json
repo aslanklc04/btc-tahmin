@@ -5,18 +5,6 @@
 {
 "t": "05.12 16:06",
 "s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: WIF (z +0.7), AUCTION (z +0.6), ARKM (z +0.6), NMR (z +0.6), TRB (z +0.6), COTI (z +0.4), DASH (z +0.4), MANA (z +0.4), BAT (z +0.4), REQ (z +0.4)",
-"k": "gönderildi"
-},
-{
-"t": "05.12 16:06",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: APE (z +0.4), 1INCH (z +0.3), ICP (z +0.3), RAD (z +0.3), ZEC (z +0.3), SUPER (z +0.3), ILV (z +0.3), JASMY (z +0.3), API3 (z +0.2), BICO (z +0.2)",
-"k": "gönderildi"
-},
-{
-"t": "05.12 16:06",
-"s": "🔸 yedek",
 "e": "🤝 4 saat · BTC ile ortak: REZ (z +0.1), ENA (z +0.1), VTHO (z +0.1), ZEN (z +0.0), COMP (z +0.0), GNO (z +0.0), SKL (z +0.0), AI (z +0.0)",
 "k": "gönderildi"
 },
@@ -241,6 +229,18 @@
 "s": "panel",
 "e": "💧 💵 ABD güçlü alıyor: LINK (z +2.2, 8 saat)",
 "k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
+},
+{
+"t": "06.12 21:04",
+"s": "panel",
+"e": "🔻 BTC KISA (24 s) · ABD satıyor z -4.0",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "06.12 21:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: XRP (z +2.2, 24 saat)",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
