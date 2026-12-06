@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "05.12 16:06",
-"s": "✅ ana",
-"e": "🧪 24 saat: GLM (z +1.5)",
-"k": "gönderildi"
-},
-{
-"t": "05.12 16:06",
 "s": "🔸 yedek",
 "e": "🤝 4 saat · BTC ile ortak: IMX (z +1.9), FIDA (z +1.9), RLC (z +1.9), AXL (z +1.8), GLM (z +1.5), POWR (z +1.5), UNI (z +1.4), QI (z +1.3), OSMO (z +1.3), ANKR (z +1.3)",
 "k": "gönderildi"
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "💧 💵 ABD güçlü alıyor: FIL (z +2.2, 8 saat)",
 "k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
+},
+{
+"t": "06.12 11:03",
+"s": "panel",
+"e": "₿ BTC 8 saat Güçlü ↑ · prim ✅ z +0.4",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
