@@ -5,12 +5,6 @@
 {
 "t": "05.12 14:04",
 "s": "panel",
-"e": "🔇 DOGE ⭐ en güçlü · 8 saat · isabet %61 · prim ✅ z +1.2",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "05.12 14:04",
-"s": "panel",
 "e": "🔇 SHIB ⭐ en güçlü · 8 saat · isabet %60 · prim ✅ z +0.7",
 "k": "gitmedi — yalnız panel"
 },
@@ -240,6 +234,12 @@
 "t": "06.12 02:05",
 "s": "panel",
 "e": "🧪 24 saat: DOGE (z -0.9)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "06.12 03:04",
+"s": "panel",
+"e": "₿ BTC 8 saat Güçlü ↑ · prim ✅ z +0.1",
 "k": "gitmedi — yalnız panel"
 }
 ],
