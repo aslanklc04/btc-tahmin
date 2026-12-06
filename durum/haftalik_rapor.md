@@ -1,3 +1,218 @@
+### 06.12.2026 20:03
+📊 HAFTALIK SONUÇ (BTC modeli, iç ölçüm) — son 7 gün
+ℹ️ BTC ⭐ / A / saatlik sinyaller ve 🔻 kısa artık Telegram'a gönderilmiyor (kazandırmadılar); bu rapor yalnız iç ölçüm.
+• 🟢 A sınıfı (4s): 9/15 tuttu (%60) · ort. %-0.23
+• 🔻 Coinbase kısa (24s): 3/4 tuttu (%75) · ort. %+6.72
+• 4 saat Güçlü ↑ ⏰: 2/5 tuttu (%40) · ort. %-2.27
+• 1 saat Çok güçlü ↑: 4/16 tuttu (%25) · ort. %-0.72
+• ⭐ en güçlü (8s): 4/9 tuttu (%44) · ort. %-2.20
+• 1 saat Güçlü ↑: 5/14 tuttu (%36) · ort. %-0.46
+• 4 saat Çok güçlü ↑: 3/6 tuttu (%50) · ort. %-1.07
+• 8 saat Güçlü ↑: 3/5 tuttu (%60) · ort. %+0.75
+• 8 saat Güçlü ↓: 3/3 tuttu (%100) · ort. %+0.36
+• 8 saat Çok güçlü ↑: 3/6 tuttu (%50) · ort. %-1.50
+• 4 saat Güçlü ↑: 1/1 tuttu (%100) · ort. %+5.10
+💵 ABD onaylı (prim z > 0): 14/24 tuttu (%58) · onaysız: 20/53 tuttu (%38)
+Toplam: 40/84 tuttu (%48)
+(Yön sinyalin ufku sonundaki fiyata göre; ort. = sinyal yönünde getiri)
+
+---
+
+### 06.12.2026 20:03
+🪙📊 ALTCOİN HAFTALIK SONUÇ (iç ölçüm) — son 7 gün
+ℹ️ Gönderilmeyen / yedek sinyaller dahil modelin tüm coin sinyalleri.
+• 🤝 ADA 4s Çok güçlü ↑: 5/9 tuttu (%56) · ort. %+0.97
+• 🤝 ADA 🟢 A sınıfı: 5/9 tuttu (%56) · ort. %-0.02
+• 🤝 ADA ⭐ en güçlü: 1/2 tuttu (%50) · ort. %-0.62
+• ADA ⭐ en güçlü: 0/1 tuttu (%0) · ort. %-8.80
+• ADA ⭐ en güçlü 🔇: 1/2 tuttu (%50) · ort. %+0.38
+• 🤝 APT 4s Çok güçlü ↑: 4/6 tuttu (%67) · ort. %-0.53
+• 🤝 APT ⭐ en güçlü: 2/2 tuttu (%100) · ort. %+4.47
+• 🤝 ARB 🟢 A sınıfı: 2/4 tuttu (%50) · ort. %+2.21
+• 🤝 ARB 4s Çok güçlü ↑: 1/2 tuttu (%50) · ort. %+3.27
+• BNB 🟢 A sınıfı: 5/10 tuttu (%50) · ort. %+0.28
+• 🤝 BNB 🟢 A sınıfı: 2/7 tuttu (%29) · ort. %-3.04
+• 🤝 BNB 4s Çok güçlü ↑: 2/6 tuttu (%33) · ort. %-1.48
+• 🤝 BNB ⭐ en güçlü: 2/5 tuttu (%40) · ort. %-2.40
+• BNB 4s Çok güçlü ↑: 3/8 tuttu (%38) · ort. %-1.35
+• BNB ⭐ en güçlü 🔇: 0/3 tuttu (%0) · ort. %-1.78
+• 🤝 DOGE 4s Çok güçlü ↑: 3/5 tuttu (%60) · ort. %+0.71
+• 🤝 DOGE 🟢 A sınıfı: 4/9 tuttu (%44) · ort. %-1.02
+• DOGE ⭐ en güçlü: 1/2 tuttu (%50) · ort. %-5.22
+• DOGE ⭐ en güçlü 🔇: 1/2 tuttu (%50) · ort. %-0.94
+• 🤝 DOT 4s Çok güçlü ↑: 3/9 tuttu (%33) · ort. %-1.71
+• DOT ⭐ en güçlü: 2/4 tuttu (%50) · ort. %+2.29
+• 🤝 DOT ⭐ en güçlü: 0/1 tuttu (%0) · ort. %-1.71
+• ETH 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+0.69
+• 🤝 ETH 🟢 A sınıfı: 2/4 tuttu (%50) · ort. %+0.08
+• 🤝 ETH 4s Çok güçlü ↑: 1/2 tuttu (%50) · ort. %-0.42
+• 🤝 ETH ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+2.53
+• 🤝 FLOKI 4s Çok güçlü ↑: 4/7 tuttu (%57) · ort. %+0.69
+• 🤝 LINK 🟢 A sınıfı: 3/8 tuttu (%38) · ort. %-0.85
+• 🤝 LINK ⭐ en güçlü: 3/4 tuttu (%75) · ort. %-0.37
+• 🤝 LINK 4s Çok güçlü ↑: 3/6 tuttu (%50) · ort. %-0.49
+• 🤝 NEAR 🟢 A sınıfı: 2/3 tuttu (%67) · ort. %+2.32
+• 🤝 NEAR ⭐ en güçlü: 2/2 tuttu (%100) · ort. %+3.73
+• 🤝 OP 🟢 A sınıfı: 4/5 tuttu (%80) · ort. %+2.28
+• 🤝 PEPE ⭐ en güçlü: 2/2 tuttu (%100) · ort. %+4.99
+• 🤝 SHIB ⭐ en güçlü: 2/3 tuttu (%67) · ort. %-1.78
+• SHIB ⭐ en güçlü 🔇: 1/2 tuttu (%50) · ort. %-0.32
+• 🤝 SUI 4s Çok güçlü ↑: 4/6 tuttu (%67) · ort. %+0.83
+• 🤝 SUI ⭐ en güçlü: 2/3 tuttu (%67) · ort. %+1.88
+• 🤝 1INCH 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-1.14
+• 🤝 1INCH 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-1.14
+• 🤝 ACH 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-3.79
+• 🤝 ACH 🟢 A sınıfı: 1/2 tuttu (%50) · ort. %-1.75
+• 🤝 ALICE ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+2.01
+• 🤝 ALICE 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+2.01
+• 🤝 ALICE 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+2.01
+• 🤝 ALT 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-11.86
+• 🤝 API3 🟢 A sınıfı: 0/2 tuttu (%0) · ort. %-1.34
+• 🤝 ARKM 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-1.98
+• 🤝 ARKM ⭐ en güçlü: 0/1 tuttu (%0) · ort. %-9.09
+• 🤝 AVAX 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-0.15
+• 🤝 AXL 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-0.72
+• 🤝 AXL 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-0.72
+• 🤝 BAND 🟢 A sınıfı: 1/2 tuttu (%50) · ort. %-3.11
+• 🤝 BAND ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+1.64
+• 🤝 BAND 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+1.64
+• 🤝 BCH ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+1.44
+• 🤝 BCH 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+1.44
+• 🤝 BCH 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+1.44
+• 🤝 BONK 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-0.50
+• 🤝 BONK 🟢 A sınıfı: 0/2 tuttu (%0) · ort. %-6.18
+• 🤝 C98 ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+2.35
+• 🤝 C98 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+2.35
+• 🤝 C98 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+2.35
+• 🤝 CELR ⭐ en güçlü: 0/1 tuttu (%0) · ort. %-2.55
+• 🤝 CELR 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-2.55
+• 🤝 CELR 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-2.55
+• 🤝 COTI ⭐ en güçlü: 1/2 tuttu (%50) · ort. %+0.76
+• 🤝 COTI 4s Çok güçlü ↑: 1/2 tuttu (%50) · ort. %+0.76
+• 🤝 COTI 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+2.62
+• 🤝 CTSI ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+2.82
+• 🤝 CTSI 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+2.82
+• 🤝 CTSI 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+2.82
+• 🤝 CVC 🟢 A sınıfı: 1/2 tuttu (%50) · ort. %-0.49
+• 🤝 CVC 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+2.90
+• 🤝 CVX 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+3.39
+• 🤝 DASH 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-1.07
+• 🤝 ENA 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+4.98
+• 🤝 ENA 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+4.98
+• 🤝 ETC 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-11.02
+• 🤝 FET ⭐ en güçlü: 2/2 tuttu (%100) · ort. %+4.59
+• 🤝 FET 4s Çok güçlü ↑: 2/2 tuttu (%100) · ort. %+4.59
+• 🤝 FET 🟢 A sınıfı: 2/2 tuttu (%100) · ort. %+4.59
+• 🤝 GLM ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+1.14
+• 🤝 GLM 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+1.14
+• 🤝 GLM 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+1.14
+• 🤝 GMT ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+2.89
+• 🤝 GMT 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+2.89
+• 🤝 GMT 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+2.89
+• 🤝 G 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-4.00
+• 🤝 INJ ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+3.19
+• 🤝 INJ 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+3.19
+• 🤝 INJ 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+3.19
+• 🤝 JASMY ⭐ en güçlü: 0/1 tuttu (%0) · ort. %-2.41
+• 🤝 JASMY 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-2.41
+• 🤝 JASMY 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-2.41
+• 🤝 KSM 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-1.68
+• 🤝 KSM 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-1.68
+• 🤝 KSM ⭐ en güçlü: 0/1 tuttu (%0) · ort. %-9.63
+• 🤝 MAGIC 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-0.63
+• 🤝 MAGIC 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-0.63
+• 🤝 PENDLE 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-1.30
+• 🤝 PENDLE 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-1.30
+• 🤝 PUNDIX ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+1.78
+• 🤝 PUNDIX 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+1.78
+• 🤝 PUNDIX 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+1.78
+• 🤝 PYTH ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+4.97
+• 🤝 PYTH 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+4.97
+• 🤝 PYTH 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+4.97
+• 🤝 RAD 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-7.10
+• 🤝 RAD ⭐ en güçlü: 0/1 tuttu (%0) · ort. %-11.39
+• 🤝 RAD 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-11.39
+• 🤝 RAY ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+4.08
+• 🤝 RAY 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+4.08
+• 🤝 RAY 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+4.08
+• 🤝 ROSE ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+2.80
+• 🤝 ROSE 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+2.80
+• 🤝 ROSE 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+2.80
+• 🤝 RPL 🟢 A sınıfı: 2/2 tuttu (%100) · ort. %+1.77
+• 🤝 RPL ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+2.45
+• 🤝 RPL 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+2.45
+• 🤝 RSR 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+3.03
+• 🤝 RSR 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+3.03
+• 🤝 SEI ⭐ en güçlü: 2/2 tuttu (%100) · ort. %+3.54
+• 🤝 SEI 4s Çok güçlü ↑: 2/2 tuttu (%100) · ort. %+3.54
+• 🤝 SEI 🟢 A sınıfı: 2/2 tuttu (%100) · ort. %+3.54
+• 🤝 SKL 4s Çok güçlü ↑: 1/2 tuttu (%50) · ort. %-3.45
+• 🤝 SKL 🟢 A sınıfı: 1/2 tuttu (%50) · ort. %-4.11
+• 🤝 SKL ⭐ en güçlü: 0/1 tuttu (%0) · ort. %-7.30
+• 🤝 SPELL ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+2.78
+• 🤝 SPELL 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+2.78
+• 🤝 SPELL 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+2.78
+• 🤝 STX 🟢 A sınıfı: 0/2 tuttu (%0) · ort. %-3.94
+• 🤝 STX ⭐ en güçlü: 0/1 tuttu (%0) · ort. %-4.14
+• 🤝 STX 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-4.14
+• 🤝 SUPER ⭐ en güçlü: 0/1 tuttu (%0) · ort. %-8.56
+• 🤝 SUPER 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-8.56
+• 🤝 SUPER 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-7.77
+• 🤝 SUSHI 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-1.71
+• 🤝 SUSHI 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-1.71
+• 🤝 TAO 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+0.44
+• 🤝 TAO 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+0.44
+• 🤝 TNSR ⭐ en güçlü: 2/2 tuttu (%100) · ort. %+2.22
+• 🤝 TNSR 4s Çok güçlü ↑: 2/2 tuttu (%100) · ort. %+2.22
+• 🤝 TNSR 🟢 A sınıfı: 2/2 tuttu (%100) · ort. %+2.22
+• 🤝 TRB 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+2.34
+• 🤝 TRB 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+2.34
+• 🤝 T 4s Çok güçlü ↑: 0/1 tuttu (%0) · ort. %-8.98
+• 🤝 T 🟢 A sınıfı: 0/1 tuttu (%0) · ort. %-8.98
+• 🤝 WLD ⭐ en güçlü: 2/2 tuttu (%100) · ort. %+3.48
+• 🤝 WLD 4s Çok güçlü ↑: 2/2 tuttu (%100) · ort. %+3.48
+• 🤝 WLD 🟢 A sınıfı: 2/2 tuttu (%100) · ort. %+3.48
+• 🤝 W ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+4.15
+• 🤝 W 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+4.15
+• 🤝 W 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+4.15
+• 🤝 XTZ ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+2.16
+• 🤝 XTZ 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+2.16
+• 🤝 XTZ 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+2.16
+• 🤝 ZRO ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+3.03
+• 🤝 ZRO 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+3.03
+• 🤝 ZRO 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+3.03
+Toplam: 179/312 tuttu (%57)
+🤝 ortak: 164/277 · tek başına: 15/35
+💵 ABD onaylı (prim z > 0): 133/203 tuttu (%66) · onaysız: 46/109 tuttu (%42)
+
+---
+
+### 06.12.2026 20:03
+🧪📊 24 SAAT DENEME — HAFTALIK
+Son 7 gün: 14/50 tuttu (%28) · ort. net %-2.85 · toplam %-142.7
+Başlangıçtan (07.10) beri: 151/288 tuttu (%52) · ort. net %-0.35 · toplam %-99.6
+💵 ABD onaylı: 112/213 tuttu (%53) · ort. net %-0.50 · toplam %-106.6 | onaysız: 38/74 tuttu (%51) · ort. net %+0.09 · toplam %+6.9
+(Giriş: mesaj anındaki fiyat · çıkış: 24 saat sonra · limit komisyon dahil)
+
+---
+
+### 06.12.2026 20:03
+⛓️📊 ARZ/TALEP (ETH) — HAFTALIK
+Bu hafta kapanan: 1/1 tuttu (%100) · ort. net %+0.15 · toplam %+0.2
+Başlangıçtan (08.10) beri: 2/2 tuttu (%100) · ort. net %+1.39 · toplam %+2.8
+Açık işlem: 1
+
+---
+
+### 06.12.2026 20:03
+💵📊 ABD ALIYOR (kendi primi) — HAFTALIK
+Son 7 gün: 17/24 tuttu (%71) · ort. net %+3.21 · toplam %+77.0
+Başlangıçtan (08.10) beri: 53/123 tuttu (%43) · ort. net %+0.15 · toplam %+18.2
+AAVE 1/1 (+5.82) · ALGO 2/2 (+25.29) · AVAX 0/1 (-0.38) · BTC 0/2 (-8.18) · CRV 0/1 (-5.32) · FIL 4/6 (-1.17) · INJ 1/1 (+20.25) · LINK 2/2 (+2.02) · NEAR 3/3 (+7.08) · UNI 2/3 (+0.23) · XRP 2/2 (+1.75)
+(giriş: mesaj anındaki fiyat · çıkış: süre sonu · limit komisyon dahil)
+
+---
+
 ### 29.11.2026 20:04
 📊 HAFTALIK SONUÇ (BTC modeli, iç ölçüm) — son 7 gün
 ℹ️ BTC ⭐ / A / saatlik sinyaller ve 🔻 kısa artık Telegram'a gönderilmiyor (kazandırmadılar); bu rapor yalnız iç ölçüm.
@@ -407,100 +622,4 @@ Açık işlem: 0
 Son 7 gün: 1/5 tuttu (%20) · ort. net %-2.70 · toplam %-13.5
 Başlangıçtan (08.10) beri: 7/19 tuttu (%37) · ort. net %+0.59 · toplam %+11.2
 ALGO 1/1 (+1.98) · CRV 0/2 (-0.78) · INJ 0/1 (-11.21) · NEAR 0/1 (-2.72)
-(giriş: mesaj anındaki fiyat · çıkış: süre sonu · limit komisyon dahil)
-
----
-
-### 25.10.2026 20:03
-📊 HAFTALIK SONUÇ (BTC modeli, iç ölçüm) — son 7 gün
-ℹ️ BTC ⭐ / A / saatlik sinyaller ve 🔻 kısa artık Telegram'a gönderilmiyor (kazandırmadılar); bu rapor yalnız iç ölçüm.
-• 1 saat Güçlü ↑: 6/14 tuttu (%43) · ort. %-0.06
-• ⭐ en güçlü (8s): 2/4 tuttu (%50) · ort. %+0.48
-• 8 saat Güçlü ↓: 2/6 tuttu (%33) · ort. %-0.46
-• 🟢 A sınıfı (4s): 5/13 tuttu (%38) · ort. %-0.14
-• 4 saat Çok güçlü ↑: 2/2 tuttu (%100) · ort. %+0.42
-• 8 saat Güçlü ↑: 2/6 tuttu (%33) · ort. %-0.05
-• 4 saat Güçlü ↑ ⏰: 2/4 tuttu (%50) · ort. %-0.11
-• 8 saat Çok güçlü ↑: 2/5 tuttu (%40) · ort. %-0.11
-• 1 saat Çok güçlü ↑: 3/3 tuttu (%100) · ort. %+0.28
-• 4 saat Güçlü ↑: 0/2 tuttu (%0) · ort. %-0.26
-💵 ABD onaylı (prim z > 0): yok · onaysız: 24/53 tuttu (%45)
-Toplam: 26/59 tuttu (%44)
-(Yön sinyalin ufku sonundaki fiyata göre; ort. = sinyal yönünde getiri)
-
----
-
-### 25.10.2026 20:03
-🪙📊 ALTCOİN HAFTALIK SONUÇ (iç ölçüm) — son 7 gün
-ℹ️ Gönderilmeyen / yedek sinyaller dahil modelin tüm coin sinyalleri.
-• 🤝 ADA ⭐ en güçlü: 2/2 tuttu (%100) · ort. %+2.86
-• 🤝 ADA 4s Çok güçlü ↑: 3/3 tuttu (%100) · ort. %+2.16
-• 🤝 ADA 🟢 A sınıfı: 4/4 tuttu (%100) · ort. %+1.84
-• ADA ⭐ en güçlü 🔇: 0/1 tuttu (%0) · ort. %-0.79
-• 🤝 APT 4s Çok güçlü ↑: 2/2 tuttu (%100) · ort. %+3.40
-• 🤝 ARB 🟢 A sınıfı: 2/2 tuttu (%100) · ort. %+3.50
-• 🤝 ARB 4s Çok güçlü ↑: 2/2 tuttu (%100) · ort. %+0.43
-• 🤝 BNB ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+2.34
-• 🤝 BNB 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+2.34
-• 🤝 BNB 🟢 A sınıfı: 2/2 tuttu (%100) · ort. %+1.76
-• 🤝 DOGE ⭐ en güçlü: 2/2 tuttu (%100) · ort. %+2.95
-• 🤝 DOGE 4s Çok güçlü ↑: 4/4 tuttu (%100) · ort. %+2.02
-• DOGE ⭐ en güçlü 🔇: 1/1 tuttu (%100) · ort. %+0.65
-• 🤝 DOT ⭐ en güçlü: 1/2 tuttu (%50) · ort. %+3.00
-• 🤝 DOT 4s Çok güçlü ↑: 2/3 tuttu (%67) · ort. %+2.47
-• ETH 🟢 A sınıfı: 3/7 tuttu (%43) · ort. %-0.01
-• 🤝 ETH 4s Çok güçlü ↑: 3/4 tuttu (%75) · ort. %+1.03
-• 🤝 ETH 🟢 A sınıfı: 3/4 tuttu (%75) · ort. %-0.30
-• ETH 4s Çok güçlü ↑ 🔇: 0/1 tuttu (%0) · ort. %-0.35
-• 🤝 ETH ⭐ en güçlü: 2/3 tuttu (%67) · ort. %+0.35
-• ETH 4s Çok güçlü ↑: 0/2 tuttu (%0) · ort. %-0.31
-• 🤝 FLOKI 4s Çok güçlü ↑: 4/4 tuttu (%100) · ort. %+2.20
-• 🤝 LINK 🟢 A sınıfı: 4/4 tuttu (%100) · ort. %+1.77
-• 🤝 NEAR 🟢 A sınıfı: 3/4 tuttu (%75) · ort. %+2.61
-• 🤝 NEAR ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+2.36
-• 🤝 OP 🟢 A sınıfı: 2/3 tuttu (%67) · ort. %+2.08
-• 🤝 PEPE ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+2.55
-• 🤝 SHIB ⭐ en güçlü: 3/3 tuttu (%100) · ort. %+1.99
-• 🤝 SUI 4s Çok güçlü ↑: 2/2 tuttu (%100) · ort. %+1.25
-• 🤝 SUI ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+0.92
-• 🤝 BAT 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+0.06
-• 🤝 BNT 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+0.54
-• 🤝 DASH 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+4.48
-• 🤝 FIL 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+0.81
-• 🤝 JTO 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+5.66
-• 🤝 RARE 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+4.36
-• 🤝 SUSHI ⭐ en güçlü: 1/1 tuttu (%100) · ort. %+4.98
-• 🤝 SUSHI 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+4.98
-• 🤝 SUSHI 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+4.98
-• 🤝 TURBO 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+4.46
-• 🤝 TURBO 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+4.46
-• 🤝 WLD 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+5.73
-Toplam: 73/88 tuttu (%83)
-🤝 ortak: 69/76 · tek başına: 4/12
-💵 ABD onaylı (prim z > 0): 21/23 tuttu (%91) · onaysız: 52/65 tuttu (%80)
-
----
-
-### 25.10.2026 20:03
-🧪📊 24 SAAT DENEME — HAFTALIK
-Son 7 gün: 6/15 tuttu (%40) · ort. net %-1.38 · toplam %-20.7
-Başlangıçtan (07.10) beri: 25/43 tuttu (%58) · ort. net %+0.39 · toplam %+16.9
-💵 ABD onaylı: 9/18 tuttu (%50) · ort. net %-1.62 · toplam %-29.2 | onaysız: 15/24 tuttu (%62) · ort. net %+1.92 · toplam %+46.0
-(Giriş: mesaj anındaki fiyat · çıkış: 24 saat sonra · limit komisyon dahil)
-
----
-
-### 25.10.2026 20:03
-⛓️📊 ARZ/TALEP (ETH) — HAFTALIK
-Bu hafta kapanan: sonuçlanan işlem yok
-Başlangıçtan (08.10) beri: 1/1 tuttu (%100) · ort. net %+2.62 · toplam %+2.6
-Açık işlem: 0
-
----
-
-### 25.10.2026 20:03
-💵📊 ABD ALIYOR (kendi primi) — HAFTALIK
-Son 7 gün: 4/7 tuttu (%57) · ort. net %-0.10 · toplam %-0.7
-Başlangıçtan (08.10) beri: 6/14 tuttu (%43) · ort. net %+1.77 · toplam %+24.7
-AAVE 0/1 (-1.30) · CRV 1/1 (+0.11) · FIL 2/3 (-0.32) · INJ 0/1 (-1.23) · UNI 1/1 (+2.71)
 (giriş: mesaj anındaki fiyat · çıkış: süre sonu · limit komisyon dahil)
