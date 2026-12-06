@@ -1,13 +1,7 @@
 {
 "gun": "2026-12-07",
-"giden": 0,
+"giden": 1,
 "log": [
-{
-"t": "05.12 16:06",
-"s": "panel",
-"e": "₿ BTC ⭐ en güçlü (8 s) · isabet %63 · prim ✅ z +5.6",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "05.12 16:06",
 "s": "panel",
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "07.12 02:04",
+"s": "✅ ana",
+"e": "🧪 24 saat: FET (z +2.0), GMT (z +3.2)",
+"k": "gönderildi"
 }
 ],
 "panelden": 0
