@@ -1,4 +1,4 @@
-# 📏 Gerçekçi karne — 06.12.2026 06:05
+# 📏 Gerçekçi karne — 06.12.2026 07:05
 _Giriş: mesajın geldiği dakikadan, kapanış fiyatına limit 60 dk (B; mesajdaki talimat) · vadeli ücret + fonlama · Binance 1 dk mum · 🎯 bugünkü sınıf kuralı. Eski karne (karne.md) saat kapanışından giriş ve %0,04 maliyet sayar → bundan iyimser._
 
 ## Gönderilen sinyaller (B: limit giriş)
@@ -10,7 +10,7 @@ _Giriş: mesajın geldiği dakikadan, kapanış fiyatına limit 60 dk (B; mesajd
 - **💎 ELİT (ana):** limit 31 işlem / 15 saat · işlem isabeti %90 · **saat isabeti %87** · işlem başı +1.17% · piyasadan 36 işlem / 18 saat · işlem isabeti %89 · **saat isabeti %83** · işlem başı +0.77%
 - **ELİT değil (ana):** limit 239 işlem / 114 saat · işlem isabeti %56 · **saat isabeti %51** · işlem başı -0.58% · piyasadan 299 işlem / 121 saat · işlem isabeti %61 · **saat isabeti %50** · işlem başı -0.23%
 - **🌪️ BTC oynak (ana):** limit 66 işlem / 35 saat · işlem isabeti %52 · **saat isabeti %54** · işlem başı -1.11% · piyasadan 85 işlem / 37 saat · işlem isabeti %59 · **saat isabeti %49** · işlem başı -0.79%
-- **💼 Kâğıt üstü hesap (yalnız 💎 ELİT + 🌪️, 12.10'dan beri):** 150 $ ile başlasaydın, her işleme bakiyenin %5'i, kaldıraçsız, mesaj fiyatına limit (dolmayan sayılmaz) → 97 işlem · kârlı %64 · bakiye **147.20 $** (-1.87%) · en büyük düşüş -5.5% _(sırayla bileşik; aynı saatteki işlemler yaklaşık)_
+- **💼 Kâğıt üstü hesap (yalnız 💎 ELİT + 🌪️, 12.10'dan beri):** 150 $ ile başlasaydın, her işleme bakiyenin %5'i, kaldıraçsız, mesaj fiyatına limit (dolmayan sayılmaz) → 97 işlem · kârlı %64 · bakiye **147.20 $** (-1.87%) · en büyük düşüş -5.2% _(sırayla bileşik; aynı saatteki işlemler yaklaşık)_
 
 ## 👻 Gölge izleme (mesaj gitmez; birkaç ay sonra karar için)
 - **🎯 yakın hedef (0,5σ) — yalnız 💎 ELİT + 🌪️, limit giriş:** 97 işlem / 45 saat · işlem isabeti %71 · **saat isabeti %76** · işlem başı -0.18% — aynı işlemler bugünkü hedefle (0,75σ): 97 işlem / 45 saat · işlem isabeti %64 · **saat isabeti %62** · işlem başı -0.38% · karar ≥ 40 işlemde (isabet ≥ %80, net > 0 ve bugünkü netin ≥ %70'i) · **önceden yazılı karar: ❌ gölge kapatılmalı**
