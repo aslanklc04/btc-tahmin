@@ -5,12 +5,6 @@
 {
 "t": "05.12 16:06",
 "s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: ZRX (z +1.2), FLOW (z +1.2), DIA (z +1.1), GRT (z +1.0), TIA (z +1.0), T (z +1.0), LDO (z +0.9), MINA (z +0.9), KSM (z +0.8), UMA (z +0.7)",
-"k": "gönderildi"
-},
-{
-"t": "05.12 16:06",
-"s": "🔸 yedek",
 "e": "🤝 4 saat · BTC ile ortak: WIF (z +0.7), AUCTION (z +0.6), ARKM (z +0.6), NMR (z +0.6), TRB (z +0.6), COTI (z +0.4), DASH (z +0.4), MANA (z +0.4), BAT (z +0.4), REQ (z +0.4)",
 "k": "gönderildi"
 },
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "06.12 18:03",
+"s": "panel",
+"e": "💧 💵 ABD güçlü alıyor: LINK (z +2.2, 8 saat)",
+"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
 }
 ],
 "panelden": 0
