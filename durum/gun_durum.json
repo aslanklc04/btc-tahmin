@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "05.12 19:04",
-"s": "✅ ana",
-"e": "🧪 24 saat: AUCTION (z +2.8)",
-"k": "gönderildi"
-},
-{
-"t": "05.12 19:04",
 "s": "panel",
 "e": "🪙 DOT ⭐ en güçlü · 8 saat · isabet %61 · prim ✅ z +1.4",
 "k": "gitmedi — yalnız panel"
@@ -240,6 +234,12 @@
 "t": "07.12 21:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: SOL (z +3.3, 24 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "07.12 22:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: XRP (z +2.4, 24 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
