@@ -5,18 +5,6 @@
 {
 "t": "05.12 16:06",
 "s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: OP (z -0.7)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "05.12 16:06",
-"s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: ETH (z -0.9)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "05.12 16:06",
-"s": "panel",
 "e": "🤝 4 saat · BTC ile ortak: DOGE (z -1.0)",
 "k": "gitmedi — yalnız panel"
 },
@@ -241,6 +229,18 @@
 "s": "panel",
 "e": "💧 💵 ABD güçlü alıyor: FIL (z +2.9, 8 saat)",
 "k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
+},
+{
+"t": "07.12 08:03",
+"s": "panel",
+"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "07.12 08:03",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: BTC (z +2.2, 24 saat)",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
