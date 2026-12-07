@@ -3,12 +3,6 @@
 "giden": 2,
 "log": [
 {
-"t": "05.12 18:04",
-"s": "panel",
-"e": "🪙 BNB 4s Çok güçlü ↑ · 4 saat · isabet %59 · prim ⚠️ z -0.1",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "05.12 19:04",
 "s": "✅ ana",
 "e": "🧪 24 saat: AUCTION (z +2.8)",
@@ -240,6 +234,12 @@
 "t": "07.12 20:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: UNI (z +2.1, 4 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "07.12 21:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: SOL (z +3.3, 24 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
