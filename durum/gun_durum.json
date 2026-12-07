@@ -5,18 +5,6 @@
 {
 "t": "05.12 16:06",
 "s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: DOGE (z -1.0)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "05.12 16:06",
-"s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: PEPE (z -1.3 ⛔)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "05.12 16:06",
-"s": "panel",
 "e": "🤝 4 saat · BTC ile ortak: ADA (z -3.9 ⛔)",
 "k": "gitmedi — yalnız panel"
 },
@@ -241,6 +229,18 @@
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: BTC (z +2.2, 24 saat)",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "07.12 09:04",
+"s": "panel",
+"e": "💧 💵 ABD güçlü alıyor: UNI (z +4.5, 4 saat)",
+"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
+},
+{
+"t": "07.12 09:04",
+"s": "ℹ️ bilgi",
+"e": "☀️ Günlük özet — 🧭 BTC 07.12 09:00 · $47,834",
+"k": "gönderildi"
 }
 ],
 "panelden": 0
