@@ -1,19 +1,7 @@
 {
-"gun": "2026-12-07",
-"giden": 2,
+"gun": "2026-12-08",
+"giden": 0,
 "log": [
-{
-"t": "05.12 19:04",
-"s": "panel",
-"e": "🪙 DOT ⭐ en güçlü · 8 saat · isabet %61 · prim ✅ z +1.4",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "05.12 19:04",
-"s": "panel",
-"e": "🧪 24 saat: OP (z -0.6)",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "05.12 20:04",
 "s": "panel",
@@ -240,6 +228,18 @@
 "t": "07.12 22:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: XRP (z +2.4, 24 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "08.12 00:04",
+"s": "panel",
+"e": "🔻 BTC KISA (24 s) · ABD satıyor z -6.2",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "08.12 00:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: LINK (z +2.5, 8 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
