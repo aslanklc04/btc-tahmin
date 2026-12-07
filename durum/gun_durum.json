@@ -1,19 +1,7 @@
 {
 "gun": "2026-12-07",
-"giden": 1,
+"giden": 2,
 "log": [
-{
-"t": "05.12 17:04",
-"s": "panel",
-"e": "₿ BTC 4 saat Güçlü ↑ · 8 saat Çok güçlü ↑ · prim ✅ z +11.4",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "05.12 17:04",
-"s": "panel",
-"e": "🔇 ADA ⭐ en güçlü · 8 saat · isabet %61 · prim ✅ z +0.7",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "05.12 18:04",
 "s": "panel",
@@ -240,6 +228,18 @@
 "t": "07.12 16:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +1.5",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "07.12 20:04",
+"s": "✅ ana",
+"e": "🧪 24 saat: SOL (z +1.9)",
+"k": "gönderildi"
+},
+{
+"t": "07.12 20:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: UNI (z +2.1, 4 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
