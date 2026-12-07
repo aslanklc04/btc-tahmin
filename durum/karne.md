@@ -1,11 +1,11 @@
-# 📒 Canlı karne — 07.12.2026 12:04
+# 📒 Canlı karne — 07.12.2026 13:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
 |---|---|---|---|---|---|---|---|
 | ✅ ana (gönderildi) | 354 | %60 | 0.17% | 60.4% | 2 | 355 · %68 · 0.21% | %62 · %67 |
 | 🔸 yedek (gönderildi) | 942 | %56 | -0.01% | -12.0% | 0 | 942 · %75 · 0.06% | %60 · %65 |
-| panel (gönderilmedi) | 1064 | %52 | -0.03% | -30.3% | 5 | 1065 · %59 · -0.12% | — |
+| panel (gönderilmedi) | 1065 | %52 | -0.03% | -30.0% | 5 | 1066 · %59 · -0.12% | — |
 | ↳ 🔸 yedek · 📋 panelden (22.10'dan beri) | 33 | %36 | -0.68% | -22.5% | 0 | 33 · %55 · -0.28% | %69 · %65 · %66 (gerçekçi, 🎯 +0,45σ; 2022–24 · 2025+ · 2026) |
 | ↳ panel · prim ⛔ (filtre) | 385 | %52 | -0.14% | -55.0% | 0 | — | — |
 _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde fiyat hedefe değdiyse oradan çıkılmış sayılır (testte ✅ ana %69–74), değmediyse süre sonu. Geçmiş sinyallere de aynı kuralla uygulanır. Hedef: ✅ ana +0,75σ · 🔸 yedek +0,50σ · 📋 panelden +0,45σ (22.10'dan beri; geçmiş sinyaller de aynı kuralla ölçülür) · ⛓️ ETH ve 🧑 küçük yatırımcıda hedef yok (süre sonunda sat)._
@@ -26,7 +26,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 | 🔸 yedek | 🧪 24 s ana coin | 0 | 9 | %33 | -1.01% | -9.1% | — | ❌ kötü |
 | panel | ₿ BTC saatlik / ⭐ / A | 81 · %43 | 416 | %50 | -0.10% | -42.5% | — | ❌ kötü |
 | panel | 🌐🤝 ortak geniş liste | 0 | 29 | %48 | -0.22% | -6.5% | %60 · %65 | ⚠️ testin altında, belirgin değil (p 0.15) |
-| panel | 💵 ABD alıyor | 26 · %73 | 103 | %50 | 0.39% | 40.4% | — | ⚠️ orta |
+| panel | 💵 ABD alıyor | 26 · %73 | 104 | %50 | 0.39% | 40.7% | — | ⚠️ orta |
 | panel | 🔇/🪙 coin tek | 22 · %41 | 200 | %55 | -0.16% | -32.9% | %55 · %53 | ⚠️ isabet testle uyumlu ama zararda |
 | panel | 🔻 BTC kısa | 4 · %75 | 25 | %56 | 1.50% | 37.6% | — | ✅ iyi |
 | panel | 🤝 BTC ile ortak | 69 · %42 | 185 | %56 | 0.09% | 16.3% | %55 · %53 | ✅ iyi · testle uyumlu |

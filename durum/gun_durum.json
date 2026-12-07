@@ -5,12 +5,6 @@
 {
 "t": "05.12 16:06",
 "s": "panel",
-"e": "🤝 4 saat · BTC ile ortak: ADA (z -3.9 ⛔)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "05.12 16:06",
-"s": "panel",
 "e": "📉🔥 💧 💵 ABD güçlü alıyor: INJ (z +16.2, 24 saat), LINK (z +6.8, 8 saat)",
 "k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
 },
@@ -241,6 +235,12 @@
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 07.12 09:00 · $47,834",
 "k": "gönderildi"
+},
+{
+"t": "07.12 13:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: LINK (z +2.1, 8 saat)",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
