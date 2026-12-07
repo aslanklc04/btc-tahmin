@@ -3,12 +3,6 @@
 "giden": 1,
 "log": [
 {
-"t": "05.12 16:06",
-"s": "panel",
-"e": "📉🔥 💧 💵 ABD güçlü alıyor: INJ (z +16.2, 24 saat), LINK (z +6.8, 8 saat)",
-"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
-},
-{
 "t": "05.12 17:04",
 "s": "panel",
 "e": "₿ BTC 4 saat Güçlü ↑ · 8 saat Çok güçlü ↑ · prim ✅ z +11.4",
@@ -240,6 +234,12 @@
 "t": "07.12 13:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: LINK (z +2.1, 8 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "07.12 16:04",
+"s": "panel",
+"e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +1.5",
 "k": "gitmedi — yalnız panel"
 }
 ],
