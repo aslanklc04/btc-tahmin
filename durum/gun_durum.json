@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "06.12 01:04",
-"s": "✅ ana",
-"e": "🧪 24 saat: LINK (z +0.3), G (z +1.9)",
-"k": "gönderildi"
-},
-{
-"t": "06.12 01:04",
 "s": "panel",
 "e": "₿ BTC 8 saat Çok güçlü ↑ · prim ⚠️ z -0.5",
 "k": "gitmedi — yalnız panel"
@@ -240,6 +234,12 @@
 "t": "08.12 22:04",
 "s": "panel",
 "e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "09.12 02:04",
+"s": "panel",
+"e": "🔻 BTC KISA (24 s) · ABD satıyor z -7.5",
 "k": "gitmedi — yalnız panel"
 }
 ],
