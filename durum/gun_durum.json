@@ -5,12 +5,6 @@
 {
 "t": "06.12 10:04",
 "s": "panel",
-"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.2",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "06.12 10:04",
-"s": "panel",
 "e": "💧 💵 ABD güçlü alıyor: FIL (z +2.2, 8 saat)",
 "k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
 },
@@ -240,6 +234,12 @@
 "t": "09.12 21:03",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: AAVE (z +2.7, 24 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "09.12 22:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: LINK (z +2.1, 8 saat), UNI (z +3.3, 4 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
