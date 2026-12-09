@@ -1,13 +1,7 @@
 {
-"gun": "2026-12-09",
+"gun": "2026-12-10",
 "giden": 0,
 "log": [
-{
-"t": "06.12 10:04",
-"s": "panel",
-"e": "💧 💵 ABD güçlü alıyor: FIL (z +2.2, 8 saat)",
-"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
-},
 {
 "t": "06.12 11:03",
 "s": "panel",
@@ -240,6 +234,12 @@
 "t": "09.12 22:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: LINK (z +2.1, 8 saat), UNI (z +3.3, 4 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "10.12 00:03",
+"s": "panel",
+"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
 "k": "gitmedi — yalnız panel"
 }
 ],
