@@ -3,12 +3,6 @@
 "giden": 0,
 "log": [
 {
-"t": "06.12 11:03",
-"s": "panel",
-"e": "₿ BTC 8 saat Güçlü ↑ · prim ✅ z +0.4",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "06.12 16:04",
 "s": "panel",
 "e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
@@ -240,6 +234,12 @@
 "t": "10.12 00:03",
 "s": "panel",
 "e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "10.12 02:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: UNI (z +2.7, 4 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
