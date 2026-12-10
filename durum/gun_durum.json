@@ -3,12 +3,6 @@
 "giden": 0,
 "log": [
 {
-"t": "06.12 18:03",
-"s": "panel",
-"e": "💧 💵 ABD güçlü alıyor: LINK (z +2.2, 8 saat)",
-"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
-},
-{
 "t": "06.12 21:04",
 "s": "panel",
 "e": "🔻 BTC KISA (24 s) · ABD satıyor z -4.0",
@@ -240,6 +234,12 @@
 "t": "10.12 03:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: DOGE (z +3.1, 24 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "10.12 06:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: LINK (z +2.8, 8 saat), ALGO (z +3.2, 24 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
