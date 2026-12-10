@@ -1,4 +1,4 @@
-# 📒 Canlı karne — 10.12.2026 06:04
+# 📒 Canlı karne — 10.12.2026 07:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
@@ -20,7 +20,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 | ✅ ana | 🔀 zıt yön | 2 · %100 | 4 | %100 | 1.09% | 4.4% | %64 · %81 | ⏳ veri az |
 | ✅ ana | 🤝 BTC ile ortak | 24 · %71 | 60 | %65 | 0.61% | 36.5% | %63 · %68 | ✅ iyi · testle uyumlu |
 | ✅ ana | 🧪 24 s ana coin | 6 · %33 | 17 | %59 | -0.04% | -0.7% | %59 · %51 | ⚠️ orta |
-| 🔸 yedek | 🌐🤝 ortak geniş liste | 360 · %38 | 903 | %56 | -0.03% | -27.4% | %60 · %65 | ❌ testin belirgin altında (p 0.022) |
+| 🔸 yedek | 🌐🤝 ortak geniş liste | 350 · %37 | 903 | %56 | -0.03% | -27.4% | %60 · %65 | ❌ testin belirgin altında (p 0.022) |
 | 🔸 yedek | 💵 ABD alıyor | 0 | 20 | %40 | 0.98% | 19.5% | — | ⚠️ orta |
 | 🔸 yedek | 🔇/🪙 coin tek | 0 | 10 | %50 | 0.50% | 5.0% | — | ⚠️ orta |
 | 🔸 yedek | 🧪 24 s ana coin | 0 | 9 | %33 | -1.01% | -9.1% | — | ❌ kötü |
@@ -29,7 +29,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 | panel | 💵 ABD alıyor | 34 · %59 | 120 | %50 | 0.35% | 41.6% | — | ⚠️ orta |
 | panel | 🔇/🪙 coin tek | 22 · %41 | 200 | %55 | -0.16% | -32.9% | %55 · %53 | ⚠️ isabet testle uyumlu ama zararda |
 | panel | 🔻 BTC kısa | 5 · %60 | 28 | %54 | 1.07% | 30.1% | — | ⚠️ orta |
-| panel | 🤝 BTC ile ortak | 66 · %39 | 185 | %56 | 0.09% | 16.3% | %55 · %53 | ✅ iyi · testle uyumlu |
+| panel | 🤝 BTC ile ortak | 65 · %38 | 185 | %56 | 0.09% | 16.3% | %55 · %53 | ✅ iyi · testle uyumlu |
 | panel | 🧪 24 s ana coin | 15 · %47 | 106 | %49 | -0.40% | -42.6% | %55 · %53 | ⚠️ testin altında, belirgin değil (p 0.11) |
 
 **Önceden yazılı karar (15.10.2026):** 12.11.2026 tarihinden itibaren ✅ ana türünde ≥ 20 kapanan sinyal varken canlı isabet testin belirgin altında (binom p < 0,05) VE işlem başı net < 0 ise → ana'dan çıkarma önerisi (kullanıcıya sorulur).
