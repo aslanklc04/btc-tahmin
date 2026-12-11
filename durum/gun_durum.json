@@ -3,12 +3,6 @@
 "giden": 0,
 "log": [
 {
-"t": "07.12 22:04",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: XRP (z +2.4, 24 saat)",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "08.12 00:04",
 "s": "panel",
 "e": "🔻 BTC KISA (24 s) · ABD satıyor z -6.2",
@@ -240,6 +234,12 @@
 "t": "11.12 18:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · 8 saat Güçlü ↑ · prim ✅ z +0.9",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "11.12 20:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: AAVE (z +2.1, 24 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
