@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "07.12 09:04",
-"s": "panel",
-"e": "💧 💵 ABD güçlü alıyor: UNI (z +4.5, 4 saat)",
-"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
-},
-{
-"t": "07.12 09:04",
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 07.12 09:00 · $47,834",
 "k": "gönderildi"
@@ -240,6 +234,12 @@
 "t": "11.12 02:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · 4 saat Güçlü ↑ ⏰ · prim ✅ z +0.8",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "11.12 03:04",
+"s": "panel",
+"e": "₿ BTC 8 saat Güçlü ↑ · prim ✅ z +1.0",
 "k": "gitmedi — yalnız panel"
 }
 ],
