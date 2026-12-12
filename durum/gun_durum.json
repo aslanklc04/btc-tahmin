@@ -3,18 +3,6 @@
 "giden": 0,
 "log": [
 {
-"t": "08.12 05:03",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: NEAR (z +2.5, 24 saat)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "08.12 09:04",
-"s": "ℹ️ bilgi",
-"e": "☀️ Günlük özet — 🧭 BTC 08.12 09:00 · $47,556",
-"k": "gönderildi"
-},
-{
 "t": "08.12 13:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: BTC (z +2.2, 24 saat)",
@@ -241,6 +229,18 @@
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 12.12 09:00 · $47,477",
 "k": "gönderildi"
+},
+{
+"t": "12.12 16:03",
+"s": "panel",
+"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "12.12 16:03",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: BTC (z +2.1, 24 saat)",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
