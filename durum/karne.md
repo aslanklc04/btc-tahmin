@@ -1,9 +1,9 @@
-# 📒 Canlı karne — 13.12.2026 19:06
+# 📒 Canlı karne — 13.12.2026 20:03
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
 |---|---|---|---|---|---|---|---|
-| ✅ ana (gönderildi) | 357 | %60 | 0.16% | 57.6% | 2 | 357 · %68 · 0.20% | %62 · %67 |
+| ✅ ana (gönderildi) | 358 | %59 | 0.16% | 56.8% | 1 | 358 · %68 · 0.19% | %62 · %67 |
 | 🔸 yedek (gönderildi) | 942 | %56 | -0.01% | -12.0% | 0 | 942 · %75 · 0.06% | %60 · %65 |
 | panel (gönderilmedi) | 1125 | %51 | -0.04% | -44.1% | 2 | 1126 · %59 · -0.10% | — |
 | ↳ 🔸 yedek · 📋 panelden (22.10'dan beri) | 33 | %36 | -0.68% | -22.5% | 0 | 33 · %55 · -0.28% | %69 · %65 · %66 (gerçekçi, 🎯 +0,45σ; 2022–24 · 2025+ · 2026) |
@@ -15,7 +15,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 |---|---|---|---|---|---|---|---|---|
 | ✅ ana | ⛓️ arz/talep | 1 · %100 | 2 | %100 | 7.07% | 14.1% | %58 · %58 | ⏳ veri az |
 | ✅ ana | 🌐🤝 ortak geniş liste | 0 | 108 | %61 | -0.22% | -24.2% | %69 · %76 | ❌ testin belirgin altında (p 0.050) |
-| ✅ ana | 🌐🧪 24 s geniş liste | 10 · %80 | 162 | %57 | 0.23% | 37.6% | %60 · %60 | ✅ iyi · testle uyumlu |
+| ✅ ana | 🌐🧪 24 s geniş liste | 11 · %73 | 163 | %56 | 0.23% | 36.8% | %60 · %60 | ✅ iyi · testle uyumlu |
 | ✅ ana | 💵 ABD alıyor | 0 | 4 | %0 | -2.52% | -10.1% | %54 · %54 | ⏳ veri az |
 | ✅ ana | 🔀 zıt yön | 0 | 4 | %100 | 1.09% | 4.4% | %64 · %81 | ⏳ veri az |
 | ✅ ana | 🤝 BTC ile ortak | 0 | 60 | %65 | 0.61% | 36.5% | %63 · %68 | ✅ iyi · testle uyumlu |
@@ -30,7 +30,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 | panel | 🔇/🪙 coin tek | 0 | 200 | %55 | -0.16% | -32.9% | %55 · %53 | ⚠️ isabet testle uyumlu ama zararda |
 | panel | 🔻 BTC kısa | 3 · %33 | 28 | %54 | 1.07% | 30.1% | — | ⚠️ orta |
 | panel | 🤝 BTC ile ortak | 0 | 185 | %56 | 0.09% | 16.3% | %55 · %53 | ✅ iyi · testle uyumlu |
-| panel | 🧪 24 s ana coin | 5 · %100 | 107 | %50 | -0.37% | -39.8% | %55 · %53 | ⚠️ testin altında, belirgin değil (p 0.13) |
+| panel | 🧪 24 s ana coin | 4 · %100 | 107 | %50 | -0.37% | -39.8% | %55 · %53 | ⚠️ testin altında, belirgin değil (p 0.13) |
 
 **Önceden yazılı karar (15.10.2026):** 12.11.2026 tarihinden itibaren ✅ ana türünde ≥ 20 kapanan sinyal varken canlı isabet testin belirgin altında (binom p < 0,05) VE işlem başı net < 0 ise → ana'dan çıkarma önerisi (kullanıcıya sorulur).
 _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet < %50 ve zararda · ≥ 20 sinyal + test varsa testle karşılaştırılır · ⏳ = 5'ten az kapanan_
@@ -46,28 +46,28 @@ _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet <
 ## Son 25 kapanan (gönderilen)
 | Saat | Sınıf | Tür | Coin | Süre | Net | |
 |---|---|---|---|---|---|---|
-| 05.12 16:00 | yedek | 🌐🤝 | UNI | 4 s | +3.27% | ✅ |
 | 05.12 16:00 | yedek | 🌐🤝 | POWR | 4 s | +4.13% | ✅ |
-| 05.12 16:00 | yedek | 🌐🤝 | ZRX | 4 s | +1.50% | ✅ |
+| 05.12 16:00 | yedek | 🌐🤝 | FLOW | 4 s | +3.90% | ✅ |
 | 05.12 16:00 | yedek | 🌐🤝 | AXL | 4 s | +5.96% | ✅ |
 | 05.12 16:00 | yedek | 🌐🤝 | RLC | 4 s | +4.34% | ✅ |
 | 05.12 16:00 | yedek | 🌐🤝 | FIDA | 4 s | +4.39% | ✅ |
 | 05.12 16:00 | yedek | 🌐🤝 | IMX | 4 s | +5.31% | ✅ |
 | 05.12 16:00 | ana | 🌐🧪 💧 | GLM | 24 s | +10.28% | ✅ |
-| 05.12 16:00 | ana | 🌐🤝 | PUNDIX | 4 s | +1.74% | ✅ |
 | 05.12 16:00 | yedek | 🌐🤝 | GLM | 4 s | +3.59% | ✅ |
+| 05.12 16:00 | ana | 🌐🤝 | PUNDIX | 4 s | +1.74% | ✅ |
 | 05.12 19:00 | ana | 🌐🧪 💧 | AUCTION | 24 s | +9.03% | ✅ |
-| 05.12 22:00 | ana | 🧪 📉🔥💧 | SHIB | 24 s | +10.27% | ✅ |
 | 05.12 22:00 | ana | 🔀 📉🔥💧 | DOGE | 4 s | +1.22% | ✅ |
+| 05.12 22:00 | ana | 🧪 📉🔥💧 | SHIB | 24 s | +10.27% | ✅ |
 | 05.12 22:00 | ana | 🔀 📉🔥💧 | SHIB | 4 s | +1.33% | ✅ |
 | 05.12 23:00 | ana | 🌐🧪 💧 | TNSR | 24 s | +7.26% | ✅ |
 | 06.12 00:00 | ana | 🌐🧪 💧 | ALICE | 24 s | +10.74% | ✅ |
 | 06.12 01:00 | ana | 🧪 📉🔥💧 | LINK | 24 s | +2.76% | ✅ |
-| 06.12 02:00 | ana | 🌐🧪 | INJ | 24 s | +9.13% | ✅ |
 | 06.12 02:00 | ana | 🌐🧪 💧 | C98 | 24 s | +7.88% | ✅ |
 | 06.12 02:00 | ana | 🌐🧪 💧 | SNX | 24 s | +5.49% | ✅ |
 | 06.12 02:00 | ana | 🌐🧪 💧 | BAND | 24 s | +2.85% | ✅ |
+| 06.12 02:00 | ana | 🌐🧪 | INJ | 24 s | +9.13% | ✅ |
 | 06.12 02:00 | ana | 🌐🧪 | GMT | 24 s | +6.54% | ✅ |
-| 07.12 02:00 | ana | 🌐🧪 | GMT | 24 s | +1.15% | ✅ |
 | 07.12 02:00 | ana | 🌐🧪 💧 | FET | 24 s | -2.05% | ❌ |
+| 07.12 02:00 | ana | 🌐🧪 | GMT | 24 s | +1.15% | ✅ |
 | 07.12 20:00 | ana | 🌐🧪 | SOL | 24 s | -1.86% | ❌ |
+| 12.12 20:00 | ana | 🌐🧪 | SOL | 24 s | -0.77% | ❌ |
