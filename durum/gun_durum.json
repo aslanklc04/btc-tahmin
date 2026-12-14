@@ -1,25 +1,7 @@
 {
 "gun": "2026-12-14",
-"giden": 1,
+"giden": 2,
 "log": [
-{
-"t": "10.12 06:04",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: LINK (z +2.8, 8 saat), ALGO (z +3.2, 24 saat)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "10.12 09:04",
-"s": "ℹ️ bilgi",
-"e": "☀️ Günlük özet — 🧭 BTC 10.12 09:00 · $48,662",
-"k": "gönderildi"
-},
-{
-"t": "10.12 10:04",
-"s": "panel",
-"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "10.12 15:03",
 "s": "panel",
@@ -241,6 +223,24 @@
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: BTC (z +2.1, 24 saat)",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "14.12 21:04",
+"s": "🔸 yedek",
+"e": "🤝 4 saat · BTC ile ortak: TURBO (z +1.9), XRP (z +0.7), YFI (z +0.3), WLD (z +0.1), RARE (z +0.0)",
+"k": "gönderildi"
+},
+{
+"t": "14.12 21:04",
+"s": "panel",
+"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.6",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "14.12 21:04",
+"s": "panel",
+"e": "🤝 4 saat · BTC ile ortak: DOGE (z +1.0), ETH (z +0.7)",
+"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
 }
 ],
 "panelden": 0
