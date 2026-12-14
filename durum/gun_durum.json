@@ -1,19 +1,7 @@
 {
 "gun": "2026-12-14",
-"giden": 0,
+"giden": 1,
 "log": [
-{
-"t": "09.12 14:04",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: LINK (z +2.1, 8 saat)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "09.12 15:04",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: BTC (z +2.7, 24 saat), XRP (z +2.2, 24 saat), NEAR (z +2.1, 24 saat), SOL (z +4.7, 24 saat)",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "09.12 16:04",
 "s": "panel",
@@ -240,6 +228,18 @@
 "t": "13.12 18:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: BTC (z +3.3, 24 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "14.12 05:04",
+"s": "🔸 yedek",
+"e": "🤝 4 saat · BTC ile ortak: WLD (z +1.7), RLC (z +1.3), YFI (z +1.0), TAO (z +0.3)",
+"k": "gönderildi"
+},
+{
+"t": "14.12 05:04",
+"s": "panel",
+"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +7.3",
 "k": "gitmedi — yalnız panel"
 }
 ],
