@@ -1,49 +1,7 @@
 {
 "gun": "2026-12-15",
-"giden": 3,
+"giden": 6,
 "log": [
-{
-"t": "11.12 03:04",
-"s": "panel",
-"e": "₿ BTC 8 saat Güçlü ↑ · prim ✅ z +1.0",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "11.12 04:03",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: BTC (z +3.0, 24 saat)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "11.12 06:04",
-"s": "panel",
-"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.2",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "11.12 09:04",
-"s": "panel",
-"e": "🧪 24 saat: LINK (z +0.8)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "11.12 09:04",
-"s": "ℹ️ bilgi",
-"e": "☀️ Günlük özet — 🧭 BTC 11.12 09:00 · $46,615",
-"k": "gönderildi"
-},
-{
-"t": "11.12 10:04",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: FIL (z +2.3, 8 saat)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "11.12 18:04",
-"s": "panel",
-"e": "₿ BTC 1 saat Güçlü ↑ · 8 saat Güçlü ↑ · prim ✅ z +0.9",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "11.12 20:04",
 "s": "panel",
@@ -241,6 +199,48 @@
 "s": "panel",
 "e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.3",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "15.12 02:05",
+"s": "🔸 yedek",
+"e": "🤝 4 saat · BTC ile ortak: SUPER (z +1.9), TNSR (z +1.8), CVC (z +1.7), SOL (z +1.2), JTO (z +1.1), XTZ (z +1.0), KSM (z +1.0), JASMY (z +1.0), AGLD (z +0.8), XRP (z +0.7)",
+"k": "gönderildi"
+},
+{
+"t": "15.12 02:05",
+"s": "🔸 yedek",
+"e": "🤝 4 saat · BTC ile ortak: ZEC (z +0.7), GTC (z +0.7), ALICE (z +0.5), WLD (z +0.5), TURBO (z +0.4), OGN (z +0.4), RAY (z +0.4), BICO (z +0.3), ALGO (z +0.3), ACH (z +0.2)",
+"k": "gönderildi"
+},
+{
+"t": "15.12 02:05",
+"s": "🔸 yedek",
+"e": "🤝 4 saat · BTC ile ortak: ATOM (z +0.2), AAVE (z +0.2), LQTY (z +0.1)",
+"k": "gönderildi"
+},
+{
+"t": "15.12 02:05",
+"s": "panel",
+"e": "₿ BTC 1 saat Güçlü ↑ · 4 saat Çok güçlü ↑ · prim ⛔ z -1.8",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "15.12 02:05",
+"s": "panel",
+"e": "🤝 4 saat · BTC ile ortak: LINK (z -0.1)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "15.12 02:05",
+"s": "panel",
+"e": "🤝 4 saat · BTC ile ortak: BNB (z -0.2)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "15.12 02:05",
+"s": "panel",
+"e": "🤝 4 saat · BTC ile ortak: ETH (z +0.5), DOGE (z +0.3)",
+"k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
 }
 ],
 "panelden": 0
