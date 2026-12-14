@@ -3,12 +3,6 @@
 "giden": 1,
 "log": [
 {
-"t": "09.12 18:04",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: UNI (z +3.0, 4 saat)",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "09.12 21:03",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: AAVE (z +2.7, 24 saat)",
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "₿ BTC 4 saat Güçlü ↑ · prim ✅ z +3.0",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "14.12 09:04",
+"s": "ℹ️ bilgi",
+"e": "☀️ Günlük özet — 🧭 BTC 14.12 09:00 · $47,472",
+"k": "gönderildi"
 }
 ],
 "panelden": 0
