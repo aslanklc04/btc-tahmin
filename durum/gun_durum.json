@@ -3,12 +3,6 @@
 "giden": 9,
 "log": [
 {
-"t": "13.12 09:04",
-"s": "ℹ️ bilgi",
-"e": "☀️ Günlük özet — 🧭 BTC 13.12 09:00 · $48,437",
-"k": "gönderildi"
-},
-{
 "t": "13.12 18:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: BTC (z +3.3, 24 saat)",
@@ -240,6 +234,12 @@
 "t": "15.12 10:04",
 "s": "panel",
 "e": "🪙 BNB 4s Çok güçlü ↑ · 4 saat · isabet %59 · prim ✅ z +0.9",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "15.12 18:03",
+"s": "panel",
+"e": "₿ BTC 8 saat Güçlü ↑ · prim ✅ z +0.2",
 "k": "gitmedi — yalnız panel"
 }
 ],
