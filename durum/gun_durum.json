@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "14.12 05:04",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: WLD (z +1.7), RLC (z +1.3), YFI (z +1.0), TAO (z +0.3)",
-"k": "gönderildi"
-},
-{
-"t": "14.12 05:04",
 "s": "panel",
 "e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +7.3",
 "k": "gitmedi — yalnız panel"
@@ -240,6 +234,12 @@
 "t": "15.12 20:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: FIL (z +2.4, 8 saat)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "15.12 22:04",
+"s": "panel",
+"e": "🔻 BTC KISA (24 s) · ABD satıyor z -4.3",
 "k": "gitmedi — yalnız panel"
 }
 ],
