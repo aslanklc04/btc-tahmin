@@ -3,12 +3,6 @@
 "giden": 6,
 "log": [
 {
-"t": "11.12 20:04",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: AAVE (z +2.1, 24 saat)",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "12.12 06:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: NEAR (z +2.6, 24 saat)",
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "🤝 4 saat · BTC ile ortak: ETH (z +0.5), DOGE (z +0.3)",
 "k": "gitmedi — yalnız panel (⬇️ Bayes: ana'dan indi)"
+},
+{
+"t": "15.12 03:04",
+"s": "panel",
+"e": "₿ BTC 4 saat Güçlü ↑ ⏰ · prim ⚠️ z -0.4",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
