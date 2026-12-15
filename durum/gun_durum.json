@@ -5,12 +5,6 @@
 {
 "t": "13.12 00:04",
 "s": "panel",
-"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "13.12 00:04",
-"s": "panel",
 "e": "💵 ABD güçlü alıyor: AAVE (z +2.6, 24 saat)",
 "k": "gitmedi — yalnız panel"
 },
@@ -240,6 +234,12 @@
 "t": "15.12 07:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +0.2",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "15.12 08:04",
+"s": "panel",
+"e": "₿ BTC 4 saat Güçlü ↑ · prim ✅ z +0.3",
 "k": "gitmedi — yalnız panel"
 }
 ],
