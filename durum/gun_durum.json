@@ -3,12 +3,6 @@
 "giden": 9,
 "log": [
 {
-"t": "13.12 18:04",
-"s": "panel",
-"e": "💵 ABD güçlü alıyor: BTC (z +3.3, 24 saat)",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "14.12 05:04",
 "s": "🔸 yedek",
 "e": "🤝 4 saat · BTC ile ortak: WLD (z +1.7), RLC (z +1.3), YFI (z +1.0), TAO (z +0.3)",
@@ -240,6 +234,12 @@
 "t": "15.12 18:03",
 "s": "panel",
 "e": "₿ BTC 8 saat Güçlü ↑ · prim ✅ z +0.2",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "15.12 20:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: FIL (z +2.4, 8 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
