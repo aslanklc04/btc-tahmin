@@ -3,18 +3,6 @@
 "giden": 0,
 "log": [
 {
-"t": "14.12 10:04",
-"s": "panel",
-"e": "🔻 BTC KISA (24 s) · ABD satıyor z -6.7",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "14.12 12:04",
-"s": "panel",
-"e": "₿ BTC 4 saat Güçlü ↑ ⏰ · prim ✅ z +2.0",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "14.12 17:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: LINK (z +2.4, 8 saat)",
@@ -241,6 +229,18 @@
 "s": "panel",
 "e": "🪙 BNB 🟢 A sınıfı · 4 saat · isabet %58 · prim ⚠️ z -0.3",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "16.12 09:04",
+"s": "ℹ️ bilgi",
+"e": "☀️ Günlük özet — 🧭 BTC 16.12 09:00 · $44,756",
+"k": "gönderildi"
+},
+{
+"t": "16.12 09:04",
+"s": "ℹ️ bilgi",
+"e": "⛓️ ETH AL-3 işlemi kapandı — ❌ tutmadı",
+"k": "gönderildi"
 }
 ],
 "panelden": 0
