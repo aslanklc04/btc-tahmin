@@ -1,9 +1,9 @@
-# 📒 Canlı karne — 17.12.2026 21:04
+# 📒 Canlı karne — 17.12.2026 22:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
 |---|---|---|---|---|---|---|---|
-| ✅ ana (gönderildi) | 362 | %59 | 0.14% | 49.2% | 2 | 363 · %67 · 0.18% | %62 · %67 |
+| ✅ ana (gönderildi) | 363 | %59 | 0.15% | 54.1% | 1 | 363 · %67 · 0.18% | %62 · %67 |
 | 🔸 yedek (gönderildi) | 995 | %54 | -0.05% | -45.5% | 0 | 995 · %73 · 0.04% | %60 · %65 |
 | panel (gönderilmedi) | 1165 | %51 | -0.05% | -54.6% | 1 | 1165 · %58 · -0.11% | — |
 | ↳ 🔸 yedek · 📋 panelden (22.10'dan beri) | 33 | %36 | -0.68% | -22.5% | 0 | 33 · %55 · -0.28% | %69 · %65 · %66 (gerçekçi, 🎯 +0,45σ; 2022–24 · 2025+ · 2026) |
@@ -15,7 +15,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 |---|---|---|---|---|---|---|---|---|
 | ✅ ana | ⛓️ arz/talep | 0 | 2 | %100 | 7.07% | 14.1% | %58 · %58 | ⏳ veri az |
 | ✅ ana | 🌐🤝 ortak geniş liste | 2 · %0 | 110 | %60 | -0.25% | -27.3% | %69 · %76 | ❌ testin belirgin altında (p 0.028) |
-| ✅ ana | 🌐🧪 24 s geniş liste | 1 · %0 | 163 | %56 | 0.23% | 36.8% | %60 · %60 | ✅ iyi · testle uyumlu |
+| ✅ ana | 🌐🧪 24 s geniş liste | 2 · %50 | 164 | %57 | 0.25% | 41.6% | %60 · %60 | ✅ iyi · testle uyumlu |
 | ✅ ana | 💵 ABD alıyor | 0 | 4 | %0 | -2.52% | -10.1% | %54 · %54 | ⏳ veri az |
 | ✅ ana | 🔀 zıt yön | 0 | 4 | %100 | 1.09% | 4.4% | %64 · %81 | ⏳ veri az |
 | ✅ ana | 🤝 BTC ile ortak | 2 · %0 | 62 | %63 | 0.52% | 32.0% | %63 · %68 | ✅ iyi · testle uyumlu |
@@ -46,19 +46,18 @@ _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet <
 ## Son 25 kapanan (gönderilen)
 | Saat | Sınıf | Tür | Coin | Süre | Net | |
 |---|---|---|---|---|---|---|
-| 15.12 02:00 | yedek | 🌐🤝 | WLD | 4 s | -2.08% | ❌ |
 | 15.12 02:00 | yedek | 🌐🤝 | BICO | 4 s | +1.86% | ✅ |
 | 15.12 02:00 | yedek | 🌐🤝 | ALICE | 4 s | +0.23% | ✅ |
-| 15.12 02:00 | yedek | 🌐🤝 | XTZ | 4 s | -0.55% | ❌ |
+| 15.12 02:00 | yedek | 🌐🤝 | AGLD | 4 s | -1.07% | ❌ |
 | 15.12 02:00 | yedek | 🌐🤝 | ZEC | 4 s | -1.04% | ❌ |
 | 15.12 02:00 | yedek | 🌐🤝 | GTC | 4 s | +0.61% | ✅ |
 | 15.12 02:00 | yedek | 🌐🤝 | SUPER | 4 s | +1.32% | ✅ |
 | 15.12 02:00 | yedek | 🌐🤝 | CVC | 4 s | -1.27% | ❌ |
 | 15.12 02:00 | yedek | 🌐🤝 | SOL | 4 s | +0.16% | ✅ |
 | 15.12 02:00 | yedek | 🌐🤝 | TNSR | 4 s | +3.66% | ✅ |
+| 15.12 02:00 | yedek | 🌐🤝 | XTZ | 4 s | -0.55% | ❌ |
 | 15.12 02:00 | yedek | 🌐🤝 | KSM | 4 s | +0.48% | ✅ |
 | 15.12 02:00 | yedek | 🌐🤝 | JASMY | 4 s | +0.74% | ✅ |
-| 15.12 02:00 | yedek | 🌐🤝 | AGLD | 4 s | -1.07% | ❌ |
 | 15.12 02:00 | yedek | 🌐🤝 | XRP | 4 s | +0.63% | ✅ |
 | 15.12 02:00 | yedek | 🌐🤝 | JTO | 4 s | -1.37% | ❌ |
 | 15.12 06:00 | yedek | 🌐🤝 | LPT | 4 s | -1.62% | ❌ |
@@ -67,7 +66,8 @@ _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet <
 | 15.12 06:00 | yedek | 🌐🤝 | COTI | 4 s | -1.14% | ❌ |
 | 15.12 06:00 | yedek | 🌐🤝 | TURBO | 4 s | -1.16% | ❌ |
 | 15.12 06:00 | yedek | 🌐🤝 | STRK | 4 s | +4.48% | ✅ |
-| 15.12 07:00 | yedek | 🌐🤝 | JASMY | 4 s | -1.99% | ❌ |
 | 15.12 07:00 | yedek | 🌐🤝 | RARE | 4 s | -0.72% | ❌ |
-| 15.12 07:00 | ana | 🌐🤝 | CVC | 4 s | -1.21% | ❌ |
 | 15.12 07:00 | yedek | 🌐🤝 | GTC | 4 s | -1.07% | ❌ |
+| 15.12 07:00 | ana | 🌐🤝 | CVC | 4 s | -1.21% | ❌ |
+| 15.12 07:00 | yedek | 🌐🤝 | JASMY | 4 s | -1.99% | ❌ |
+| 16.12 22:00 | ana | 🌐🧪 | REQ | 24 s | +4.82% | ✅ |
