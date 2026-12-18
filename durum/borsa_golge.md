@@ -1,12 +1,14 @@
 # 🏦 Borsadan güçlü çıkış (BTC/ETH) — gölge izleme (mesaj gönderilmez)
-_güncellendi 2026-12-18 00:05 UTC · başlangıç 28.10.2026 · araştırma: isabet %72 · %85 · %90, işlem başı +%0,4 · +%1,5 · +%2,2 · son z: BTC 7.78 · ETH -1.79 (eşik 1,5)_
+_güncellendi 2026-12-18 01:05 UTC · başlangıç 28.10.2026 · araştırma: isabet %72 · %85 · %90, işlem başı +%0,4 · +%1,5 · +%2,2 · son z: BTC 7.41 · ETH -1.92 (eşik 1,5)_
 
-- toplam sinyal: 8 (her biri 2 sürüm) · kapanan satır: 12 · açık: 4
+- toplam sinyal: 9 (her biri 2 sürüm) · kapanan satır: 12 · açık: 6
 - stopsuz: 6 kapanan · isabet %67 · işlem başı ort. -3.26% · en kötü -22.2%
 - stop −%12: 6 kapanan · isabet %67 · işlem başı ort. -2.26% · en kötü -12.6%
 
 | gün | varlık | sürüm | z | giriş | 🎯 | stop | durum | net % |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-18 | BTC | stop −%12 | 7.41 | 45323.3 | 46683 | 39884.5 | açık |  |
+| 2026-12-18 | BTC | stopsuz | 7.41 | 45323.3 | 46683 | — | açık |  |
 | 2026-12-15 | BTC | stop −%12 | 9.43 | 45628.5 | 46997.3 | 40153.1 | açık |  |
 | 2026-12-15 | BTC | stopsuz | 9.43 | 45628.5 | 46997.3 | — | açık |  |
 | 2026-12-12 | BTC | stop −%12 | 11.8 | 47338.4 | 48758.6 | 41657.8 | açık |  |
