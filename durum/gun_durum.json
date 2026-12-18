@@ -5,12 +5,6 @@
 {
 "t": "15.12 00:04",
 "s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: TRB (z +1.4), AMP (z +1.4), ARPA (z +1.2), RENDER (z +1.1), JASMY (z +1.0), BCH (z +0.9), API3 (z +0.8), QNT (z +0.8), VET (z +0.7), ZEC (z +0.4)",
-"k": "gönderildi"
-},
-{
-"t": "15.12 00:04",
-"s": "🔸 yedek",
 "e": "🤝 4 saat · BTC ile ortak: EGLD (z +0.4), ANKR (z +0.3)",
 "k": "gönderildi"
 },
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "🔻 BTC KISA (24 s) · ABD satıyor z -3.3",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "18.12 09:04",
+"s": "ℹ️ bilgi",
+"e": "☀️ Günlük özet — 🧭 BTC 18.12 09:00 · $44,836",
+"k": "gönderildi"
 }
 ],
 "panelden": 0

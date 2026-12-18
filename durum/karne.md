@@ -1,9 +1,9 @@
-# 📒 Canlı karne — 18.12.2026 08:04
+# 📒 Canlı karne — 18.12.2026 09:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
 |---|---|---|---|---|---|---|---|
-| ✅ ana (gönderildi) | 363 | %59 | 0.15% | 54.1% | 1 | 363 · %67 · 0.18% | %62 · %67 |
+| ✅ ana (gönderildi) | 364 | %59 | 0.14% | 50.4% | 0 | 364 · %67 · 0.17% | %62 · %67 |
 | 🔸 yedek (gönderildi) | 995 | %54 | -0.05% | -45.5% | 0 | 995 · %73 · 0.04% | %60 · %65 |
 | panel (gönderilmedi) | 1166 | %51 | -0.04% | -52.4% | 3 | 1166 · %58 · -0.10% | — |
 | ↳ 🔸 yedek · 📋 panelden (22.10'dan beri) | 33 | %36 | -0.68% | -22.5% | 0 | 33 · %55 · -0.28% | %69 · %65 · %66 (gerçekçi, 🎯 +0,45σ; 2022–24 · 2025+ · 2026) |
@@ -13,7 +13,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 ## Tür notları — TÜM sinyaller (ana · yedek · panel)
 | Sınıf | Tür | Bu hafta kapanan | Başlangıçtan beri kapanan | İsabet | İşlem başı net | Toplam | Testte isabet (tüm · 2026) | Not |
 |---|---|---|---|---|---|---|---|---|
-| ✅ ana | ⛓️ arz/talep | 0 | 2 | %100 | 7.07% | 14.1% | %58 · %58 | ⏳ veri az |
+| ✅ ana | ⛓️ arz/talep | 1 · %0 | 3 | %67 | 3.49% | 10.5% | %58 · %58 | ⏳ veri az |
 | ✅ ana | 🌐🤝 ortak geniş liste | 2 · %0 | 110 | %60 | -0.25% | -27.3% | %69 · %76 | ❌ testin belirgin altında (p 0.028) |
 | ✅ ana | 🌐🧪 24 s geniş liste | 2 · %50 | 164 | %57 | 0.25% | 41.6% | %60 · %60 | ✅ iyi · testle uyumlu |
 | ✅ ana | 💵 ABD alıyor | 0 | 4 | %0 | -2.52% | -10.1% | %54 · %54 | ⏳ veri az |
@@ -48,16 +48,16 @@ _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet <
 |---|---|---|---|---|---|---|
 | 15.12 02:00 | yedek | 🌐🤝 | BICO | 4 s | +1.86% | ✅ |
 | 15.12 02:00 | yedek | 🌐🤝 | ALICE | 4 s | +0.23% | ✅ |
-| 15.12 02:00 | yedek | 🌐🤝 | AGLD | 4 s | -1.07% | ❌ |
+| 15.12 02:00 | yedek | 🌐🤝 | XTZ | 4 s | -0.55% | ❌ |
 | 15.12 02:00 | yedek | 🌐🤝 | ZEC | 4 s | -1.04% | ❌ |
 | 15.12 02:00 | yedek | 🌐🤝 | GTC | 4 s | +0.61% | ✅ |
 | 15.12 02:00 | yedek | 🌐🤝 | SUPER | 4 s | +1.32% | ✅ |
 | 15.12 02:00 | yedek | 🌐🤝 | CVC | 4 s | -1.27% | ❌ |
 | 15.12 02:00 | yedek | 🌐🤝 | SOL | 4 s | +0.16% | ✅ |
 | 15.12 02:00 | yedek | 🌐🤝 | TNSR | 4 s | +3.66% | ✅ |
-| 15.12 02:00 | yedek | 🌐🤝 | XTZ | 4 s | -0.55% | ❌ |
 | 15.12 02:00 | yedek | 🌐🤝 | KSM | 4 s | +0.48% | ✅ |
 | 15.12 02:00 | yedek | 🌐🤝 | JASMY | 4 s | +0.74% | ✅ |
+| 15.12 02:00 | yedek | 🌐🤝 | AGLD | 4 s | -1.07% | ❌ |
 | 15.12 02:00 | yedek | 🌐🤝 | XRP | 4 s | +0.63% | ✅ |
 | 15.12 02:00 | yedek | 🌐🤝 | JTO | 4 s | -1.37% | ❌ |
 | 15.12 06:00 | yedek | 🌐🤝 | LPT | 4 s | -1.62% | ❌ |
