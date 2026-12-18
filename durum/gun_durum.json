@@ -1,13 +1,7 @@
 {
 "gun": "2026-12-18",
-"giden": 0,
+"giden": 1,
 "log": [
-{
-"t": "15.12 00:04",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: EGLD (z +0.4), ANKR (z +0.3)",
-"k": "gönderildi"
-},
 {
 "t": "15.12 00:04",
 "s": "panel",
@@ -240,6 +234,12 @@
 "t": "18.12 09:04",
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 18.12 09:00 · $44,836",
+"k": "gönderildi"
+},
+{
+"t": "18.12 11:04",
+"s": "✅ ana",
+"e": "🧪 24 saat: CVC (z +2.3)",
 "k": "gönderildi"
 }
 ],
