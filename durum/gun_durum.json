@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "15.12 02:05",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: ATOM (z +0.2), AAVE (z +0.2), LQTY (z +0.1)",
-"k": "gönderildi"
-},
-{
-"t": "15.12 02:05",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · 4 saat Çok güçlü ↑ · prim ⛔ z -1.8",
 "k": "gitmedi — yalnız panel"
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: LINK (z +2.3, 8 saat), BTC (z +2.2, 24 saat)",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "19.12 09:04",
+"s": "ℹ️ bilgi",
+"e": "☀️ Günlük özet — 🧭 BTC 19.12 09:00 · $47,048",
+"k": "gönderildi"
 }
 ],
 "panelden": 0
