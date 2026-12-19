@@ -5,12 +5,6 @@
 {
 "t": "15.12 02:05",
 "s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: ZEC (z +0.7), GTC (z +0.7), ALICE (z +0.5), WLD (z +0.5), TURBO (z +0.4), OGN (z +0.4), RAY (z +0.4), BICO (z +0.3), ALGO (z +0.3), ACH (z +0.2)",
-"k": "gönderildi"
-},
-{
-"t": "15.12 02:05",
-"s": "🔸 yedek",
 "e": "🤝 4 saat · BTC ile ortak: ATOM (z +0.2), AAVE (z +0.2), LQTY (z +0.1)",
 "k": "gönderildi"
 },
@@ -240,6 +234,12 @@
 "t": "18.12 17:04",
 "s": "panel",
 "e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ⚠️ z -0.1",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "19.12 04:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: LINK (z +2.3, 8 saat), BTC (z +2.2, 24 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
