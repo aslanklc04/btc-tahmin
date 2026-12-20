@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "15.12 07:04",
-"s": "✅ ana",
-"e": "🤝 4 saat · BTC ile ortak: CVC (z +2.2)",
-"k": "gönderildi"
-},
-{
-"t": "15.12 07:04",
 "s": "🔸 yedek",
 "e": "🤝 4 saat · BTC ile ortak: JASMY (z +1.0), RARE (z +0.4), GTC (z +0.3)",
 "k": "gönderildi"
@@ -240,6 +234,12 @@
 "t": "21.12 00:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Çok güçlü ↑ · 4 saat Güçlü ↑ ⏰ · prim ✅ z +0.7",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "21.12 01:04",
+"s": "panel",
+"e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +1.2",
 "k": "gitmedi — yalnız panel"
 }
 ],
