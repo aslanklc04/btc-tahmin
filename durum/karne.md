@@ -1,11 +1,11 @@
-# 📒 Canlı karne — 20.12.2026 17:03
+# 📒 Canlı karne — 20.12.2026 18:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
 |---|---|---|---|---|---|---|---|
 | ✅ ana (gönderildi) | 365 | %59 | 0.16% | 59.2% | 1 | 365 · %67 · 0.18% | %62 · %67 |
 | 🔸 yedek (gönderildi) | 995 | %54 | -0.05% | -45.5% | 0 | 995 · %73 · 0.04% | %60 · %65 |
-| panel (gönderilmedi) | 1181 | %51 | -0.04% | -50.9% | 9 | 1182 · %58 · -0.10% | — |
+| panel (gönderilmedi) | 1181 | %51 | -0.04% | -50.9% | 10 | 1182 · %58 · -0.10% | — |
 | ↳ 🔸 yedek · 📋 panelden (22.10'dan beri) | 33 | %36 | -0.68% | -22.5% | 0 | 33 · %55 · -0.28% | %69 · %65 · %66 (gerçekçi, 🎯 +0,45σ; 2022–24 · 2025+ · 2026) |
 | ↳ panel · prim ⛔ (filtre) | 388 | %53 | -0.14% | -53.8% | 0 | — | — |
 _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde fiyat hedefe değdiyse oradan çıkılmış sayılır (testte ✅ ana %69–74), değmediyse süre sonu. Geçmiş sinyallere de aynı kuralla uygulanır. Hedef: ✅ ana +0,75σ · 🔸 yedek +0,50σ · 📋 panelden +0,45σ (22.10'dan beri; geçmiş sinyaller de aynı kuralla ölçülür) · ⛓️ ETH ve 🧑 küçük yatırımcıda hedef yok (süre sonunda sat)._

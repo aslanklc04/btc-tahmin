@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "15.12 06:04",
-"s": "🔸 yedek",
-"e": "🤝 4 saat · BTC ile ortak: MINA (z +1.8), RAY (z +0.9), COTI (z +0.8), TURBO (z +0.4), STRK (z +0.4), LPT (z +0.3)",
-"k": "gönderildi"
-},
-{
-"t": "15.12 06:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Çok güçlü ↑ · 4 saat Çok güçlü ↑ · prim ✅ z +0.4",
 "k": "gitmedi — yalnız panel"
@@ -241,6 +235,12 @@
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 20.12 09:00 · $46,470",
 "k": "gönderildi"
+},
+{
+"t": "20.12 18:04",
+"s": "panel",
+"e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +0.4",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
