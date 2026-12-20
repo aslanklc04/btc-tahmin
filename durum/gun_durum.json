@@ -3,12 +3,6 @@
 "giden": 0,
 "log": [
 {
-"t": "15.12 05:04",
-"s": "panel",
-"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.5",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "15.12 06:04",
 "s": "🔸 yedek",
 "e": "🤝 4 saat · BTC ile ortak: MINA (z +1.8), RAY (z +0.9), COTI (z +0.8), TURBO (z +0.4), STRK (z +0.4), LPT (z +0.3)",
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +0.8",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "20.12 09:04",
+"s": "ℹ️ bilgi",
+"e": "☀️ Günlük özet — 🧭 BTC 20.12 09:00 · $46,470",
+"k": "gönderildi"
 }
 ],
 "panelden": 0
