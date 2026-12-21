@@ -3,12 +3,6 @@
 "giden": 2,
 "log": [
 {
-"t": "15.12 22:04",
-"s": "panel",
-"e": "🔻 BTC KISA (24 s) · ABD satıyor z -4.3",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "16.12 01:04",
 "s": "panel",
 "e": "₿ BTC 4 saat Güçlü ↑ ⏰ · prim ✅ z +1.1",
@@ -240,6 +234,12 @@
 "t": "21.12 13:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +18.6",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "21.12 14:04",
+"s": "panel",
+"e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +0.3",
 "k": "gitmedi — yalnız panel"
 }
 ],
