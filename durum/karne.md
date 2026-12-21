@@ -1,11 +1,11 @@
-# 📒 Canlı karne — 21.12.2026 02:04
+# 📒 Canlı karne — 21.12.2026 03:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
 |---|---|---|---|---|---|---|---|
-| ✅ ana (gönderildi) | 366 | %59 | 0.16% | 58.1% | 1 | 366 · %67 · 0.18% | %62 · %67 |
+| ✅ ana (gönderildi) | 367 | %59 | 0.15% | 56.6% | 0 | 367 · %66 · 0.18% | %62 · %67 |
 | 🔸 yedek (gönderildi) | 995 | %54 | -0.05% | -45.5% | 0 | 995 · %73 · 0.04% | %60 · %65 |
-| panel (gönderilmedi) | 1193 | %51 | -0.04% | -45.9% | 2 | 1193 · %58 · -0.10% | — |
+| panel (gönderilmedi) | 1194 | %51 | -0.04% | -45.0% | 1 | 1194 · %58 · -0.10% | — |
 | ↳ 🔸 yedek · 📋 panelden (22.10'dan beri) | 33 | %36 | -0.68% | -22.5% | 0 | 33 · %55 · -0.28% | %69 · %65 · %66 (gerçekçi, 🎯 +0,45σ; 2022–24 · 2025+ · 2026) |
 | ↳ panel · prim ⛔ (filtre) | 388 | %53 | -0.14% | -53.8% | 0 | — | — |
 _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde fiyat hedefe değdiyse oradan çıkılmış sayılır (testte ✅ ana %69–74), değmediyse süre sonu. Geçmiş sinyallere de aynı kuralla uygulanır. Hedef: ✅ ana +0,75σ · 🔸 yedek +0,50σ · 📋 panelden +0,45σ (22.10'dan beri; geçmiş sinyaller de aynı kuralla ölçülür) · ⛓️ ETH ve 🧑 küçük yatırımcıda hedef yok (süre sonunda sat)._
@@ -17,7 +17,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 | ✅ ana | 🌐🤝 ortak geniş liste | 2 · %0 | 110 | %60 | -0.25% | -27.3% | %69 · %76 | ❌ testin belirgin altında (p 0.028) |
 | ✅ ana | 🌐🧪 24 s geniş liste | 3 · %67 | 166 | %57 | 0.30% | 49.3% | %60 · %60 | ✅ iyi · testle uyumlu |
 | ✅ ana | 💵 ABD alıyor | 0 | 4 | %0 | -2.52% | -10.1% | %54 · %54 | ⏳ veri az |
-| ✅ ana | 💵 ABD alıyor · 🔥 yükseldi | 0 | 0 | %— | —% | 0.0% | %74 · %80 | ⏳ veri az |
+| ✅ ana | 💵 ABD alıyor · 🔥 yükseldi | 1 · %0 | 1 | %0 | -1.46% | -1.5% | %74 · %80 | ⏳ veri az |
 | ✅ ana | 🔀 zıt yön | 0 | 4 | %100 | 1.09% | 4.4% | %64 · %81 | ⏳ veri az |
 | ✅ ana | 🤝 BTC ile ortak | 2 · %0 | 62 | %63 | 0.52% | 32.0% | %63 · %68 | ✅ iyi · testle uyumlu |
 | ✅ ana | 🧪 24 s ana coin | 0 | 17 | %59 | -0.04% | -0.7% | %59 · %51 | ⚠️ orta |
@@ -25,7 +25,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 | 🔸 yedek | 💵 ABD alıyor | 0 | 20 | %40 | 0.98% | 19.5% | — | ⚠️ orta |
 | 🔸 yedek | 🔇/🪙 coin tek | 0 | 10 | %50 | 0.50% | 5.0% | — | ⚠️ orta |
 | 🔸 yedek | 🧪 24 s ana coin | 0 | 9 | %33 | -1.01% | -9.1% | — | ❌ kötü |
-| panel | ₿ BTC saatlik / ⭐ / A | 34 · %35 | 473 | %48 | -0.10% | -47.0% | — | ❌ kötü |
+| panel | ₿ BTC saatlik / ⭐ / A | 35 · %37 | 474 | %49 | -0.10% | -46.0% | — | ❌ kötü |
 | panel | 🌐🤝 ortak geniş liste | 0 | 29 | %48 | -0.22% | -6.5% | %60 · %65 | ⚠️ testin altında, belirgin değil (p 0.15) |
 | panel | 💵 ABD alıyor | 20 · %45 | 158 | %48 | 0.18% | 28.7% | — | ⚠️ orta |
 | panel | 🔇/🪙 coin tek | 2 · %100 | 202 | %55 | -0.15% | -29.6% | %55 · %53 | ⚠️ isabet testle uyumlu ama zararda |
@@ -47,7 +47,6 @@ _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet <
 ## Son 25 kapanan (gönderilen)
 | Saat | Sınıf | Tür | Coin | Süre | Net | |
 |---|---|---|---|---|---|---|
-| 15.12 02:00 | yedek | 🌐🤝 | XRP | 4 s | +0.63% | ✅ |
 | 15.12 02:00 | yedek | 🌐🤝 | ZEC | 4 s | -1.04% | ❌ |
 | 15.12 02:00 | yedek | 🌐🤝 | AGLD | 4 s | -1.07% | ❌ |
 | 15.12 02:00 | yedek | 🌐🤝 | JASMY | 4 s | +0.74% | ✅ |
@@ -62,8 +61,8 @@ _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet <
 | 15.12 06:00 | yedek | 🌐🤝 | LPT | 4 s | -1.62% | ❌ |
 | 15.12 06:00 | yedek | 🌐🤝 | STRK | 4 s | +4.48% | ✅ |
 | 15.12 06:00 | yedek | 🌐🤝 | TURBO | 4 s | -1.16% | ❌ |
-| 15.12 06:00 | yedek | 🌐🤝 | MINA | 4 s | -1.75% | ❌ |
 | 15.12 06:00 | yedek | 🌐🤝 | RAY | 4 s | -0.26% | ❌ |
+| 15.12 06:00 | yedek | 🌐🤝 | MINA | 4 s | -1.75% | ❌ |
 | 15.12 06:00 | yedek | 🌐🤝 | COTI | 4 s | -1.14% | ❌ |
 | 15.12 07:00 | ana | 🌐🤝 | CVC | 4 s | -1.21% | ❌ |
 | 15.12 07:00 | yedek | 🌐🤝 | JASMY | 4 s | -1.99% | ❌ |
@@ -72,3 +71,4 @@ _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet <
 | 16.12 22:00 | ana | 🌐🧪 | REQ | 24 s | +4.82% | ✅ |
 | 18.12 11:00 | ana | 🌐🧪 | CVC | 24 s | +8.82% | ✅ |
 | 19.12 21:00 | ana | 🌐🧪 | RARE | 24 s | -1.12% | ❌ |
+| 20.12 19:00 | ana 🔥 | 💵 🔥 | FIL | 8 s | -1.46% | ❌ |
