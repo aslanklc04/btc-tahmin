@@ -3,12 +3,6 @@
 "giden": 1,
 "log": [
 {
-"t": "17.12 09:04",
-"s": "ℹ️ bilgi",
-"e": "☀️ Günlük özet — 🧭 BTC 17.12 09:00 · $45,108",
-"k": "gönderildi"
-},
-{
 "t": "17.12 21:04",
 "s": "panel",
 "e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
@@ -241,6 +235,12 @@
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 23.12 09:00 · $47,111",
 "k": "gönderildi"
+},
+{
+"t": "23.12 11:04",
+"s": "panel",
+"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
