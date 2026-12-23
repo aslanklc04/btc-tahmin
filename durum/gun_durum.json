@@ -3,12 +3,6 @@
 "giden": 1,
 "log": [
 {
-"t": "17.12 21:04",
-"s": "panel",
-"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "18.12 02:04",
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: BTC (z +2.5, 24 saat)",
@@ -238,6 +232,12 @@
 },
 {
 "t": "23.12 11:04",
+"s": "panel",
+"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "23.12 21:04",
 "s": "panel",
 "e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
 "k": "gitmedi — yalnız panel"
