@@ -1,11 +1,11 @@
-# 🧭 BTC yön gölge izleme — 22.12.2026 09:05
+# 🧭 BTC yön gölge izleme — 23.12.2026 09:05
 
-_Mesaj göndermez. Başlangıç 28.10.2026 · veri 21.12 23:00 UTC'ye kadar (arşiv bir gün gecikmeli) · işlem: sinyalden sonraki saat açılışı → süre sonu (🔻🧮 24 s · 😨 3 g / 7 g), kayma %0,1 + ücret %0,1 + fonlama ≈ %0,03 · aynı kuralda aynı anda tek işlem._
+_Mesaj göndermez. Başlangıç 28.10.2026 · veri 22.12 23:00 UTC'ye kadar (arşiv bir gün gecikmeli) · işlem: sinyalden sonraki saat açılışı → süre sonu (🔻🧮 24 s · 😨 3 g / 7 g), kayma %0,1 + ücret %0,1 + fonlama ≈ %0,03 · aynı kuralda aynı anda tek işlem._
 
 | kural | sinyal saati | sayılan işlem | biten | yön isabeti | isabet (net > 0) | işlem başı net % | araştırma 2025–26 |
 |---|---|---|---|---|---|---|---|
-| 🔻 NEG zayıf alıcı + pencere → SAT | 0 | 0 | 0 | — | — | — | 50 · yön %64 · isabet %64 · +0,45 |
-| 🧮 W4 birleşik skor | 268 | 23 | 23 | %70 | %61 | +1.35 | 287 · yön %57 · isabet %51 · +0,04 |
+| 🔻 NEG zayıf alıcı + pencere → SAT | 2 | 1 | 0 | — | — | — | 50 · yön %64 · isabet %64 · +0,45 |
+| 🧮 W4 birleşik skor | 270 | 24 | 23 | %70 | %61 | +1.35 | 287 · yön %57 · isabet %51 · +0,04 |
 | 😨 korku zirvesi (DVOL z ≥ 2) → 3 g AL | 23 | 10 | 10 | %40 | %30 | -2.32 | 11 · yön %64 · isabet %64 · +0,56 |
 | 😨 korku sıçraması (DVOL 3 g ≥ +%9,2) → 7 g AL | 10 | 4 | 3 | %0 | %0 | -6.66 | 19 · yön %68 · isabet %68 · +1,21 |
 

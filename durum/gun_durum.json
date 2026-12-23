@@ -3,12 +3,6 @@
 "giden": 1,
 "log": [
 {
-"t": "16.12 22:04",
-"s": "✅ ana",
-"e": "🧪 24 saat: REQ (z +1.6)",
-"k": "gönderildi"
-},
-{
 "t": "17.12 09:04",
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 17.12 09:00 · $45,108",
@@ -240,6 +234,12 @@
 "t": "23.12 08:04",
 "s": "✅ ana (🔥 yedekten)",
 "e": "💵 ABD güçlü alıyor: NEAR (z +2.3, 24 saat)",
+"k": "gönderildi"
+},
+{
+"t": "23.12 09:04",
+"s": "ℹ️ bilgi",
+"e": "☀️ Günlük özet — 🧭 BTC 23.12 09:00 · $47,111",
 "k": "gönderildi"
 }
 ],
