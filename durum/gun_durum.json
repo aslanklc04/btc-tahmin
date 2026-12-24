@@ -3,12 +3,6 @@
 "giden": 0,
 "log": [
 {
-"t": "18.12 11:04",
-"s": "✅ ana",
-"e": "🧪 24 saat: CVC (z +2.3)",
-"k": "gönderildi"
-},
-{
 "t": "18.12 13:04",
 "s": "panel",
 "e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ✅ z +0.0",
@@ -240,6 +234,12 @@
 "t": "24.12 17:04",
 "s": "panel",
 "e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "24.12 18:04",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: LINK (z +2.0, 8 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
