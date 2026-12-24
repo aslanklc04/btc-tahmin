@@ -3,18 +3,6 @@
 "giden": 0,
 "log": [
 {
-"t": "18.12 06:03",
-"s": "panel",
-"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ⛔ z -3.3",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "18.12 06:03",
-"s": "panel",
-"e": "🔻 BTC KISA (24 s) · ABD satıyor z -3.3",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "18.12 09:04",
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 18.12 09:00 · $44,836",
@@ -241,6 +229,18 @@
 "s": "panel",
 "e": "🔻 BTC KISA (24 s) · ABD satıyor z -2.0",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "24.12 09:04",
+"s": "panel",
+"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "24.12 09:04",
+"s": "ℹ️ bilgi",
+"e": "☀️ Günlük özet — 🧭 BTC 24.12 09:00 · $47,744",
+"k": "gönderildi"
 }
 ],
 "panelden": 0
