@@ -1,4 +1,4 @@
-# 📒 Canlı karne — 25.12.2026 08:04
+# 📒 Canlı karne — 25.12.2026 09:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
@@ -13,7 +13,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 ## Tür notları — TÜM sinyaller (ana · yedek · panel)
 | Sınıf | Tür | Bu hafta kapanan | Başlangıçtan beri kapanan | İsabet | İşlem başı net | Toplam | Testte isabet (tüm · 2026) | Not |
 |---|---|---|---|---|---|---|---|---|
-| ✅ ana | ⛓️ arz/talep | 1 · %0 | 3 | %67 | 3.49% | 10.5% | %58 · %58 | ⏳ veri az |
+| ✅ ana | ⛓️ arz/talep | 0 | 3 | %67 | 3.49% | 10.5% | %58 · %58 | ⏳ veri az |
 | ✅ ana | 🌐🤝 ortak geniş liste | 0 | 110 | %60 | -0.25% | -27.3% | %69 · %76 | ❌ testin belirgin altında (p 0.028) |
 | ✅ ana | 🌐🧪 24 s geniş liste | 2 · %50 | 166 | %57 | 0.30% | 49.3% | %60 · %60 | ✅ iyi · testle uyumlu |
 | ✅ ana | 💵 ABD alıyor | 0 | 4 | %0 | -2.52% | -10.1% | %54 · %54 | ⏳ veri az |
