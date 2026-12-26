@@ -3,18 +3,6 @@
 "giden": 0,
 "log": [
 {
-"t": "20.12 19:04",
-"s": "✅ ana (🔥 yedekten)",
-"e": "💵 ABD güçlü alıyor: FIL (z +2.7, 8 saat)",
-"k": "gönderildi"
-},
-{
-"t": "21.12 00:04",
-"s": "panel",
-"e": "₿ BTC 1 saat Çok güçlü ↑ · 4 saat Güçlü ↑ ⏰ · prim ✅ z +0.7",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "21.12 01:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +1.2",
@@ -240,6 +228,18 @@
 "t": "26.12 13:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Çok güçlü ↑ · 4 saat Güçlü ↑ ⏰ · prim ⚠️ z -0.1",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "27.12 01:03",
+"s": "panel",
+"e": "₿ BTC 1 saat Güçlü ↑ · 4 saat Güçlü ↑ ⏰ · prim ✅ z +2.2",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "27.12 01:03",
+"s": "panel",
+"e": "💵 ABD güçlü alıyor: BTC (z +2.2, 24 saat)",
 "k": "gitmedi — yalnız panel"
 }
 ],
