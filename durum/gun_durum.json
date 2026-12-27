@@ -3,18 +3,6 @@
 "giden": 0,
 "log": [
 {
-"t": "21.12 06:04",
-"s": "✅ ana (🔥 prim eksi)",
-"e": "🪙 BNB 4s Çok güçlü ↑ · 4 saat · isabet %59 · prim ⚠️ z -0.1",
-"k": "gönderildi"
-},
-{
-"t": "21.12 06:04",
-"s": "panel",
-"e": "₿ BTC 1 saat Güçlü ↑ · prim ⛔ z -1.5",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "21.12 07:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · 4 saat Güçlü ↑ · prim ✅ z +0.6",
@@ -240,6 +228,18 @@
 "t": "27.12 10:04",
 "s": "panel",
 "e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "27.12 21:04",
+"s": "panel",
+"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "27.12 21:04",
+"s": "panel",
+"e": "🔻 BTC KISA (24 s) · ABD satıyor z -7.3",
 "k": "gitmedi — yalnız panel"
 }
 ],
