@@ -1,3 +1,55 @@
+### 27.12.2026 20:04
+📊 HAFTALIK SONUÇ (BTC modeli, iç ölçüm) — son 7 gün
+ℹ️ BTC ⭐ / A / saatlik sinyaller ve 🔻 kısa artık Telegram'a gönderilmiyor (kazandırmadılar); bu rapor yalnız iç ölçüm.
+• 1 saat Çok güçlü ↑: 2/3 tuttu (%67) · ort. %+0.28
+• 4 saat Güçlü ↑ ⏰: 2/3 tuttu (%67) · ort. %+0.03
+• 1 saat Güçlü ↑: 7/11 tuttu (%64) · ort. %+0.02
+• 4 saat Güçlü ↑: 4/4 tuttu (%100) · ort. %+0.74
+• 🟢 A sınıfı (4s): 1/2 tuttu (%50) · ort. %-0.20
+• 🔻 Coinbase kısa (24s): 0/2 tuttu (%0) · ort. %-2.57
+• 8 saat Güçlü ↓: 3/8 tuttu (%38) · ort. %-0.06
+💵 ABD onaylı (prim z > 0): 11/17 tuttu (%65) · onaysız: 5/6 tuttu (%83)
+Toplam: 19/33 tuttu (%58)
+(Yön sinyalin ufku sonundaki fiyata göre; ort. = sinyal yönünde getiri)
+
+---
+
+### 27.12.2026 20:04
+🪙📊 ALTCOİN HAFTALIK SONUÇ (iç ölçüm) — son 7 gün
+ℹ️ Gönderilmeyen / yedek sinyaller dahil modelin tüm coin sinyalleri.
+• BNB 4s Çok güçlü ↑: 1/1 tuttu (%100) · ort. %+0.49
+• BNB 🟢 A sınıfı: 1/1 tuttu (%100) · ort. %+0.87
+Toplam: 2/2 tuttu (%100) · tek başına: 2/2
+💵 ABD onaylı (prim z > 0): yok · onaysız: 2/2 tuttu (%100)
+
+---
+
+### 27.12.2026 20:04
+🧪📊 24 SAAT DENEME — HAFTALIK
+Son 7 gün: 0/2 tuttu (%0) · ort. net %-1.02 · toplam %-2.0
+Başlangıçtan (07.10) beri: 168/310 tuttu (%54) · ort. net %+0.00 · toplam %+0.6
+💵 ABD onaylı: 127/233 tuttu (%55) · ort. net %-0.09 · toplam %-21.5 | onaysız: 40/76 tuttu (%53) · ort. net %+0.29 · toplam %+22.0
+(Giriş: mesaj anındaki fiyat · çıkış: 24 saat sonra · limit komisyon dahil)
+
+---
+
+### 27.12.2026 20:04
+⛓️📊 ARZ/TALEP (ETH) — HAFTALIK
+Bu hafta kapanan: sonuçlanan işlem yok
+Başlangıçtan (08.10) beri: 3/4 tuttu (%75) · ort. net %+3.01 · toplam %+12.0
+Açık işlem: 0
+
+---
+
+### 27.12.2026 20:04
+💵📊 ABD ALIYOR (kendi primi) — HAFTALIK
+Son 7 gün: 9/17 tuttu (%53) · ort. net %+0.56 · toplam %+9.5
+Başlangıçtan (08.10) beri: 87/189 tuttu (%46) · ort. net %+0.09 · toplam %+16.9
+AAVE 1/1 (+0.41) · ALGO 1/1 (+9.46) · BTC 2/2 (+0.83) · DOGE 1/2 (-0.67) · ETH 1/1 (+0.40) · FIL 0/2 (-1.39) · INJ 0/1 (-0.95) · LINK 0/2 (-0.47) · NEAR 1/2 (+0.71) · SOL 1/1 (+0.95) · UNI 1/1 (+1.31) · XRP 0/1 (-0.12)
+(giriş: mesaj anındaki fiyat · çıkış: süre sonu · limit komisyon dahil)
+
+---
+
 ### 20.12.2026 20:04
 📊 HAFTALIK SONUÇ (BTC modeli, iç ölçüm) — son 7 gün
 ℹ️ BTC ⭐ / A / saatlik sinyaller ve 🔻 kısa artık Telegram'a gönderilmiyor (kazandırmadılar); bu rapor yalnız iç ölçüm.
@@ -493,63 +545,4 @@ Açık işlem: 0
 Son 7 gün: 8/31 tuttu (%26) · ort. net %-0.91 · toplam %-28.3
 Başlangıçtan (08.10) beri: 34/92 tuttu (%37) · ort. net %-0.49 · toplam %-45.0
 AAVE 1/2 (+0.52) · AVAX 0/1 (-0.60) · BTC 0/3 (-2.10) · CRV 1/3 (-0.96) · DOGE 0/2 (-0.92) · ETH 1/1 (+3.61) · FIL 2/5 (-0.77) · INJ 1/3 (-2.52) · LINK 1/4 (-1.00) · NEAR 0/2 (-1.73) · UNI 1/4 (-0.49) · XRP 0/1 (-0.47)
-(giriş: mesaj anındaki fiyat · çıkış: süre sonu · limit komisyon dahil)
-
----
-
-### 15.11.2026 20:04
-📊 HAFTALIK SONUÇ (BTC modeli, iç ölçüm) — son 7 gün
-ℹ️ BTC ⭐ / A / saatlik sinyaller ve 🔻 kısa artık Telegram'a gönderilmiyor (kazandırmadılar); bu rapor yalnız iç ölçüm.
-• 1 saat Güçlü ↑: 11/19 tuttu (%58) · ort. %+0.17
-• 🟢 A sınıfı (4s): 0/3 tuttu (%0) · ort. %-1.06
-• 4 saat Güçlü ↑: 1/2 tuttu (%50) · ort. %+0.17
-• 4 saat Güçlü ↑ ⏰: 1/2 tuttu (%50) · ort. %-1.81
-• 8 saat Güçlü ↓: 2/3 tuttu (%67) · ort. %+0.81
-• 🔻 Coinbase kısa (24s): 1/1 tuttu (%100) · ort. %+7.20
-💵 ABD onaylı (prim z > 0): 13/26 tuttu (%50) · onaysız: yok
-Toplam: 16/30 tuttu (%53)
-(Yön sinyalin ufku sonundaki fiyata göre; ort. = sinyal yönünde getiri)
-
----
-
-### 15.11.2026 20:04
-🪙📊 ALTCOİN HAFTALIK SONUÇ (iç ölçüm) — son 7 gün
-ℹ️ Gönderilmeyen / yedek sinyaller dahil modelin tüm coin sinyalleri.
-• ADA ⭐ en güçlü 🔇: 5/8 tuttu (%62) · ort. %-0.48
-• BNB ⭐ en güçlü 🔇: 1/2 tuttu (%50) · ort. %-0.37
-• BNB 4s Çok güçlü ↑: 1/3 tuttu (%33) · ort. %-0.60
-• BNB 🟢 A sınıfı: 5/14 tuttu (%36) · ort. %-0.35
-• DOGE ⭐ en güçlü 🔇: 3/5 tuttu (%60) · ort. %-0.78
-• DOT ⭐ en güçlü 🔇: 5/8 tuttu (%62) · ort. %-0.16
-• ETH 4s Çok güçlü ↑: 1/3 tuttu (%33) · ort. %-1.89
-• ETH 🟢 A sınıfı: 2/6 tuttu (%33) · ort. %-1.24
-• ETH ⭐ en güçlü 🔇: 1/1 tuttu (%100) · ort. %+4.03
-• SHIB ⭐ en güçlü 🔇: 3/5 tuttu (%60) · ort. %-0.22
-Toplam: 27/55 tuttu (%49) · tek başına: 27/55
-💵 ABD onaylı (prim z > 0): 24/50 tuttu (%48) · onaysız: 3/5 tuttu (%60)
-
----
-
-### 15.11.2026 20:04
-🧪📊 24 SAAT DENEME — HAFTALIK
-Son 7 gün: 40/74 tuttu (%54) · ort. net %-0.53 · toplam %-38.9
-Başlangıçtan (07.10) beri: 102/175 tuttu (%58) · ort. net %+0.38 · toplam %+67.3
-💵 ABD onaylı: 77/123 tuttu (%63) · ort. net %+0.46 · toplam %+56.1 | onaysız: 24/51 tuttu (%47) · ort. net %+0.22 · toplam %+11.1
-(Giriş: mesaj anındaki fiyat · çıkış: 24 saat sonra · limit komisyon dahil)
-
----
-
-### 15.11.2026 20:04
-⛓️📊 ARZ/TALEP (ETH) — HAFTALIK
-Bu hafta kapanan: sonuçlanan işlem yok
-Başlangıçtan (08.10) beri: 1/1 tuttu (%100) · ort. net %+2.62 · toplam %+2.6
-Açık işlem: 0
-
----
-
-### 15.11.2026 20:04
-💵📊 ABD ALIYOR (kendi primi) — HAFTALIK
-Son 7 gün: 18/42 tuttu (%43) · ort. net %-0.76 · toplam %-32.0
-Başlangıçtan (08.10) beri: 27/68 tuttu (%40) · ort. net %-0.37 · toplam %-25.2
-AAVE 1/2 (-1.34) · ADA 2/2 (+1.13) · ALGO 1/1 (+1.39) · BTC 0/4 (-2.57) · CRV 3/5 (+0.48) · DOGE 0/1 (-11.34) · ETH 1/2 (-1.72) · FIL 2/6 (-0.84) · INJ 2/3 (+1.99) · LINK 2/3 (-0.46) · NEAR 2/3 (+1.42) · SOL 1/2 (-2.01) · UNI 0/5 (-1.22) · XRP 1/3 (-1.34)
 (giriş: mesaj anındaki fiyat · çıkış: süre sonu · limit komisyon dahil)
