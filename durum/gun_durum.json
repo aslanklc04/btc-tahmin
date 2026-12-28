@@ -3,12 +3,6 @@
 "giden": 1,
 "log": [
 {
-"t": "21.12 16:04",
-"s": "panel",
-"e": "₿ BTC 4 saat Güçlü ↑ · prim ✅ z +0.6",
-"k": "gitmedi — yalnız panel"
-},
-{
 "t": "21.12 18:04",
 "s": "panel",
 "e": "🔻 BTC KISA (24 s) · ABD satıyor z -6.3",
@@ -241,6 +235,12 @@
 "s": "✅ ana (🔥 yedekten)",
 "e": "💵 ABD güçlü alıyor: AAVE (z +2.0, 24 saat)",
 "k": "gönderildi"
+},
+{
+"t": "29.12 02:04",
+"s": "panel",
+"e": "🔻 BTC KISA (24 s) · ABD satıyor z -3.9",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
