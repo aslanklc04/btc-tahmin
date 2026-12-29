@@ -1,9 +1,9 @@
-# 🇹🇷 BIST gölge izleme — 28.12.2026 19:05
+# 🇹🇷 BIST gölge izleme — 29.12.2026 19:05
 
 _Mesaj göndermez. Kural: günlük RSI 14, 30'un üstüne döner + OBV 5 günde yükselir → ertesi seans açılışında AL, 🎯 +0,75σ·2 (σ = 250 g), en fazla 10 seans. Ücret %0,05/taraf, kayma %0,05, net dolar bazında. Hisse başına aynı anda tek işlem. Stop yok (araştırmadaki gibi). 63 hisse (BIST 30 + 33 büyük hisse). ⚠️ = işlem sırasında bir günde ±%11'den büyük hareket (BIST'te ±%10 sınırı var → büyük ihtimalle bedelli/bölünme düzeltmesi; sonuç şüpheli)._
 
-- Başlangıç 02.11.2026 · son veri 28.12.2026 · sinyal 23 (biten 18, açık 5)
-- **Canlı gölge:** isabet %78 · 🎯 oranı %78 · işlem başı dolar net +0.64% (TL +0.92%)
+- Başlangıç 02.11.2026 · son veri 29.12.2026 · sinyal 23 (biten 22, açık 1)
+- **Canlı gölge:** isabet %73 · 🎯 oranı %73 · işlem başı dolar net +0.28% (TL +0.66%)
 - **Araştırma (karşılaştırma):** BIST 30 %74 · %74 · %72 (+0,67 · +0,52 · +1,30) · diğer %68 · %75 · %67 (+0,37 · +1,45 · +0,22) · 63 hissede yılda ≈ 30–40 sinyal
 
 | sinyal günü | hisse | grup | RSI | giriş | 🎯 | sonuç | çıkış günü | dolar net % |
@@ -18,8 +18,8 @@ _Mesaj göndermez. Kural: günlük RSI 14, 30'un üstüne döner + OBV 5 günde 
 | 09.12.2026 | MAVI | diğer | 34 | 29.5 | 30.47 | süre | 23.12 | -15.66 |
 | 14.12.2026 | ULKER | diğer | 32 | 58.85 | 60.82 | 🎯 | 15.12 | +3.29 |
 | 14.12.2026 | ISCTR | BIST30 | 31 | 11.25 | 11.66 | 🎯 | 23.12 | +2.96 |
-| 15.12.2026 | SOKM | diğer | 32 | 37 | 38.35 | açık | — | — |
-| 15.12.2026 | ODAS | diğer | 31 | 3.6 | 3.771 | açık | — | — |
-| 17.12.2026 | EKGYO | BIST30 | 30 | 14.86 | 15.46 | açık | — | — |
-| 23.12.2026 | TSKB | diğer | 38 | 8.51 | 8.786 | açık | — | — |
+| 15.12.2026 | SOKM | diğer | 32 | 37 | 38.35 | süre | 29.12 | -3.81 |
+| 15.12.2026 | ODAS | diğer | 31 | 3.6 | 3.771 | süre | 29.12 | -7.24 |
+| 17.12.2026 | EKGYO | BIST30 | 30 | 14.86 | 15.46 | 🎯 | 29.12 | +3.06 |
+| 23.12.2026 | TSKB | diğer | 38 | 8.51 | 8.786 | 🎯 | 29.12 | +2.73 |
 | 24.12.2026 | VAKBN | BIST30 | 34 | 26.86 | 27.98 | açık | — | — |
