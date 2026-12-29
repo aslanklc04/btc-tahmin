@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "22.12 09:04",
-"s": "panel",
-"e": "₿ BTC 1 saat Güçlü ↑ · 4 saat Güçlü ↑ · prim ⚠️ z -0.7",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "22.12 09:04",
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 22.12 09:00 · $44,809",
 "k": "gönderildi"
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: CRV (z +3.1, 8 saat)",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "29.12 09:04",
+"s": "ℹ️ bilgi",
+"e": "☀️ Günlük özet — 🧭 BTC 29.12 09:00 · $49,045",
+"k": "gönderildi"
 }
 ],
 "panelden": 0
