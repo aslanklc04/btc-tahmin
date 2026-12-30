@@ -1,13 +1,7 @@
 {
 "gun": "2026-12-30",
-"giden": 0,
+"giden": 1,
 "log": [
-{
-"t": "24.12 17:04",
-"s": "panel",
-"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "24.12 18:04",
 "s": "panel",
@@ -241,6 +235,12 @@
 "s": "panel",
 "e": "💵 ABD güçlü alıyor: FIL (z +2.2, 8 saat)",
 "k": "gitmedi — yalnız panel"
+},
+{
+"t": "30.12 20:04",
+"s": "✅ ana",
+"e": "🧪 24 saat: ACH (z +2.4)",
+"k": "gönderildi"
 }
 ],
 "panelden": 0
