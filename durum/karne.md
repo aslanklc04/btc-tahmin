@@ -1,13 +1,13 @@
-# 📒 Canlı karne — 31.12.2026 19:04
+# 📒 Canlı karne — 31.12.2026 20:04
 _Kayıt: 12.10 02:00 → bugün · ölçüm testlerle aynı (sinyal saati kapanışı → süre sonu kapanışı, maliyet %0,04) · açık = süresi dolmamış, hesaba girmez_
 
 | Sınıf | Kapanan | İsabet | İşlem başı net | Toplam | Açık | 🎯 kâr-al ile: kapanan · isabet · net | Testte isabet (tüm · 2026) |
 |---|---|---|---|---|---|---|---|
-| ✅ ana (gönderildi) | 377 | %59 | 0.20% | 74.2% | 2 | 378 · %67 · 0.24% | %62 · %67 |
+| ✅ ana (gönderildi) | 378 | %59 | 0.17% | 65.3% | 1 | 378 · %67 · 0.24% | %62 · %67 |
 | 🔸 yedek (gönderildi) | 995 | %54 | -0.05% | -45.5% | 0 | 995 · %73 · 0.04% | %60 · %65 |
-| panel (gönderilmedi) | 1243 | %51 | -0.03% | -40.9% | 2 | 1243 · %58 · -0.10% | — |
+| panel (gönderilmedi) | 1244 | %51 | -0.03% | -41.9% | 3 | 1244 · %58 · -0.10% | — |
 | ↳ 🔸 yedek · 📋 panelden (22.10'dan beri) | 33 | %36 | -0.68% | -22.5% | 0 | 33 · %55 · -0.28% | %69 · %65 · %66 (gerçekçi, 🎯 +0,45σ; 2022–24 · 2025+ · 2026) |
-| ↳ panel · prim ⛔ (filtre) | 390 | %53 | -0.11% | -42.3% | 0 | — | — |
+| ↳ panel · prim ⛔ (filtre) | 390 | %53 | -0.11% | -42.3% | 1 | — | — |
 _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde fiyat hedefe değdiyse oradan çıkılmış sayılır (testte ✅ ana %69–74), değmediyse süre sonu. Geçmiş sinyallere de aynı kuralla uygulanır. Hedef: ✅ ana +0,75σ · 🔸 yedek +0,50σ · 📋 panelden +0,45σ (22.10'dan beri; geçmiş sinyaller de aynı kuralla ölçülür) · ⛓️ ETH ve 🧑 küçük yatırımcıda hedef yok (süre sonunda sat)._
 
 ## Tür notları — TÜM sinyaller (ana · yedek · panel)
@@ -15,7 +15,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 |---|---|---|---|---|---|---|---|---|
 | ✅ ana | ⛓️ arz/talep | 0 | 3 | %67 | 3.49% | 10.5% | %58 · %58 | ⏳ veri az |
 | ✅ ana | 🌐🤝 ortak geniş liste | 0 | 110 | %60 | -0.25% | -27.3% | %69 · %76 | ❌ testin belirgin altında (p 0.028) |
-| ✅ ana | 🌐🧪 24 s geniş liste | 4 · %75 | 170 | %57 | 0.35% | 59.3% | %60 · %60 | ✅ iyi · testle uyumlu |
+| ✅ ana | 🌐🧪 24 s geniş liste | 5 · %60 | 171 | %57 | 0.29% | 50.4% | %60 · %60 | ✅ iyi · testle uyumlu |
 | ✅ ana | 💵 ABD alıyor | 0 | 4 | %0 | -2.52% | -10.1% | %54 · %54 | ⏳ veri az |
 | ✅ ana | 💵 ABD alıyor · 🔥 yükseldi | 2 · %50 | 5 | %60 | 0.96% | 4.8% | %74 · %80 | ✅ iyi |
 | ✅ ana | 🔀 zıt yön | 0 | 4 | %100 | 1.09% | 4.4% | %64 · %81 | ⏳ veri az |
@@ -26,7 +26,7 @@ _🎯 kâr-al ile = 21.10'dan beri mesajda yazan hedef (+0,75σ): süre içinde 
 | 🔸 yedek | 💵 ABD alıyor | 0 | 20 | %40 | 0.98% | 19.5% | — | ⚠️ orta |
 | 🔸 yedek | 🔇/🪙 coin tek | 0 | 10 | %50 | 0.50% | 5.0% | — | ⚠️ orta |
 | 🔸 yedek | 🧪 24 s ana coin | 0 | 9 | %33 | -1.01% | -9.1% | — | ❌ kötü |
-| panel | ₿ BTC saatlik / ⭐ / A | 19 · %79 | 508 | %50 | -0.07% | -37.3% | — | ⚠️ orta |
+| panel | ₿ BTC saatlik / ⭐ / A | 20 · %75 | 509 | %50 | -0.08% | -38.3% | — | ❌ kötü |
 | panel | 🌐🤝 ortak geniş liste | 0 | 29 | %48 | -0.22% | -6.5% | %60 · %65 | ⚠️ testin altında, belirgin değil (p 0.15) |
 | panel | 💵 ABD alıyor | 9 · %22 | 167 | %47 | 0.12% | 19.4% | — | ⚠️ orta |
 | panel | 🔇/🪙 coin tek | 0 | 202 | %55 | -0.15% | -29.6% | %55 · %53 | ⚠️ isabet testle uyumlu ama zararda |
@@ -48,7 +48,6 @@ _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet <
 ## Son 25 kapanan (gönderilen)
 | Saat | Sınıf | Tür | Coin | Süre | Net | |
 |---|---|---|---|---|---|---|
-| 15.12 02:00 | yedek | 🌐🤝 | ZEC | 4 s | -1.04% | ❌ |
 | 15.12 06:00 | yedek | 🌐🤝 | STRK | 4 s | +4.48% | ✅ |
 | 15.12 06:00 | yedek | 🌐🤝 | TURBO | 4 s | -1.16% | ❌ |
 | 15.12 06:00 | yedek | 🌐🤝 | LPT | 4 s | -1.62% | ❌ |
@@ -73,3 +72,4 @@ _Not: ✅ iyi = isabet ≥ %55 ve kârda · ⚠️ orta · ❌ kötü = isabet <
 | 29.12 01:00 | ana 🔥 | 💵 🔥 | AAVE | 24 s | -1.81% | ❌ |
 | 29.12 18:00 | ana | 🌐🧪 | LPT | 24 s | +3.70% | ✅ |
 | 29.12 21:00 | ana | 🌐🧪 | BLUR | 24 s | +4.19% | ✅ |
+| 30.12 20:00 | ana | 🌐🧪 | ACH | 24 s | -8.85% | ❌ |
