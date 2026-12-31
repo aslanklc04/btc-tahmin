@@ -1,14 +1,14 @@
 # 🔄 Sert yükselişten (+%50) sonra 1 gün short — GÖLGE (gözlem amaçlı; gerçek işlem ve mesaj yok)
-_30.12.2026 13:05 · son işlenen gün 2026-12-29 · coin 515 · kural: günlük ≥ +%50 → ertesi gün açılışta short, kapanışta çıkış · 1× · %2 · günde ≤ 10 · ücret+kayma %0,40 + gerçek fonlama_
+_31.12.2026 13:05 · son işlenen gün 2026-12-30 · coin 515 · kural: günlük ≥ +%50 → ertesi gün açılışta short, kapanışta çıkış · 1× · %2 · günde ≤ 10 · ücret+kayma %0,40 + gerçek fonlama_
 _⚠️ Sağlamlık testlerinin 3'ünde kaldı (arastirma3 PROTOKOL_tersine Ek 1–2); yalnız gözlem. Fonlaması kesinleşmemiş işlemler 'geçici'._
 
-**Durum:** bekleyen 2 · kapanan 51 (fonlaması kesin 23) · girişsiz 0
-**Kapananlar:** işlem başı ort. -1.7% · medyan +6.5% · kârlı %67 · −%50'den kötü %10
+**Durum:** bekleyen 1 · kapanan 53 (fonlaması kesin 23) · girişsiz 0
+**Kapananlar:** işlem başı ort. -1.0% · medyan +6.5% · kârlı %68 · −%50'den kötü %9
 | ay | işlem | aylık (%2'lik payla) |
 |---|---|---|
 | 2026-11 | 23 | -1.7% |
-| 2026-12 | 28 | -0.0% |
+| 2026-12 | 30 | +0.6% |
 
-Toplam -1.7% · pozitif ay %0 · en kötü ay -1.7%
+Toplam -1.1% · pozitif ay %50 · en kötü ay -1.7%
 
-_Karar için ≥ 2 ay ve ≥ 60 kapanan işlem gerekiyor (şu an 2 ay · 51 işlem)._
+_Karar için ≥ 2 ay ve ≥ 60 kapanan işlem gerekiyor (şu an 2 ay · 53 işlem)._
