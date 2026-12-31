@@ -1,9 +1,9 @@
-# 🇹🇷 BIST gölge izleme — 30.12.2026 19:05
+# 🇹🇷 BIST gölge izleme — 31.12.2026 19:06
 
 _Mesaj göndermez. Kural: günlük RSI 14, 30'un üstüne döner + OBV 5 günde yükselir → ertesi seans açılışında AL, 🎯 +0,75σ·2 (σ = 250 g), en fazla 10 seans. Ücret %0,05/taraf, kayma %0,05, net dolar bazında. Hisse başına aynı anda tek işlem. Stop yok (araştırmadaki gibi). 63 hisse (BIST 30 + 33 büyük hisse). ⚠️ = işlem sırasında bir günde ±%11'den büyük hareket (BIST'te ±%10 sınırı var → büyük ihtimalle bedelli/bölünme düzeltmesi; sonuç şüpheli)._
 
-- Başlangıç 02.11.2026 · son veri 30.12.2026 · sinyal 26 (biten 24, açık 2)
-- **Canlı gölge:** isabet %75 · 🎯 oranı %75 · işlem başı dolar net +0.61% (TL +0.96%)
+- Başlangıç 02.11.2026 · son veri 31.12.2026 · sinyal 26 (biten 25, açık 1)
+- **Canlı gölge:** isabet %76 · 🎯 oranı %76 · işlem başı dolar net +0.69% (TL +1.04%)
 - **Araştırma (karşılaştırma):** BIST 30 %74 · %74 · %72 (+0,67 · +0,52 · +1,30) · diğer %68 · %75 · %67 (+0,37 · +1,45 · +0,22) · 63 hissede yılda ≈ 30–40 sinyal
 
 | sinyal günü | hisse | grup | RSI | giriş | 🎯 | sonuç | çıkış günü | dolar net % |
@@ -19,7 +19,7 @@ _Mesaj göndermez. Kural: günlük RSI 14, 30'un üstüne döner + OBV 5 günde 
 | 15.12.2026 | SOKM | diğer | 32 | 37 | 38.35 | süre | 29.12 | -3.78 |
 | 17.12.2026 | EKGYO | BIST30 | 30 | 14.86 | 15.46 | 🎯 | 29.12 | +3.09 |
 | 23.12.2026 | TSKB | diğer | 38 | 8.51 | 8.786 | 🎯 | 29.12 | +2.76 |
-| 24.12.2026 | VAKBN | BIST30 | 34 | 26.86 | 27.98 | 🎯 | 30.12 | +3.84 |
-| 29.12.2026 | ODAS | diğer | 36 | 3.38 | 3.543 | 🎯 | 30.12 | +4.57 |
-| 29.12.2026 | ARCLK | diğer | 34 | 56.6 | 58.27 | açık | — | — |
+| 24.12.2026 | VAKBN | BIST30 | 34 | 26.86 | 27.98 | 🎯 | 30.12 | +3.85 |
+| 29.12.2026 | ODAS | diğer | 36 | 3.38 | 3.543 | 🎯 | 30.12 | +4.58 |
+| 29.12.2026 | ARCLK | diğer | 34 | 56.6 | 58.27 | 🎯 | 31.12 | +2.44 |
 | 29.12.2026 | MAVI | diğer | 33 | 25.9 | 26.79 | açık | — | — |
