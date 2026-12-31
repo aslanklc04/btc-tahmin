@@ -1,6 +1,6 @@
-# 🧭 BTC yön gölge izleme — 30.12.2026 09:06
+# 🧭 BTC yön gölge izleme — 31.12.2026 09:05
 
-_Mesaj göndermez. Başlangıç 28.10.2026 · veri 29.12 23:00 UTC'ye kadar (arşiv bir gün gecikmeli) · işlem: sinyalden sonraki saat açılışı → süre sonu (🔻🧮 24 s · 😨 3 g / 7 g), kayma %0,1 + ücret %0,1 + fonlama ≈ %0,03 · aynı kuralda aynı anda tek işlem._
+_Mesaj göndermez. Başlangıç 28.10.2026 · veri 30.12 23:00 UTC'ye kadar (arşiv bir gün gecikmeli) · işlem: sinyalden sonraki saat açılışı → süre sonu (🔻🧮 24 s · 😨 3 g / 7 g), kayma %0,1 + ücret %0,1 + fonlama ≈ %0,03 · aynı kuralda aynı anda tek işlem._
 
 | kural | sinyal saati | sayılan işlem | biten | yön isabeti | isabet (net > 0) | işlem başı net % | araştırma 2025–26 |
 |---|---|---|---|---|---|---|---|
