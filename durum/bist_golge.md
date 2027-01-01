@@ -1,4 +1,4 @@
-# 🇹🇷 BIST gölge izleme — 31.12.2026 19:06
+# 🇹🇷 BIST gölge izleme — 01.01.2027 19:05
 
 _Mesaj göndermez. Kural: günlük RSI 14, 30'un üstüne döner + OBV 5 günde yükselir → ertesi seans açılışında AL, 🎯 +0,75σ·2 (σ = 250 g), en fazla 10 seans. Ücret %0,05/taraf, kayma %0,05, net dolar bazında. Hisse başına aynı anda tek işlem. Stop yok (araştırmadaki gibi). 63 hisse (BIST 30 + 33 büyük hisse). ⚠️ = işlem sırasında bir günde ±%11'den büyük hareket (BIST'te ±%10 sınırı var → büyük ihtimalle bedelli/bölünme düzeltmesi; sonuç şüpheli)._
 
@@ -21,5 +21,5 @@ _Mesaj göndermez. Kural: günlük RSI 14, 30'un üstüne döner + OBV 5 günde 
 | 23.12.2026 | TSKB | diğer | 38 | 8.51 | 8.786 | 🎯 | 29.12 | +2.76 |
 | 24.12.2026 | VAKBN | BIST30 | 34 | 26.86 | 27.98 | 🎯 | 30.12 | +3.85 |
 | 29.12.2026 | ODAS | diğer | 36 | 3.38 | 3.543 | 🎯 | 30.12 | +4.58 |
-| 29.12.2026 | ARCLK | diğer | 34 | 56.6 | 58.27 | 🎯 | 31.12 | +2.44 |
+| 29.12.2026 | ARCLK | diğer | 34 | 56.6 | 58.27 | 🎯 | 31.12 | +2.53 |
 | 29.12.2026 | MAVI | diğer | 33 | 25.9 | 26.79 | açık | — | — |
