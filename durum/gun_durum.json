@@ -1,31 +1,7 @@
 {
 "gun": "2027-01-01",
-"giden": 0,
+"giden": 1,
 "log": [
-{
-"t": "26.12 07:04",
-"s": "panel",
-"e": "₿ BTC 1 saat Çok güçlü ↑ · 4 saat Güçlü ↑ · prim ✅ z +0.1",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "26.12 09:03",
-"s": "panel",
-"e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +0.7",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "26.12 09:03",
-"s": "ℹ️ bilgi",
-"e": "☀️ Günlük özet — 🧭 BTC 26.12 09:00 · $49,003",
-"k": "gönderildi"
-},
-{
-"t": "26.12 13:04",
-"s": "panel",
-"e": "₿ BTC 1 saat Çok güçlü ↑ · 4 saat Güçlü ↑ ⏰ · prim ⚠️ z -0.1",
-"k": "gitmedi — yalnız panel"
-},
 {
 "t": "27.12 01:03",
 "s": "panel",
@@ -240,6 +216,30 @@
 "t": "01.01 07:04",
 "s": "panel",
 "e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ⛔ z -1.1",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "01.01 08:04",
+"s": "🔸 yedek",
+"e": "🤝 4 saat · BTC ile ortak: BLUR (z +1.7), ARKM (z +1.0), QI (z +0.5), RARE (z +0.5), ZEN (z +0.4), CVX (z +0.3), LTC (z +0.1)",
+"k": "gönderildi"
+},
+{
+"t": "01.01 08:04",
+"s": "panel",
+"e": "₿ BTC 1 saat Güçlü ↑ · 4 saat Çok güçlü ↑ · prim ⛔ z -1.2",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "01.01 08:04",
+"s": "panel",
+"e": "🤝 4 saat · BTC ile ortak: DOGE (z -0.5)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "01.01 08:04",
+"s": "panel",
+"e": "🤝 4 saat · BTC ile ortak: ETH (z -1.5 ⛔)",
 "k": "gitmedi — yalnız panel"
 }
 ],
