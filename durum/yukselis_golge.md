@@ -1,5 +1,5 @@
 # 🔄 Sert yükselişten (+%50) sonra 1 gün short — GÖLGE (gözlem amaçlı; gerçek işlem ve mesaj yok)
-_01.01.2027 13:05 · son işlenen gün 2026-12-31 · coin 515 · kural: günlük ≥ +%50 → ertesi gün açılışta short, kapanışta çıkış · 1× · %2 · günde ≤ 10 · ücret+kayma %0,40 + gerçek fonlama_
+_02.01.2027 13:05 · son işlenen gün 2027-01-01 · coin 515 · kural: günlük ≥ +%50 → ertesi gün açılışta short, kapanışta çıkış · 1× · %2 · günde ≤ 10 · ücret+kayma %0,40 + gerçek fonlama_
 _⚠️ Sağlamlık testlerinin 3'ünde kaldı (arastirma3 PROTOKOL_tersine Ek 1–2); yalnız gözlem. Fonlaması kesinleşmemiş işlemler 'geçici'._
 
 **Durum:** bekleyen 0 · kapanan 54 (fonlaması kesin 54) · girişsiz 0
