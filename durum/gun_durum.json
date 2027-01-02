@@ -5,12 +5,6 @@
 {
 "t": "27.12 21:04",
 "s": "panel",
-"e": "₿ BTC 8 saat Güçlü ↓ (bilgi)",
-"k": "gitmedi — yalnız panel"
-},
-{
-"t": "27.12 21:04",
-"s": "panel",
 "e": "🔻 BTC KISA (24 s) · ABD satıyor z -7.3",
 "k": "gitmedi — yalnız panel"
 },
@@ -240,6 +234,12 @@
 "t": "02.01 04:04",
 "s": "panel",
 "e": "🧪 24 saat: ADA (z -0.6)",
+"k": "gitmedi — yalnız panel"
+},
+{
+"t": "02.01 05:03",
+"s": "panel",
+"e": "🧪 24 saat: ETH (z -0.8)",
 "k": "gitmedi — yalnız panel"
 }
 ],
