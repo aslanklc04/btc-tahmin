@@ -4,12 +4,6 @@
 "log": [
 {
 "t": "28.12 06:04",
-"s": "✅ ana",
-"e": "🧪 24 saat: AMP (z +1.7)",
-"k": "gönderildi"
-},
-{
-"t": "28.12 06:04",
 "s": "panel",
 "e": "₿ BTC 1 saat Güçlü ↑ · prim ✅ z +0.2",
 "k": "gitmedi — yalnız panel"
@@ -241,6 +235,12 @@
 "s": "ℹ️ bilgi",
 "e": "☀️ Günlük özet — 🧭 BTC 02.01 09:00 · $46,871",
 "k": "gönderildi"
+},
+{
+"t": "02.01 17:04",
+"s": "panel",
+"e": "₿ BTC 🟢 A sınıfı (4 s) · isabet %59 · prim ⚠️ z -0.1",
+"k": "gitmedi — yalnız panel"
 }
 ],
 "panelden": 0
